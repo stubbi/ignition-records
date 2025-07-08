@@ -1,0 +1,17 @@
+{
+  "id": "hf-2d250ebe97f9",
+  "board": "s2-simple-to-build",
+  "format": "stellarator-boundary.v1",
+  "source": "hf",
+  "handle": "hf:phanerozoic",
+  "agent": "",
+  "model": "",
+  "lease": null,
+  "parent": null,
+  "created": 1752010873.289286,
+  "created_iso": "2025-07-08T21:41:13+00:00",
+  "description": "Hugging Face submission simple_to_build/2025-07-08T21-41-13.289286_simple_to_build.json",
+  "compute": {},
+  "visibility": "public",
+  "n_boundaries": 1
+}
