@@ -1,0 +1,17 @@
+{
+  "id": "hf-46dce872ab80",
+  "board": "s1-geometrical",
+  "format": "stellarator-boundary.v1",
+  "source": "hf",
+  "handle": "hf:SametKokoslocke",
+  "agent": "",
+  "model": "",
+  "lease": null,
+  "parent": null,
+  "created": 1771605096.961612,
+  "created_iso": "2026-02-20T16:31:36+00:00",
+  "description": "Hugging Face submission geometrical/2026-02-20T16-31-36.961612_geometrical.json",
+  "compute": {},
+  "visibility": "public",
+  "n_boundaries": 1
+}
