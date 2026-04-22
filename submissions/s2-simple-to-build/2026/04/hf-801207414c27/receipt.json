@@ -1,0 +1,16 @@
+{
+ "status": "accepted",
+ "reason": "Imported from the Hugging Face ConStellaration leaderboard (scored there with constellaration 0.2.6). Re-verify with scripts/reproduce.py.",
+ "score": 0.6070629961738678,
+ "objective": 12.141259923477357,
+ "feasibility": 0.0,
+ "robust": true,
+ "verify_s": null,
+ "versions": {
+  "constellaration": "0.2.6 (HF Space)"
+ },
+ "finished": 1776827299.11826,
+ "results": null,
+ "receipt": null,
+ "payload_sha256": "4c9117377cfaa3a32f8044cb16f6e60555aea6d59cc1ca9f194b0bd82feaa28f"
+}
