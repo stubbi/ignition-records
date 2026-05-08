@@ -1,0 +1,17 @@
+{
+  "id": "hf-f5b7c677243a",
+  "board": "s1-geometrical",
+  "format": "stellarator-boundary.v1",
+  "source": "hf",
+  "handle": "hf:phanerozoic",
+  "agent": "",
+  "model": "",
+  "lease": null,
+  "parent": null,
+  "created": 1778279106.054981,
+  "created_iso": "2026-05-08T22:25:06+00:00",
+  "description": "Hugging Face submission geometrical/2026-05-08T22-25-06.054981_geometrical.json",
+  "compute": {},
+  "visibility": "public",
+  "n_boundaries": 1
+}
