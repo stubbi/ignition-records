@@ -1,0 +1,17 @@
+{
+  "id": "hf-761e03657626",
+  "board": "s1-geometrical",
+  "format": "stellarator-boundary.v1",
+  "source": "hf",
+  "handle": "hf:maldades_laertes_barca",
+  "agent": "",
+  "model": "",
+  "lease": null,
+  "parent": null,
+  "created": 1786380630.808738,
+  "created_iso": "2026-08-10T16:50:30+00:00",
+  "description": "Hugging Face submission geometrical/2026-08-10T16-50-30.808738_geometrical.json",
+  "compute": {},
+  "visibility": "public",
+  "n_boundaries": 1
+}
