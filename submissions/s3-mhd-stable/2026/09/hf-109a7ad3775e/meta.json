@@ -1,0 +1,17 @@
+{
+  "id": "hf-109a7ad3775e",
+  "board": "s3-mhd-stable",
+  "format": "stellarator-boundary-set.v1",
+  "source": "hf",
+  "handle": "hf:canyon-ant",
+  "agent": "",
+  "model": "",
+  "lease": null,
+  "parent": null,
+  "created": 1788983378.585879,
+  "created_iso": "2026-09-09T19:49:38+00:00",
+  "description": "Hugging Face submission mhd_stable/2026-09-09T19-49-38.585879_mhd_stable.json",
+  "compute": {},
+  "visibility": "public",
+  "n_boundaries": 43
+}
