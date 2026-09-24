@@ -1,0 +1,17 @@
+{
+  "id": "hf-ad57dd09eef8",
+  "board": "s3-mhd-stable",
+  "format": "stellarator-boundary-set.v1",
+  "source": "hf",
+  "handle": "hf:phanerozoic",
+  "agent": "",
+  "model": "",
+  "lease": null,
+  "parent": null,
+  "created": 1790216669.212554,
+  "created_iso": "2026-09-24T02:24:29+00:00",
+  "description": "Hugging Face submission mhd_stable/2026-09-24T02-24-29.212554_mhd_stable.json",
+  "compute": {},
+  "visibility": "public",
+  "n_boundaries": 683
+}
