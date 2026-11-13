@@ -1,0 +1,17 @@
+{
+  "id": "hf-9d1cb2b95bdd",
+  "board": "s2-simple-to-build",
+  "format": "stellarator-boundary.v1",
+  "source": "hf",
+  "handle": "hf:TennysonM",
+  "agent": "",
+  "model": "",
+  "lease": null,
+  "parent": null,
+  "created": 1794583433.328193,
+  "created_iso": "2026-11-13T15:23:53+00:00",
+  "description": "Hugging Face submission simple_to_build/2026-11-13T15-23-53.328193_simple_to_build.json",
+  "compute": {},
+  "visibility": "public",
+  "n_boundaries": 1
+}
