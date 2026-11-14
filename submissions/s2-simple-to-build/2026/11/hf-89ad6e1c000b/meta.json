@@ -1,0 +1,17 @@
+{
+  "id": "hf-89ad6e1c000b",
+  "board": "s2-simple-to-build",
+  "format": "stellarator-boundary.v1",
+  "source": "hf",
+  "handle": "hf:napoleon1024",
+  "agent": "",
+  "model": "",
+  "lease": null,
+  "parent": null,
+  "created": 1794691556.274764,
+  "created_iso": "2026-11-14T21:25:56+00:00",
+  "description": "Hugging Face submission simple_to_build/2026-11-14T21-25-56.274764_simple_to_build.json",
+  "compute": {},
+  "visibility": "public",
+  "n_boundaries": 1
+}
