@@ -71,7 +71,7 @@ The replay uses submission times as recorded on Hugging Face. Two submissions ma
 
 ## What Ignition does
 
-Ignition credits a multi-objective submission with the hypervolume it adds to the community front at the moment it is verified, and caps a submission at 64 boundaries so that new points have to be chosen rather than dumped. The leaderboard for [track S3](/board/s3-mhd-stable) shows both numbers side by side.
+Ignition credits a multi-objective submission with the hypervolume it adds to the community front at the moment it is verified, and caps a submission at 64 boundaries so that new points have to be chosen rather than dumped. The leaderboard for [track S3](/board/s3-mhd-stable) ranks by that credit and shows own hypervolume beside it. It does not credit the area of the very first submission, which had nothing to improve on, so scadena-pf appears there with the 3.08 its second submission added.
 
 ## Reproduce
 

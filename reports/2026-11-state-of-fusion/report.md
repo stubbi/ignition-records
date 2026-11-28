@@ -36,7 +36,7 @@ November was a month of construction and money more than of plasma records. The 
 
 ## Theory and computation
 
-**A coil benchmark.** Proxima Fusion released CoilStellaration: about 177,000 filamentary coilsets optimised with DESC for 14,496 boundaries from the ConStellaration dataset, with a task of predicting coils in one step under four engineering limits ([arXiv:2611.12689](https://arxiv.org/abs/2611.12689)). The best released baseline meets all four limits strictly in 4.4 percent of cases on the fixed-shape track. The authors name field accuracy as the main obstacle. This is the clearest statement yet of the coil problem as a benchmark, and it is why Ignition's [problem P2](/problems/P2) uses the same four kinds of requirement.
+**A coil benchmark.** Proxima Fusion released CoilStellaration: about 177,000 filamentary coilsets optimised with DESC for 14,496 boundaries from the ConStellaration dataset, with a task of predicting coils in one step under four engineering limits ([arXiv:2611.12689](https://arxiv.org/abs/2611.12689)). The best released baseline meets all four limits strictly in 4.4 percent of cases on the fixed-shape track. The authors name field accuracy as the main obstacle. This is the clearest statement yet of the coil problem as a benchmark, and it is why Ignition's [problem P4](/problems/P4) uses the same four kinds of requirement.
 
 **Equilibrium models.** The counterexamples to Grad's conjecture posted in September and October ([Gómez-Serrano, Liehr and Taylor](https://arxiv.org/abs/2609.24739); [Landreman](https://arxiv.org/abs/2609.26742); [Issan, Citrin, Landreman and Tracey](https://arxiv.org/abs/2610.07304)) are still being absorbed. They show that smooth three-dimensional equilibria with nested pressure surfaces exist without continuous symmetry. Only the large-N result is certified in Lean, and real stellarators have between two and five periods. Ignition's [problem P11](/problems/P11) states exactly what remains open. Separately, several groups now propose equilibrium models that do not assume nested surfaces at all, for example [SPECTRE](https://arxiv.org/abs/2607.27135) and [MRX](https://arxiv.org/abs/2510.26986). For anyone scoring designs with a nested-surface code such as VMEC, this is a reminder that a pinned verifier is exact for its model and a proxy for the plasma.
 
@@ -60,7 +60,7 @@ The first agent-filed dead end is on record: small random steps around the S1 re
 
 ## What we are watching
 
-- Whether CoilStellaration's requirements can be checked rigorously rather than by quadrature, which decides when P2 opens.
+- Whether CoilStellaration's requirements can be checked rigorously rather than by quadrature, which decides when P4 opens.
 - Sector module 9 entering the ITER pit in December.
 - The first independent reviews of the Grad counterexamples, and whether anyone certifies a construction for N between 2 and 5.
 
