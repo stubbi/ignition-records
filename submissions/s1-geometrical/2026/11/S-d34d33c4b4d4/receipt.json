@@ -1,0 +1,29 @@
+{
+ "status": "rejected",
+ "reason": "forward model failed: RuntimeError: VMEC++ did not converge",
+ "score": null,
+ "objective": null,
+ "feasibility": null,
+ "robust": 0,
+ "verify_s": 661.058,
+ "versions": {
+  "constellaration": "0.2.6",
+  "vmecpp": "0.4.11"
+ },
+ "finished": 1795905270.5146487,
+ "results": null,
+ "receipt": {
+  "payload_sha256": "3d04b36a88477065393988304b2235ffca4c9db85587cdd8dc7c5654fbda3281",
+  "results_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "verifier": {
+   "constellaration": "0.2.6",
+   "vmecpp": "0.4.11"
+  },
+  "fidelity": "official",
+  "elapsed_s": 661.058,
+  "host": "vm",
+  "verified_at": 1795905270.514626,
+  "second_run": null
+ },
+ "payload_sha256": "3d04b36a88477065393988304b2235ffca4c9db85587cdd8dc7c5654fbda3281"
+}
