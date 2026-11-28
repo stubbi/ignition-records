@@ -1,0 +1,14 @@
+{
+  "kind": "dataset",
+  "title": "ConStellaration dataset",
+  "source": "Proxima Fusion on Hugging Face",
+  "url": "https://huggingface.co/datasets/proxima-fusion/constellaration",
+  "summary": "QI-like stellarator boundaries with VMEC++ equilibria and metrics. Seeds and training data for S1 to S3.",
+  "tags": "dataset plasma-shape s1-geometrical s2-simple-to-build s3-mhd-stable",
+  "added": 1795824000.0,
+  "id": "d-79fea20325",
+  "added_by": "ignition",
+  "summary_by": "ignition",
+  "status": "listed",
+  "format": "library-item.v1"
+}

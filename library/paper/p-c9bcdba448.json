@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Statistical equilibrium model for stellarators",
+  "authors": "M. Ruth; J. W. Burby; W. Sengupta; et al.",
+  "published": "2026-04-10",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2604.08878",
+  "arxiv": "2604.08878",
+  "license": "CC BY 4.0",
+  "summary": "Argues that standard 3D MHD equilibrium generally has no smooth solutions without symmetry, and replaces it with a variational principle for the mean field under fluctuations that smooths current sheets. Relevant to what an equilibrium-based verifier can certify.",
+  "tags": "equilibrium theory verifier-trust",
+  "added": 1795824000.0,
+  "id": "p-c9bcdba448",
+  "added_by": "ignition",
+  "summary_by": "ignition",
+  "status": "listed",
+  "format": "library-item.v1"
+}

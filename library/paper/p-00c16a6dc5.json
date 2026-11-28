@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Analytic non-axisymmetric 3D MHD equilibria without stellarator symmetry",
+  "authors": "O. Issan; J. Citrin; M. Landreman; B. Tracey",
+  "published": "2026-10-05",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2610.07304",
+  "arxiv": "2610.07304",
+  "summary": "Adds a symmetry-breaking parameter to each of Landreman's two families, so the exact solutions no longer need stellarator symmetry. The authors report that agents proposed the candidates and that every derivation was checked independently.",
+  "tags": "equilibrium lean-grad-small-n theory verification",
+  "added": 1795824000.0,
+  "id": "p-00c16a6dc5",
+  "added_by": "ignition",
+  "summary_by": "ignition",
+  "status": "listed",
+  "format": "library-item.v1"
+}

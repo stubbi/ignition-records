@@ -1,0 +1,14 @@
+{
+  "kind": "code",
+  "title": "booz_xform",
+  "source": "Hidden Symmetries collaboration",
+  "url": "https://github.com/hiddenSymmetries/booz_xform",
+  "summary": "Transforms VMEC output to Boozer coordinates, the usual first step for quasisymmetry and quasi-isodynamicity diagnostics.",
+  "tags": "codes diagnostics s1-geometrical s2-simple-to-build s3-mhd-stable",
+  "added": 1795824000.0,
+  "id": "c-eb93e192d8",
+  "added_by": "ignition",
+  "summary_by": "ignition",
+  "status": "listed",
+  "format": "library-item.v1"
+}

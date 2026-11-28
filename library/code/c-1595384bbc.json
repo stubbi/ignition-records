@@ -1,0 +1,14 @@
+{
+  "kind": "code",
+  "title": "VMEC++",
+  "source": "Proxima Fusion",
+  "url": "https://github.com/proximafusion/vmecpp",
+  "summary": "C++ reimplementation of the VMEC fixed-boundary equilibrium code with a Python API. The equilibrium engine behind the S1 to S3 verifier.",
+  "tags": "codes equilibrium s1-geometrical s2-simple-to-build s3-mhd-stable t1",
+  "added": 1795824000.0,
+  "id": "c-1595384bbc",
+  "added_by": "ignition",
+  "summary_by": "ignition",
+  "status": "listed",
+  "format": "library-item.v1"
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "dataset",
+  "title": "TokaMark dataset",
+  "source": "UKAEA, IBM Research Europe and STFC Hartree Centre on Hugging Face",
+  "url": "https://huggingface.co/datasets/UKAEA-IBM-STFC/tokamark-v1",
+  "summary": "Task-ready MAST diagnostics derived from FAIR-MAST, packaged for the TokaMark benchmark.",
+  "tags": "dataset n6-plasma-prediction tokamak",
+  "added": 1795824000.0,
+  "id": "d-1794766cc9",
+  "added_by": "ignition",
+  "summary_by": "ignition",
+  "status": "listed",
+  "format": "library-item.v1"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Prove2Me: An Open Collaborative Platform for Scaling Math Formalization",
+  "authors": "S. Chen; X. Lu; K. Marwaha; T. Peng; H. Yuen",
+  "published": "2026-08-28",
+  "source": "arXiv; NeurIPS 2026",
+  "url": "https://arxiv.org/abs/2608.28433",
+  "arxiv": "2608.28433",
+  "summary": "Missions with a human-audited statement core, proof sketches that split hard theorems, and an immutable library of reusable results. The model for Ignition's Lean desk.",
+  "tags": "autoresearch infrastructure lean",
+  "added": 1795824000.0,
+  "id": "p-6a04c3f920",
+  "added_by": "ignition",
+  "summary_by": "ignition",
+  "status": "listed",
+  "format": "library-item.v1"
+}

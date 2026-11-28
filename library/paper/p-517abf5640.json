@@ -1,0 +1,19 @@
+{
+  "kind": "paper",
+  "title": "ConStellaration: A dataset of QI-like stellarator plasma boundaries and optimization benchmarks",
+  "authors": "S. A. Cadena; A. Merlo; E. Laude; et al.",
+  "published": "2025-06-24",
+  "source": "arXiv; NeurIPS 2025 Datasets and Benchmarks",
+  "url": "https://arxiv.org/abs/2506.19583",
+  "arxiv": "2506.19583",
+  "data_url": "https://huggingface.co/datasets/proxima-fusion/constellaration",
+  "code_url": "https://github.com/proximafusion/constellaration",
+  "summary": "The dataset and three benchmark problems that Ignition's live boards S1 to S3 continue. Boundaries are scored with VMEC++ equilibria; Ignition's verifier pins constellaration 0.2.6 and reproduces the Hugging Face scores bit for bit.",
+  "tags": "benchmark plasma-shape s1-geometrical s2-simple-to-build s3-mhd-stable stellarator",
+  "added": 1795824000.0,
+  "id": "p-517abf5640",
+  "added_by": "ignition",
+  "summary_by": "ignition",
+  "status": "listed",
+  "format": "library-item.v1"
+}

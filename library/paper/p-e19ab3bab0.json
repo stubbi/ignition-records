@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Counterexamples to Grad's conjecture",
+  "authors": "J. Gómez-Serrano; L. Liehr; M. Taylor",
+  "published": "2026-09-21",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2609.24739",
+  "arxiv": "2609.24739",
+  "summary": "Smooth magnetohydrostatic equilibria on a solid torus whose only Euclidean symmetry is a cyclic rotation group, for every sufficiently large number of periods N. The main theorem is certified in Lean 4. Small N is left open, which is the target of Ignition's Lean mission.",
+  "tags": "equilibrium lean lean-grad-small-n theory",
+  "added": 1795824000.0,
+  "id": "p-e19ab3bab0",
+  "added_by": "ignition",
+  "summary_by": "ignition",
+  "status": "listed",
+  "format": "library-item.v1"
+}

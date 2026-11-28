@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Analytic toroidal 3D MHD equilibria and steady Euler flows with invariant surfaces",
+  "authors": "M. Landreman",
+  "published": "2026-09-22",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2609.26742",
+  "arxiv": "2609.26742",
+  "summary": "Two explicit families of non-axisymmetric equilibria with exact nested flux surfaces, which are further counterexamples to Grad's conjecture and exact test cases for equilibrium codes. The formulas were checked numerically with DESC.",
+  "tags": "equilibrium lean-grad-small-n theory verification",
+  "added": 1795824000.0,
+  "id": "p-d90dfa2bc5",
+  "added_by": "ignition",
+  "summary_by": "ignition",
+  "status": "listed",
+  "format": "library-item.v1"
+}

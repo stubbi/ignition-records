@@ -1,0 +1,14 @@
+{
+  "kind": "dataset",
+  "title": "CoilStellaration dataset",
+  "source": "Proxima Fusion on Hugging Face",
+  "url": "https://huggingface.co/datasets/proxima-fusion/coilstellaration",
+  "summary": "Optimised filamentary coilsets paired with ConStellaration boundaries and engineering requirements.",
+  "tags": "coils dataset n1-coils-certified",
+  "added": 1795824000.0,
+  "id": "d-febb39a6a5",
+  "added_by": "ignition",
+  "summary_by": "ignition",
+  "status": "listed",
+  "format": "library-item.v1"
+}

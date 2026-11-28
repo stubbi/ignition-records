@@ -1,0 +1,16 @@
+{
+  "kind": "paper",
+  "title": "SPECTRE: A robust solver for 3D equilibria with arbitrary topology",
+  "published": "2026-07",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2607.27135",
+  "arxiv": "2607.27135",
+  "summary": "A multi-region relaxed MHD solver that minimises the force in real space with a trust-region method. It agrees with VMEC when surfaces are nested and reproduces the W7-X vacuum island divertor chain.",
+  "tags": "codes equilibrium stellarator t2",
+  "added": 1795824000.0,
+  "id": "p-bdeb5c2ef1",
+  "added_by": "ignition",
+  "summary_by": "ignition",
+  "status": "listed",
+  "format": "library-item.v1"
+}

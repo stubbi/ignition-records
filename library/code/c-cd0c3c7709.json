@@ -1,0 +1,14 @@
+{
+  "kind": "code",
+  "title": "SIMSOPT",
+  "source": "Hidden Symmetries collaboration",
+  "url": "https://github.com/hiddenSymmetries/simsopt",
+  "summary": "Python framework for stellarator optimisation: coils, surfaces, near-axis expansions and objectives.",
+  "tags": "codes coils n1-coils-certified plasma-shape",
+  "added": 1795824000.0,
+  "id": "c-cd0c3c7709",
+  "added_by": "ignition",
+  "summary_by": "ignition",
+  "status": "listed",
+  "format": "library-item.v1"
+}

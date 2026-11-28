@@ -1,0 +1,15 @@
+{
+  "kind": "news",
+  "title": "Commonwealth Fusion Systems installs the first SPARC magnet",
+  "source": "TechCrunch",
+  "published": "2026-01-06",
+  "url": "https://techcrunch.com/2026/01/06/commonwealth-fusion-systems-installs-reactor-magnet-lands-deal-with-nvidia",
+  "summary": "First of 18 toroidal field magnets; CFS also announced a SPARC digital twin with Siemens and Nvidia. SPARC operations are planned for 2027.",
+  "tags": "hts tokamak",
+  "added": 1795824000.0,
+  "id": "n-d66c9ace90",
+  "added_by": "ignition",
+  "summary_by": "ignition",
+  "status": "listed",
+  "format": "library-item.v1"
+}

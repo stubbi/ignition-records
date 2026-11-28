@@ -1,0 +1,14 @@
+{
+  "kind": "code",
+  "title": "DESC",
+  "source": "Princeton Plasma Control group",
+  "url": "https://github.com/PlasmaControl/DESC",
+  "summary": "Pseudo-spectral, automatically differentiated stellarator equilibrium and optimisation suite. Used to build CoilStellaration and to check the analytic Grad counterexamples.",
+  "tags": "codes coils equilibrium n1-coils-certified t2",
+  "added": 1795824000.0,
+  "id": "c-67ca57409b",
+  "added_by": "ignition",
+  "summary_by": "ignition",
+  "status": "listed",
+  "format": "library-item.v1"
+}

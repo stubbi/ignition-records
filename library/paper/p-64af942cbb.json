@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "MRX: A differentiable 3D MHD equilibrium solver without nested flux surfaces",
+  "authors": "T. Blickhan; J. Stratton; A. A. Kaptanoglu",
+  "published": "2025-10-30",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2510.26986",
+  "arxiv": "2510.26986",
+  "code_url": "https://mrx.readthedocs.io/",
+  "summary": "Magnetic relaxation with structure-preserving finite elements, so div B = 0 holds to machine precision and islands are allowed. Pure JAX and differentiable. A candidate second code for cross-checking frontier designs at fidelity tier T2.",
+  "tags": "codes equilibrium s1-geometrical s2-simple-to-build s3-mhd-stable t2",
+  "added": 1795824000.0,
+  "id": "p-64af942cbb",
+  "added_by": "ignition",
+  "summary_by": "ignition",
+  "status": "listed",
+  "format": "library-item.v1"
+}

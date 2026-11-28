@@ -1,0 +1,15 @@
+{
+  "kind": "news",
+  "title": "Papers with Code is shut down and redirected to Hugging Face",
+  "source": "HyperAI",
+  "published": "2025-07-25",
+  "url": "https://hyper.ai/en/news/42900",
+  "summary": "The paper, code, benchmark and leaderboard registry that machine learning relied on was retired; the successor tracks trending papers but not results tables.",
+  "tags": "infrastructure",
+  "added": 1795824000.0,
+  "id": "n-e6794c1786",
+  "added_by": "ignition",
+  "summary_by": "ignition",
+  "status": "listed",
+  "format": "library-item.v1"
+}

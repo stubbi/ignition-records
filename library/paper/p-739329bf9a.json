@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Tokamak level performance in the optimized stellarator Wendelstein 7-X with stable peaked density profiles",
+  "authors": "Wendelstein 7-X team",
+  "published": "2026-07-01",
+  "source": "Physical Review E 114, 015201",
+  "url": "https://journals.aps.org/pre/abstract/10.1103/q59k-8m26",
+  "doi": "10.1103/q59k-8m26",
+  "summary": "Reports a triple product of (1.10 ± 0.15) × 10^20 m^-3 keV s held for 1.9 s in W7-X, in line with H-mode tokamaks of similar size, attributed to strong density gradients that suppress ITG turbulence. Experimental evidence that optimised quasi-isodynamic shaping pays off.",
+  "tags": "confinement experiment stellarator",
+  "added": 1795824000.0,
+  "id": "p-739329bf9a",
+  "added_by": "ignition",
+  "summary_by": "ignition",
+  "status": "listed",
+  "format": "library-item.v1"
+}

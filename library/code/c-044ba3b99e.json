@@ -1,0 +1,14 @@
+{
+  "kind": "code",
+  "title": "TORAX",
+  "source": "Google DeepMind",
+  "url": "https://github.com/google-deepmind/torax",
+  "summary": "Differentiable tokamak core transport simulator in JAX, built for optimisation and control. Candidate engine for the tokamak scenario board.",
+  "tags": "codes control n5-tokamak-scenario tokamak",
+  "added": 1795824000.0,
+  "id": "c-044ba3b99e",
+  "added_by": "ignition",
+  "summary_by": "ignition",
+  "status": "listed",
+  "format": "library-item.v1"
+}

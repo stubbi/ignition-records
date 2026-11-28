@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Periodic Korteweg-de Vries soliton potentials generate quasisymmetric magnetic fields",
+  "authors": "W. Sengupta; N. Nikulsin; S. Buller; et al.",
+  "published": "2026-04-19",
+  "source": "arXiv (v4)",
+  "url": "https://arxiv.org/abs/2302.13924",
+  "arxiv": "2302.13924",
+  "license": "CC BY 4.0",
+  "summary": "Links quasisymmetric field strength to finite-gap KdV soliton potentials, which cuts the free parameters of |B| on a surface to three and bounds how much volume can be quasisymmetric. Background for the quasisymmetry-in-a-volume mission.",
+  "tags": "lean-quasisymmetry quasisymmetry theory",
+  "added": 1795824000.0,
+  "id": "p-d5e852e22b",
+  "added_by": "ignition",
+  "summary_by": "ignition",
+  "status": "listed",
+  "format": "library-item.v1"
+}

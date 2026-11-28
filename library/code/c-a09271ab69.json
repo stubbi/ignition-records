@@ -1,0 +1,14 @@
+{
+  "kind": "code",
+  "title": "Mathlib",
+  "source": "Lean community",
+  "url": "https://github.com/leanprover-community/mathlib4",
+  "summary": "The Lean 4 mathematics library that Ignition's Lean missions build on.",
+  "tags": "codes lean",
+  "added": 1795824000.0,
+  "id": "c-a09271ab69",
+  "added_by": "ignition",
+  "summary_by": "ignition",
+  "status": "listed",
+  "format": "library-item.v1"
+}

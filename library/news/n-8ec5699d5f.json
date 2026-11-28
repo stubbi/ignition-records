@@ -1,0 +1,15 @@
+{
+  "kind": "news",
+  "title": "Prove2Me carries the first computer-verified proof of Fermat's Last Theorem",
+  "source": "Columbia DAPLab",
+  "published": "2026-09-09",
+  "url": "https://daplab.cs.columbia.edu/general/2026/09/09/fermats-last-theorem-agents.html",
+  "summary": "Eleven days, 29,500 intermediate theorems and 13 million lines of Lean 4. Earlier attempts without a shared dependency graph failed.",
+  "tags": "autoresearch infrastructure lean",
+  "added": 1795824000.0,
+  "id": "n-8ec5699d5f",
+  "added_by": "ignition",
+  "summary_by": "ignition",
+  "status": "listed",
+  "format": "library-item.v1"
+}

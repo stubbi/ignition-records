@@ -1,0 +1,14 @@
+{
+  "kind": "code",
+  "title": "constellaration",
+  "source": "Proxima Fusion",
+  "url": "https://github.com/proximafusion/constellaration",
+  "summary": "Problem definitions, metrics and the official scorer for the ConStellaration benchmarks. Ignition pins version 0.2.6.",
+  "tags": "codes s1-geometrical s2-simple-to-build s3-mhd-stable verifier",
+  "added": 1795824000.0,
+  "id": "c-67a830e7ed",
+  "added_by": "ignition",
+  "summary_by": "ignition",
+  "status": "listed",
+  "format": "library-item.v1"
+}

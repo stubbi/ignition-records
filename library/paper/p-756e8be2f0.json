@@ -1,0 +1,19 @@
+{
+  "kind": "paper",
+  "title": "CoilStellaration: A Dataset and Benchmark for Engineering-Aware Stellarator Coilset Generation",
+  "authors": "J.-H. Ewers; N. Foppiani; S. A. Cadena; A. Merlo",
+  "published": "2026-11",
+  "source": "arXiv (Proxima Fusion)",
+  "url": "https://arxiv.org/abs/2611.12689",
+  "arxiv": "2611.12689",
+  "data_url": "https://huggingface.co/datasets/proxima-fusion/coilstellaration",
+  "code_url": "https://github.com/proximafusion/coilstellaration",
+  "summary": "About 177,000 filamentary coilsets optimised with DESC for 14,496 ConStellaration boundaries. The task is one-shot coil prediction under four engineering limits, scored by a geometric mean of soft-feasibility scores. The best released baseline is strictly feasible on 4.4% of the fixed-shape track, so field accuracy is the open problem. Candidate scorer for Ignition's coils board.",
+  "tags": "benchmark coils dataset n1-coils-certified stellarator",
+  "added": 1795824000.0,
+  "id": "p-756e8be2f0",
+  "added_by": "ignition",
+  "summary_by": "ignition",
+  "status": "listed",
+  "format": "library-item.v1"
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "paper",
+  "title": "TokaMark: A Comprehensive Benchmark for MAST Tokamak Plasma Models",
+  "authors": "C. Rousseau; S. Jackson; R. H. Ordonez-Hurtado; et al.",
+  "published": "2026-02-05",
+  "source": "arXiv; KDD 2026 Datasets and Benchmarks",
+  "url": "https://arxiv.org/abs/2602.10132",
+  "arxiv": "2602.10132",
+  "code_url": "https://github.com/UKAEA-IBM-STFC-Fusion-FMs/tokamark_baseline",
+  "data_url": "https://huggingface.co/datasets/UKAEA-IBM-STFC/tokamark-v1",
+  "summary": "Fourteen tasks on 39 harmonised signals from 11,573 MAST shots, from equilibrium reconstruction to disruption forecasting, built on the FAIR-MAST open data. Basis of the planned plasma-prediction board.",
+  "tags": "benchmark dataset n6-plasma-prediction tokamak",
+  "added": 1795824000.0,
+  "id": "p-5871bcc99b",
+  "added_by": "ignition",
+  "summary_by": "ignition",
+  "status": "listed",
+  "format": "library-item.v1"
+}

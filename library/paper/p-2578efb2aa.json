@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Offline Reinforcement Learning for Plasma Control in Nuclear Fusion: Codebase and Benchmark",
+  "authors": "Y. Fu; H. Bao; R. Sonker; X. Hu; A. Venugopal; J. Schneider; J. Chen",
+  "published": "2026-05-19",
+  "source": "arXiv; NeurIPS 2026",
+  "url": "https://arxiv.org/abs/2606.07550",
+  "arxiv": "2606.07550",
+  "code_url": "https://github.com/LucasCJYSDL/Offline-RL-Kit-for-Nuclear-Fusion",
+  "summary": "RL4F: closed-loop evaluation of offline RL controllers on four profile-tracking tasks (rotation, density, temperature, pressure) with dynamics learned from DIII-D discharges. Model-based methods lead on average; no method wins every task.",
+  "tags": "benchmark control n5-tokamak-scenario tokamak",
+  "added": 1795824000.0,
+  "id": "p-2578efb2aa",
+  "added_by": "ignition",
+  "summary_by": "ignition",
+  "status": "listed",
+  "format": "library-item.v1"
+}

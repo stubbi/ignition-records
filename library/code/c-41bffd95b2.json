@@ -1,0 +1,14 @@
+{
+  "kind": "code",
+  "title": "OpenMC",
+  "source": "OpenMC developers",
+  "url": "https://github.com/openmc-dev/openmc",
+  "summary": "Monte Carlo neutron and photon transport. Candidate scorer for tritium breeding ratio on the breeding blanket board.",
+  "tags": "codes n3-breeding-blanket neutronics",
+  "added": 1795824000.0,
+  "id": "c-41bffd95b2",
+  "added_by": "ignition",
+  "summary_by": "ignition",
+  "status": "listed",
+  "format": "library-item.v1"
+}

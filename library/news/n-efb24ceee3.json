@@ -1,0 +1,15 @@
+{
+  "kind": "news",
+  "title": "OpenAI releases 722 machine-generated mathematics manuscripts",
+  "source": "Tech Insider",
+  "published": "2026-10-06",
+  "url": "https://tech-insider.org/openai-100-math-problems-solved-24-days-2026/",
+  "summary": "Grouped into 372 result families, many but not all with Lean formalisations; three manuscripts were withdrawn a day later over a sign error. Generation now outpaces verification, which is the case for pinned verifiers and Lean.",
+  "tags": "autoresearch lean verification",
+  "added": 1795824000.0,
+  "id": "n-efb24ceee3",
+  "added_by": "ignition",
+  "summary_by": "ignition",
+  "status": "listed",
+  "format": "library-item.v1"
+}
