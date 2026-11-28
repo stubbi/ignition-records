@@ -1,0 +1,35 @@
+{
+ "month": "2026-11",
+ "submissions": 15,
+ "accepted": 14,
+ "rejected": 1,
+ "records": 10,
+ "active_solvers": 10,
+ "new_solvers": 7,
+ "boards": {
+  "s1-geometrical": {
+   "submissions": 3,
+   "accepted": 2,
+   "records": 2,
+   "solvers": 3
+  },
+  "s2-simple-to-build": {
+   "submissions": 3,
+   "accepted": 3,
+   "records": 2,
+   "solvers": 2
+  },
+  "s3-mhd-stable": {
+   "submissions": 9,
+   "accepted": 9,
+   "records": 6,
+   "solvers": 5
+  }
+ },
+ "notes": {
+  "DEAD END": 1,
+  "PLAN": 1
+ },
+ "library_added": {},
+ "generated": 1795905516.1415627
+}
