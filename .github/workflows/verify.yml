@@ -1,0 +1,21 @@
+name: verify
+on:
+  pull_request:
+    paths: ["submissions/**"]
+permissions:
+  contents: write
+  checks: write
+jobs:
+  verify:
+    # The verifier must run on pinned hardware with the pinned image, never on a
+    # shared runner whose environment can drift: register a self-hosted runner
+    # with the label 'ignition-verifier' (see the Ignition deploy docs).
+    runs-on: [self-hosted, ignition-verifier]
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0, ref: "${{ github.head_ref }}"}
+      - name: Verify new submissions and write receipts
+        run: python -m arena.repo verify-pr --repo . --base origin/${{ github.base_ref }}
+      - name: Push receipts to the pull request
+        run: git push origin HEAD:${{ github.head_ref }}

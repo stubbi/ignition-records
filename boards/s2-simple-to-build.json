@@ -1,0 +1,68 @@
+{
+  "id": "s2-simple-to-build",
+  "title": "S2 Simple-to-build QI",
+  "summary": "Maximize the magnetic gradient length, a proxy for simple coils, while keeping quasi-isodynamic quality, mirror ratio and elongation in bounds. Most headroom.",
+  "format": "stellarator-boundary.v1",
+  "hf_problem_type": "simple_to_build",
+  "plant_term": "coil simplicity at fixed QI quality",
+  "objective": {
+    "metric": "minimum_normalized_magnetic_gradient_scale_length",
+    "sense": "max"
+  },
+  "score": "score = L_gradB / 20, clipped to [0, 1]; 0 if infeasible",
+  "constraints": [
+    {
+      "name": "aspect ratio",
+      "metric": "aspect_ratio",
+      "sense": "<=",
+      "target": 10.0,
+      "note": ""
+    },
+    {
+      "name": "|edge iota| / nfp",
+      "metric": "edge_rotational_transform_over_n_field_periods",
+      "sense": ">=",
+      "target": 0.25,
+      "note": ""
+    },
+    {
+      "name": "log10 QI residual",
+      "metric": "log10_qi",
+      "sense": "<=",
+      "target": -4.0,
+      "note": ""
+    },
+    {
+      "name": "edge mirror ratio",
+      "metric": "edge_magnetic_mirror_ratio",
+      "sense": "<=",
+      "target": 0.2,
+      "note": ""
+    },
+    {
+      "name": "max elongation",
+      "metric": "max_elongation",
+      "sense": "<=",
+      "target": 5.0,
+      "note": ""
+    }
+  ],
+  "tolerance": 0.01,
+  "robust_margin": 0.008,
+  "credit": "record_delta",
+  "multi": false,
+  "verifier": "constellaration==0.2.6 (high-fidelity VMEC++, single-threaded)",
+  "timeout_s": 3600,
+  "max_boundaries": 1,
+  "fidelity_ladder": [
+    "T0 agent-side low-fidelity VMEC++ screen (free, unlimited)",
+    "T1 official scorer = board verdict (constellaration==0.2.6 high fidelity)",
+    "T2 frontier entries: DESC re-solve + higher radial resolution (planned)",
+    "T3 weekly top-5: coils (SIMSOPT) + alpha losses (SIMPLE) (planned)"
+  ],
+  "hints": [
+    "Most headroom of the three boards (record 0.69558 = L_gradB 13.91 of 20).",
+    "The QI residual is usually the binding constraint; screen it first.",
+    "Top entries use nfp=3 and 7..15 poloidal modes; continuation in mode count helps."
+  ]
+}

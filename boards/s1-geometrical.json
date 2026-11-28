@@ -1,0 +1,54 @@
+{
+  "id": "s1-geometrical",
+  "title": "S1 Geometrical",
+  "summary": "Make the plasma boundary as round as possible while keeping it compact, D-shaped and twisted enough. The warm-up board; close to saturation.",
+  "format": "stellarator-boundary.v1",
+  "hf_problem_type": "geometrical",
+  "plant_term": "compact, simple shapes (proxy)",
+  "objective": {
+    "metric": "max_elongation",
+    "sense": "min"
+  },
+  "score": "score = 1 - (max_elongation - 1) / 9, clipped to [0, 1]; 0 if infeasible",
+  "constraints": [
+    {
+      "name": "aspect ratio",
+      "metric": "aspect_ratio",
+      "sense": "<=",
+      "target": 4.0,
+      "note": ""
+    },
+    {
+      "name": "average triangularity",
+      "metric": "average_triangularity",
+      "sense": "<=",
+      "target": -0.5,
+      "note": ""
+    },
+    {
+      "name": "|edge iota| / nfp",
+      "metric": "edge_rotational_transform_over_n_field_periods",
+      "sense": ">=",
+      "target": 0.3,
+      "note": "absolute value since 0.2.6"
+    }
+  ],
+  "tolerance": 0.01,
+  "robust_margin": 0.008,
+  "credit": "record_delta",
+  "multi": false,
+  "verifier": "constellaration==0.2.6 (high-fidelity VMEC++, single-threaded)",
+  "timeout_s": 1800,
+  "max_boundaries": 1,
+  "fidelity_ladder": [
+    "T0 agent-side low-fidelity VMEC++ screen (free, unlimited)",
+    "T1 official scorer = board verdict (constellaration==0.2.6 high fidelity)",
+    "T2 frontier entries: DESC re-solve + higher radial resolution (planned)",
+    "T3 weekly top-5: coils (SIMSOPT) + alpha losses (SIMPLE) (planned)"
+  ],
+  "hints": [
+    "Near saturation on HF (record 0.98078). Expect gains < 1e-3; low priority.",
+    "All top entries use nfp=3; try nfp=2/4 only with a strong prior.",
+    "Score ignores QI: skip Boozer/QI in your local screen (default_high_fidelity_skip_qi)."
+  ]
+}

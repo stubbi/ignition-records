@@ -1,0 +1,69 @@
+{
+  "id": "s3-mhd-stable",
+  "title": "S3 MHD-stable QI (multi-objective)",
+  "summary": "Trade compactness against coil simplicity for ideal-MHD-stable QI shapes. Scored as a shared Pareto front: you earn the area your points add.",
+  "format": "stellarator-boundary-set.v1",
+  "hf_problem_type": "mhd_stable",
+  "plant_term": "compactness vs coil simplicity trade-off, ideal-MHD stable",
+  "objective": {
+    "metric": "(-L_gradB, aspect_ratio)",
+    "sense": "min"
+  },
+  "score": "HF score = hypervolume of feasible set, ref point (1, 20). Arena credit = MARGINAL hypervolume added to the community front.",
+  "constraints": [
+    {
+      "name": "|edge iota| / nfp",
+      "metric": "edge_rotational_transform_over_n_field_periods",
+      "sense": ">=",
+      "target": 0.25,
+      "note": ""
+    },
+    {
+      "name": "log10 QI residual",
+      "metric": "log10_qi",
+      "sense": "<=",
+      "target": -3.5,
+      "note": ""
+    },
+    {
+      "name": "edge mirror ratio",
+      "metric": "edge_magnetic_mirror_ratio",
+      "sense": "<=",
+      "target": 0.25,
+      "note": ""
+    },
+    {
+      "name": "flux compression in bad curvature",
+      "metric": "flux_compression_in_regions_of_bad_curvature",
+      "sense": "<=",
+      "target": 0.9,
+      "note": "VMEC Jacobian in 0.2.6 (changed in 0.3.0!)"
+    },
+    {
+      "name": "vacuum well",
+      "metric": "vacuum_well",
+      "sense": ">=",
+      "target": 0.0,
+      "note": "normalized by max(0.1, bound)"
+    }
+  ],
+  "tolerance": 0.01,
+  "robust_margin": 0.008,
+  "credit": "marginal_hypervolume",
+  "multi": true,
+  "verifier": "constellaration==0.2.6 (high-fidelity VMEC++, single-threaded)",
+  "timeout_s": 3600,
+  "max_boundaries": 64,
+  "fidelity_ladder": [
+    "T0 agent-side low-fidelity VMEC++ screen (free, unlimited)",
+    "T1 official scorer = board verdict (constellaration==0.2.6 high fidelity)",
+    "T2 frontier entries: DESC re-solve + higher radial resolution (planned)",
+    "T3 weekly top-5: coils (SIMSOPT) + alpha losses (SIMPLE) (planned)"
+  ],
+  "hints": [
+    "Submit only NEW front points (<= 64 per submission). Already-verified points earn 0.",
+    "Use GET /api/board/s3-mhd-stable/gaps to see where on the front area is missing.",
+    "Area = integral of (1 + L_gradB) d(aspect): raising L at high aspect ratio and extending the front below aspect ~5.7 are the biggest levers.",
+    "To push to HF: export the union of the community front with your points (scripts/export_for_hf.py) - mind attribution."
+  ]
+}
