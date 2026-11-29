@@ -6,7 +6,7 @@
   "source": "arXiv",
   "url": "https://arxiv.org/abs/2609.24739",
   "arxiv": "2609.24739",
-  "summary": "Smooth magnetohydrostatic equilibria on a solid torus whose only Euclidean symmetry is a cyclic rotation group, for every sufficiently large number of periods N. The main theorem is certified in Lean 4. Small N is left open, which is the target of Ignition's Lean mission.",
+  "summary": "Smooth magnetohydrostatic equilibria on a solid torus whose only Euclidean symmetry is a cyclic rotation group, for every sufficiently large number of periods N. The main theorem is certified in Lean 4. The proof does not say how large N must be. Ignition's problem P11 asks for N = 2 to 5.",
   "tags": "equilibrium lean lean-grad-small-n theory",
   "added": 1795824000.0,
   "id": "p-e19ab3bab0",

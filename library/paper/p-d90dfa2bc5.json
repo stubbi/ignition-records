@@ -6,7 +6,7 @@
   "source": "arXiv",
   "url": "https://arxiv.org/abs/2609.26742",
   "arxiv": "2609.26742",
-  "summary": "Two explicit families of non-axisymmetric equilibria with exact nested flux surfaces, which are further counterexamples to Grad's conjecture and exact test cases for equilibrium codes. The formulas were checked numerically with DESC.",
+  "summary": "Two explicit families of non-axisymmetric equilibria with exact nested flux surfaces, which are further counterexamples to Grad's conjecture and exact test cases for equilibrium codes. Two field periods with stellarator symmetry, and a pressure gradient that vanishes only on the magnetic axis. The equations were checked by hand, and supplementary scripts compare them with numerical equilibria.",
   "tags": "equilibrium lean-grad-small-n theory verification",
   "added": 1795824000.0,
   "id": "p-d90dfa2bc5",

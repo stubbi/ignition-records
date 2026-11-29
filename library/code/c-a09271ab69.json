@@ -3,7 +3,7 @@
   "title": "Mathlib",
   "source": "Lean community",
   "url": "https://github.com/leanprover-community/mathlib4",
-  "summary": "The Lean 4 mathematics library that Ignition's Lean missions build on.",
+  "summary": "The Lean 4 mathematics library that the Lean-checked Ignition Problems, P11 and P12, build on.",
   "tags": "codes lean",
   "added": 1795824000.0,
   "id": "c-a09271ab69",
