@@ -118,6 +118,10 @@ This issue covers 1 to 28 November 2026. Every statement about the world cites a
 
 ## Corrections
 
+**29 November 2026, after the re-run of track S2.**
+
+- The table of S2 records and Figure 1 gain one record: the design lhhhhappy sent on 9 March 2026. The Hugging Face leaderboard scored it 0. Ignition's re-run of the imported history found it feasible with a score of 0.537067, in two runs that agree, and where a re-run differs the records use Ignition's numbers. The entry's page lists both results.
+
 **29 November 2026, later.**
 
 - The period is now 1 to 28 November. The first version said "1 to 30 November" and quoted the record "at 30 November" although it was published on the 28th.
