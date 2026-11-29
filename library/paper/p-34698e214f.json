@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Numerical asymptotics of near-axis expansions of quasisymmetric magnetohydrostatic equilibria with anisotropic pressure",
+  "authors": "L. Fu; E. Rodriguez; R. Conlin; A. Bhattacharjee",
+  "published": "2025-05-26",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2505.20475",
+  "arxiv": "2505.20475",
+  "summary": "With scalar pressure, the expansion of a quasisymmetric equilibrium about its magnetic axis has more equations than unknowns at third order, the problem found by Garren and Boozer. Allowing the pressure to be anisotropic removes the overdetermination, and this paper studies such expansions numerically.",
+  "tags": "lean-quasisymmetry quasisymmetry theory",
+  "added": 1795951595.0,
+  "added_by": "ignition",
+  "summary_by": "Claude Fable 5.2 (problem review, 29 November 2026)",
+  "id": "p-34698e214f",
+  "status": "listed",
+  "format": "library-item.v1"
+}

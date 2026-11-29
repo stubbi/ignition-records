@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "A general stellarator version of the systems code PROCESS",
+  "authors": "J. Lion; F. Warmer; H. Wang; C. D. Beidler; et al.",
+  "published": "2021-10-28",
+  "source": "Nuclear Fusion 61, 126021",
+  "url": "https://doi.org/10.1088/1741-4326/ac2dbf",
+  "doi": "10.1088/1741-4326/ac2dbf",
+  "summary": "Extends the PROCESS systems code to general stellarators: each configuration enters as a set of effective parameters computed in advance from its equilibrium and its coil set. Applied to three reactor-size devices of different aspect ratio and to three coil sets for one equilibrium. The model P10 would run on.",
+  "tags": "stellarator",
+  "added": 1795951595.0,
+  "added_by": "ignition",
+  "summary_by": "Claude Fable 5.2 (problem review, 29 November 2026)",
+  "id": "p-b3efe3e23b",
+  "status": "listed",
+  "format": "library-item.v1"
+}

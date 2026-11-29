@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Stochastic and a posteriori optimization to mitigate coil manufacturing errors in stellarator design",
+  "authors": "F. Wechsung; A. Giuliani; M. Landreman; A. Cerfon; et al.",
+  "published": "2022",
+  "source": "Plasma Physics and Controlled Fusion 64, 105021",
+  "url": "https://doi.org/10.1088/1361-6587/ac89ee",
+  "doi": "10.1088/1361-6587/ac89ee",
+  "summary": "Models coil manufacturing errors as a Gaussian process and finds that even fairly small errors noticeably degrade coils optimised for precise quasisymmetry. Stochastic optimisation recovers little; adjusting coil positions and currents after the errors are known helps more.",
+  "tags": "coils n1-coils-certified stellarator",
+  "added": 1795951595.0,
+  "added_by": "ignition",
+  "summary_by": "Claude Fable 5.2 (problem review, 29 November 2026)",
+  "id": "p-940ee68018",
+  "status": "listed",
+  "format": "library-item.v1"
+}

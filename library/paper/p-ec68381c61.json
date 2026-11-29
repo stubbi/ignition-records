@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Non-axisymmetric MHD equilibria with an arbitrary number of field periods",
+  "authors": "O. Issan; L. José; M. Landreman; J. Citrin; B. Tracey",
+  "published": "2026-11-05",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2611.07672",
+  "arxiv": "2611.07672",
+  "summary": "Closed-form equilibria with nested toroidal flux surfaces and non-constant pressure for every number of field periods N ≥ 1. All field lines are closed: the rotational transform is 0 for any N, or ±N for N ≥ 3. The families are stellarator symmetric. The paper shows the N-fold rotation and that most sub-families have no mirror symmetry across a poloidal plane; it does not prove that the symmetry group is exactly cyclic. It also gives a matched exterior vacuum field as a test for free-boundary codes. Answers parts (a) and (b) of P11 by construction for N = 3, 4 and 5.",
+  "tags": "equilibrium lean-grad-small-n stellarator theory verification",
+  "added": 1795951595.0,
+  "added_by": "ignition",
+  "summary_by": "Claude Fable 5.2 (problem review, 29 November 2026)",
+  "id": "p-ec68381c61",
+  "status": "listed",
+  "format": "library-item.v1"
+}

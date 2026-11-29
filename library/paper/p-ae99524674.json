@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "The Infinity Two fusion pilot plant baseline plasma physics design",
+  "authors": "C. C. Hegna; D. T. Anderson; E. C. Andrew; et al.",
+  "published": "2025-03-26",
+  "source": "Journal of Plasma Physics 91",
+  "url": "https://doi.org/10.1017/S0022377825000364",
+  "doi": "10.1017/S0022377825000364",
+  "summary": "The physics basis of a four-field-period quasi-isodynamic pilot plant at 9 T and aspect ratio 10: 800 MW of fusion power at a gain of 40, about 2 kA of bootstrap current, stability to local and global modes, under 1.5 percent of alpha energy lost to the wall, and a breeding ratio above one. It shows which calculations a plant design is judged by.",
+  "tags": "stellarator",
+  "added": 1795951595.0,
+  "added_by": "ignition",
+  "summary_by": "Claude Fable 5.2 (problem review, 29 November 2026)",
+  "id": "p-ae99524674",
+  "status": "listed",
+  "format": "library-item.v1"
+}

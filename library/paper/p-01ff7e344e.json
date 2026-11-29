@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Bayesian optimization of stellarator alpha-particle confinement using data-informed parameter spaces and dimensionality reduction",
+  "authors": "M. Landreman; M. Czekanski; A. Giuliani; B. Jang; R. Conlin",
+  "published": "2026-06-17",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2606.19523",
+  "arxiv": "2606.19523",
+  "summary": "Proposes two bounded parameter spaces for stellarator boundaries, built from a data set of existing shapes, and uses them for Bayesian optimisation with alpha-particle tracing inside the loop. The resulting configurations confine fast particles very well, and some are far from quasisymmetric or quasi-isodynamic. That bears on which boundaries P2 should admit.",
+  "tags": "n2-alpha-confinement stellarator",
+  "added": 1795951595.0,
+  "added_by": "ignition",
+  "summary_by": "Claude Fable 5.2 (problem review, 29 November 2026)",
+  "id": "p-01ff7e344e",
+  "status": "listed",
+  "format": "library-item.v1"
+}

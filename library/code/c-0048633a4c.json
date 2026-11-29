@@ -1,0 +1,14 @@
+{
+  "kind": "code",
+  "title": "CoilStellaration benchmark code",
+  "source": "GitHub (Proxima Fusion)",
+  "url": "https://github.com/proximafusion/coilstellaration",
+  "summary": "The evaluator and baselines of the CoilStellaration benchmark, under the MIT licence. Given a plasma boundary and engineering targets, a model returns a coil set, which the evaluator scores on coil spacing, coil-to-plasma distance, curvature and field error. A checker P4 could pin today.",
+  "tags": "benchmark codes coils n1-coils-certified",
+  "added": 1795951595.0,
+  "added_by": "ignition",
+  "summary_by": "Claude Fable 5.2 (problem review, 29 November 2026)",
+  "id": "c-0048633a4c",
+  "status": "listed",
+  "format": "library-item.v1"
+}
