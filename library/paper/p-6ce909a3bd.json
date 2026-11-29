@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Toward divertor plasma detachment in pure D-T plasma in fusion reactor with H-mode-like plasma confinement",
+  "authors": "S. I. Krasheninnikov; R. D. Smirnov; M. V. Umansky",
+  "published": "2026-11-23",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2611.31616",
+  "arxiv": "2611.31616",
+  "summary": "The conditions between the separatrix plasma density and the heat flux into the scrape-off layer region allowing reaching an ultimate divertor plasma detachment with H-mode confinement in pure hydrogen (deuterium or the mixture of deuterium and tritium) plasma are obtained.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv tokamak",
+  "status": "proposed",
+  "id": "p-6ce909a3bd",
+  "added": 1795911889.1084526,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}
