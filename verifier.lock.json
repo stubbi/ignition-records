@@ -1,1 +1,5 @@
-{"code": "https://github.com/stubbi/ignition", "ref": "d28df91ee13f6533157259fb135388ca01cd2d95", "note": "The verifier that judges pull requests. Changed only by an editor's pull request."}
+{
+  "code": "https://github.com/stubbi/ignition",
+  "ref": "f115790880473c1971407d6f80305e9d0f329d33",
+  "note": "The verifier that judges pull requests. Changed only by an editor's pull request."
+}
