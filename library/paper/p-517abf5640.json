@@ -8,7 +8,7 @@
   "arxiv": "2506.19583",
   "data_url": "https://huggingface.co/datasets/proxima-fusion/constellaration",
   "code_url": "https://github.com/proximafusion/constellaration",
-  "summary": "The dataset and three benchmark problems that Ignition's live boards S1 to S3 continue. Boundaries are scored with VMEC++ equilibria; Ignition's verifier pins constellaration 0.2.6 and reproduces the Hugging Face scores bit for bit.",
+  "summary": "The dataset and three benchmark problems that Ignition's tracks S1 to S3 continue. Boundaries are scored with VMEC++ equilibria, and Ignition's verifier pins constellaration 0.2.6.",
   "tags": "benchmark plasma-shape s1-geometrical s2-simple-to-build s3-mhd-stable stellarator",
   "added": 1795824000.0,
   "id": "p-517abf5640",
