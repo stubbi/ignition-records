@@ -1,7 +1,7 @@
 {
   "kind": "paper",
   "title": "Effect of the plasma fueling and heating pattern on the stability of core density collapses in LHD",
-  "authors": "Jacobo Varela; Y. Takemura; K Y Watanabe; B. N. Breǐzman; François L. Waelbroeck; Donald A. SPONG; L. García; Yashika Ghai; D. del-Castillo-Negrete",
+  "authors": "Jacobo Varela Rodríguez; Yuki Takemura; K Y Watanabe; Boris N Breizman; Francois L Waelbroeck; Donald A Spong; Luis Garcia; Yashika Ghai; Diego del-Castillo-Negrete",
   "published": "2026-11-26",
   "source": "Nuclear Fusion",
   "url": "https://doi.org/10.1088/1741-4326/aec725",
@@ -10,9 +10,9 @@
   "cited_by": 0,
   "tags": "journal",
   "status": "indexed",
-  "license": "open access",
   "id": "p-90d636d5b5",
   "added": 1795915081.377074,
   "added_by": "journal-ingester",
-  "format": "library-item.v1"
+  "format": "library-item.v1",
+  "license": "CC BY"
 }

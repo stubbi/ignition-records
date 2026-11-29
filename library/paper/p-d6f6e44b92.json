@@ -1,7 +1,7 @@
 {
   "kind": "paper",
   "title": "Experimental characterization of thin-foil heating by counter-propagating kJ-class ultra-intense laser",
-  "authors": "Yoshitaka Mori; Yuga Karaki; Eigo Ebisawa; Sadaoki Kojima; Yuichi Inubushi; Hiroshi Sawada; Yamanoi Kohei; Y. Abe; Takumi Tsuidou; Hiroki Matsubara; Rinya Akematsu; Ryou Omura; et al.",
+  "authors": "Yoshitaka Mori; Yuga Karaki; Eigo Ebisawa; Sadaoki Kojima; Yuichi Inubushi; Hiroshi Sawada; Yamanoi Kohei; Yuki Abe; Takumi Tsuidou; Hiroki Matsubara; Rinya Akematsu; Ryou Omura; et al.",
   "published": "2026-11-19",
   "source": "Nuclear Fusion",
   "url": "https://doi.org/10.1088/1741-4326/aec464",
@@ -10,9 +10,9 @@
   "cited_by": 0,
   "tags": "journal",
   "status": "indexed",
-  "license": "open access",
   "id": "p-d6f6e44b92",
   "added": 1795915081.045192,
   "added_by": "journal-ingester",
-  "format": "library-item.v1"
+  "format": "library-item.v1",
+  "license": "CC BY"
 }

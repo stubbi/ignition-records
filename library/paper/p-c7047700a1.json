@@ -1,7 +1,7 @@
 {
   "kind": "paper",
   "title": "Retained fuel removal from plasma-facing materials: effects of baking methods and hydrogen isotope exchange",
-  "authors": "Guangyu Ma; Qihang Liu; Fei Sun; Jipeng Zhu; Wei Jin; Xuxu Liu; Hai-Shan Zhou; 叶小球; Yasuhisa Oya; Changan Chen; Yucheng Wu",
+  "authors": "Guangyu Ma; Qihang Liu; Fei Sun; Jipeng Zhu; Wei Jin; Xuxu Liu; Hai-Shan Zhou; Xiaoqiu Ye; Yasuhisa Oya; Changan Chen; Yucheng Wu",
   "published": "2026-11-26",
   "source": "Nuclear Fusion",
   "url": "https://doi.org/10.1088/1741-4326/aec02c",
@@ -10,9 +10,9 @@
   "cited_by": 0,
   "tags": "journal",
   "status": "indexed",
-  "license": "open access",
   "id": "p-c7047700a1",
   "added": 1795915080.5813763,
   "added_by": "journal-ingester",
-  "format": "library-item.v1"
+  "format": "library-item.v1",
+  "license": "CC BY"
 }

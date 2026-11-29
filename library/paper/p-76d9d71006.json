@@ -10,9 +10,9 @@
   "cited_by": 0,
   "tags": "journal n2-alpha-confinement tokamak",
   "status": "indexed",
-  "license": "open access",
   "id": "p-76d9d71006",
   "added": 1795915081.969248,
   "added_by": "journal-ingester",
-  "format": "library-item.v1"
+  "format": "library-item.v1",
+  "license": "CC BY"
 }

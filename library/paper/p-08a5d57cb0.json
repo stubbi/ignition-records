@@ -1,7 +1,7 @@
 {
   "kind": "paper",
   "title": "Characterization of a novel disruption mechanism during plasma current ramp-down in the ADITYA-U tokamak",
-  "authors": "Soumitra Banerjee; Harshita Raj; Injamul Hoque; Ankit Kumar; Kaushlender Singh; Ashok K. Kumawat; Bharat Hegde; Subhojit Bose; Priyanka Verma; Kumudini Tahiliani; Asha Adhiya; Manoj Kumar Gupta; et al.",
+  "authors": "Soumitra Banerjee; Harshita Raj; SK Injamul Hoque; Ankit Kumar; Kaushlender Singh; Ashok Kumar Kumawat; Bharat Hegde; Subhojit Bose; Priyanka Verma; K Tahiliani; Asha Adhiya; Manoj Kumar Gupta; et al.",
   "published": "2026-11-19",
   "source": "Nuclear Fusion",
   "url": "https://doi.org/10.1088/1741-4326/aec420",
@@ -10,9 +10,9 @@
   "cited_by": 0,
   "tags": "journal n6-plasma-prediction tokamak",
   "status": "indexed",
-  "license": "open access",
   "id": "p-08a5d57cb0",
   "added": 1795915080.2690203,
   "added_by": "journal-ingester",
-  "format": "library-item.v1"
+  "format": "library-item.v1",
+  "license": "CC BY"
 }

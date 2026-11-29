@@ -10,9 +10,9 @@
   "cited_by": 1,
   "tags": "coils journal stellarator tokamak",
   "status": "indexed",
-  "license": "open access",
   "id": "p-02ae96ee5a",
   "added": 1795915080.2129855,
   "added_by": "journal-ingester",
-  "format": "library-item.v1"
+  "format": "library-item.v1",
+  "license": "CC BY"
 }

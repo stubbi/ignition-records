@@ -1,7 +1,7 @@
 {
   "kind": "paper",
   "title": "Design and modeling of a Runaway Electron Mitigation Coil for the TCV Tokamak",
-  "authors": "A. Battey; Umar Ahmed Sheikh; Fabien Crisinel; Christopher J. Hansen; J. Decker; D. Fasel",
+  "authors": "Alexander Franklin Battey; Umar Ahmed Sheikh; Fabien Pierre Crisinel; Christopher J Hansen; Joan Decker; Damien Fasel",
   "published": "2026-11-20",
   "source": "Nuclear Fusion",
   "url": "https://doi.org/10.1088/1741-4326/aec4ec",
@@ -10,9 +10,9 @@
   "cited_by": 0,
   "tags": "coils journal tokamak",
   "status": "indexed",
-  "license": "open access",
   "id": "p-84bcbeecc5",
   "added": 1795915081.1370792,
   "added_by": "journal-ingester",
-  "format": "library-item.v1"
+  "format": "library-item.v1",
+  "license": "CC BY"
 }

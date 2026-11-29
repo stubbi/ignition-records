@@ -1,7 +1,7 @@
 {
   "kind": "paper",
   "title": "How E×B drifts impact the redistribution of trace densities in an island divertor",
-  "authors": "T. Tork; F. Reimold; David Bold; B. Shanahan; Nassim Maaziz",
+  "authors": "T. Tork; F. Reimold; D. Bold; B. Shanahan; N. Maaziz",
   "published": "2026-11-20",
   "source": "Nuclear Materials and Energy",
   "url": "https://doi.org/10.1016/j.nme.2026.102256",
@@ -10,9 +10,9 @@
   "cited_by": 0,
   "tags": "journal",
   "status": "indexed",
-  "license": "open access",
   "id": "p-b0db298307",
   "added": 1795915084.331137,
   "added_by": "journal-ingester",
-  "format": "library-item.v1"
+  "format": "library-item.v1",
+  "license": "CC BY NC ND"
 }

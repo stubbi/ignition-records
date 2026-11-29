@@ -1,7 +1,7 @@
 {
   "kind": "paper",
   "title": "The science of compressional heating on the LM26 magnetized target fusion experiment",
-  "authors": "S. J. Howard; D. P. Brennan; Kelly Epp; Piotr W. Forysinski; D. Plant; M. Reynolds; Aaron Froese; Nick Sirmas; Daymon Krotez; Victoria Suponitsky; R. Zindler; E. Love; et al.",
+  "authors": "Stephen James Howard; Dylan P Brennan; Kelly Epp; Piotr Forysinski; David Plant; Meritt Reynolds; Aaron Froese; Nick Sirmas; Daymon Krotez; Victoria Suponitsky; Ryan Zindler; Emily Love; et al.",
   "published": "2026-11-20",
   "source": "Nuclear Fusion",
   "url": "https://doi.org/10.1088/1741-4326/aec4ed",
@@ -10,9 +10,9 @@
   "cited_by": 2,
   "tags": "journal",
   "status": "indexed",
-  "license": "open access",
   "id": "p-29871d9fb3",
   "added": 1795915080.13296,
   "added_by": "journal-ingester",
-  "format": "library-item.v1"
+  "format": "library-item.v1",
+  "license": "CC BY"
 }

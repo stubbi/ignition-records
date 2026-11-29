@@ -1,7 +1,7 @@
 {
   "kind": "paper",
   "title": "Transport due to density gradient driven TEM & UM in advanced tokamak plasma configurations: role of negative triangularity and magnetic shear reversal",
-  "authors": "Sagar Choudhary; M. Gopal Krishna; Jugal Chowdhury; Amit Kumar Singh; T. Hayward-Schneider; Emmanuel Lanti; R. Ganesh; L. Ṽillard",
+  "authors": "Sagar Choudhary; Gopal Krishna M.; Jugal Chowdhury; Amit K. Singh; Thomas Hayward-Schneider; Emmanuel Lanti; Rajaraman Ganesh; Laurent Villard",
   "published": "2026-11-26",
   "source": "Nuclear Fusion",
   "url": "https://doi.org/10.1088/1741-4326/aec30a",
@@ -10,9 +10,9 @@
   "cited_by": 0,
   "tags": "journal tokamak",
   "status": "indexed",
-  "license": "open access",
   "id": "p-ef391a1cff",
   "added": 1795915080.953891,
   "added_by": "journal-ingester",
-  "format": "library-item.v1"
+  "format": "library-item.v1",
+  "license": "CC BY"
 }

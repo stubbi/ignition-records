@@ -1,7 +1,7 @@
 {
   "kind": "paper",
   "title": "Towards development and validation of an integrated SOLPS–EPED model in MAST-U",
-  "authors": "D. C. Easley; Bartosz A. Lomanowski; Solly Thomas; J. W. Hughes; Michail Savvas Anastopoulos Tzanis; I. Paradela Perez; Jack J. Lovell; C. Beckley; E. Delabie; F. Federici; S. Henderson; K. Imada; et al.",
+  "authors": "D.C. Easley; B. Lomanowski; S. Thomas; J.W. Hughes; M. Anastopoulos Tzanis; I. Paradela Perez; J. Lovell; C. Beckley; E. Delabie; F. Federici; S. Henderson; K. Imada; et al.",
   "published": "2026-11-20",
   "source": "Nuclear Materials and Energy",
   "url": "https://doi.org/10.1016/j.nme.2026.102257",
@@ -10,9 +10,9 @@
   "cited_by": 0,
   "tags": "journal",
   "status": "indexed",
-  "license": "open access",
   "id": "p-0e7cddada3",
   "added": 1795915084.3573093,
   "added_by": "journal-ingester",
-  "format": "library-item.v1"
+  "format": "library-item.v1",
+  "license": "CC BY NC ND"
 }

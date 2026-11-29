@@ -1,7 +1,7 @@
 {
   "kind": "paper",
   "title": "Effects of negative bias on turbulence behaviors and scrape-off-layer width in J-TEXT tokamak",
-  "authors": "Hai Liu; Zihao Zhang; Liyang Zhang; Junren Shao; Yuhong Xu; Zhipeng Chen; Jun Cheng; Haifeng Liu; Xianqu Wang; Xin Zhang; Jie Huang; Wei Li; et al.",
+  "authors": "Hai Liu; Zihao Zhang; Liyang Zhang; Junren Shao; Yuhong Xu; Zhipeng Chen; Jun Cheng; Haifeng Liu; Xian-Qu Wang; Xin Zhang; Jie Huang; Wei Li; et al.",
   "published": "2026-11-26",
   "source": "Nuclear Fusion",
   "url": "https://doi.org/10.1088/1741-4326/aec726",
@@ -10,9 +10,9 @@
   "cited_by": 0,
   "tags": "journal tokamak",
   "status": "indexed",
-  "license": "open access",
   "id": "p-3c5b07a756",
   "added": 1795915081.3916137,
   "added_by": "journal-ingester",
-  "format": "library-item.v1"
+  "format": "library-item.v1",
+  "license": "CC BY"
 }

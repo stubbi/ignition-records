@@ -1,7 +1,7 @@
 {
   "kind": "paper",
   "title": "A magnetostatic shield for the RF driver: impact on the plasma properties & extraction performance of the ITER Negative IonSource",
-  "authors": "Isabella Mario; E. Sartori; A. Pimazzoni; Barbara Zaniol; Domenico Bruno; Valeria Candeloro; Alastair Shepherd; Riccardo Casagrande; B. Pouradier Duteil; Giovanni Berton; G. Serianni; N. Marconato; et al.",
+  "authors": "Isabella Mario; E Sartori; Antonio Pimazzoni; Barbara Zaniol; Domenico Bruno; Valeria Candeloro; alastair shepherd; Riccardo Casagrande; Basile Pouradier Duteil; Giovanni Berton; Gianluigi Serianni; Nicolo Marconato; et al.",
   "published": "2026-11-19",
   "source": "Plasma Physics and Controlled Fusion",
   "url": "https://doi.org/10.1088/1361-6587/aec47a",
@@ -10,7 +10,6 @@
   "cited_by": 0,
   "tags": "journal",
   "status": "indexed",
-  "license": "open access",
   "id": "p-54644a2747",
   "added": 1795915081.9985955,
   "added_by": "journal-ingester",

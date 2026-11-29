@@ -1,7 +1,7 @@
 {
   "kind": "paper",
   "title": "Erosion profiles in strongly magnetised plasmas",
-  "authors": "Tomás C. Sousa; Artem M. Dmitriev; P. Hiret; L. Marot; I. Furno; Lucas Moser; J. Moritz; Ernst Meyer",
+  "authors": "Tomás C. Sousa; Artem M. Dmitriev; Paul Hiret; Laurent Marot; Ivo Furno; Lucas Moser; Jérôme Moritz; Ernst Meyer",
   "published": "2026-11-23",
   "source": "Nuclear Fusion",
   "url": "https://doi.org/10.1088/1741-4326/aec573",
@@ -10,9 +10,9 @@
   "cited_by": 0,
   "tags": "journal",
   "status": "indexed",
-  "license": "open access",
   "id": "p-0700de35e3",
   "added": 1795915081.1931245,
   "added_by": "journal-ingester",
-  "format": "library-item.v1"
+  "format": "library-item.v1",
+  "license": "CC BY"
 }

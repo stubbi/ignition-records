@@ -11,5 +11,15 @@
   "added_by": "ignition",
   "summary_by": "ignition",
   "status": "listed",
-  "format": "library-item.v1"
+  "format": "library-item.v1",
+  "also": [
+    {
+      "url": "https://www.fusionindustryassociation.org/france-announces-national-fusion-energy-strategy/",
+      "source": "Fusion Industry Association"
+    },
+    {
+      "url": "https://www.nucnet.org/news/france-unveils-10-year-national-nuclear-fusion-strategy-11-2-2026",
+      "source": "NucNet"
+    }
+  ]
 }

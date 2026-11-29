@@ -1,7 +1,7 @@
 {
   "kind": "paper",
   "title": "Plasma fueling due to thermal charge exchange neutrals on DIII-D and future reactors",
-  "authors": "S. R. Haskey; Quinn Pratt; A. Bortolon; Eric D. Emdee; Keisuke Fujii; Mathias Groth; L. Horváth; Qiming Hu; J. W. Hughes; Curtis A. Johnson; Jeremy D. Lore; Robert S. Wilcox",
+  "authors": "Shaun R Haskey; Quinn Pratt; Alessandro Bortolon; Eric Emdee; Keisuke Fujii; Mathias Groth; Laszlo Horvath; Qiming Hu; Jerry W Hughes; Curtis A Johnson; Jeremy D Lore; Robert S Wilcox",
   "published": "2026-11-23",
   "source": "Nuclear Fusion",
   "url": "https://doi.org/10.1088/1741-4326/aec574",
@@ -10,9 +10,9 @@
   "cited_by": 0,
   "tags": "journal",
   "status": "indexed",
-  "license": "open access",
   "id": "p-7846d0dcda",
   "added": 1795915081.209572,
   "added_by": "journal-ingester",
-  "format": "library-item.v1"
+  "format": "library-item.v1",
+  "license": "CC BY"
 }

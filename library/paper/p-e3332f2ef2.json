@@ -1,7 +1,7 @@
 {
   "kind": "paper",
   "title": "Tritium breeding lifetime assessment of a ceramic-based blanket in a fusion tokamak device",
-  "authors": "Andrew J Barker; Mark R. Gilbert; Philip D. Edmondson",
+  "authors": "Adam J. Barker; Mark R. Gilbert; Philip D. Edmondson",
   "published": "2026-11-24",
   "source": "Nuclear Fusion",
   "url": "https://doi.org/10.1088/1741-4326/aebe48",
@@ -10,9 +10,9 @@
   "cited_by": 0,
   "tags": "journal n3-breeding-blanket tokamak",
   "status": "indexed",
-  "license": "open access",
   "id": "p-e3332f2ef2",
   "added": 1795915080.5025678,
   "added_by": "journal-ingester",
-  "format": "library-item.v1"
+  "format": "library-item.v1",
+  "license": "CC BY"
 }

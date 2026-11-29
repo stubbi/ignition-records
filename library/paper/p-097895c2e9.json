@@ -1,7 +1,7 @@
 {
   "kind": "paper",
   "title": "Grain boundary mediated resistance to helium bubble induced mechanical degradation in CoCrCuFeNi high-entropy alloy",
-  "authors": "Taeyoung Yoon; Taeyoung Yoon",
+  "authors": "Chanhyuk Moon; Taeyoung Yoon",
   "published": "2026-11-20",
   "source": "Nuclear Materials and Energy",
   "url": "https://doi.org/10.1016/j.nme.2026.102266",
@@ -10,9 +10,9 @@
   "cited_by": 0,
   "tags": "journal",
   "status": "indexed",
-  "license": "open access",
   "id": "p-097895c2e9",
   "added": 1795915084.382124,
   "added_by": "journal-ingester",
-  "format": "library-item.v1"
+  "format": "library-item.v1",
+  "license": "CC BY NC ND"
 }

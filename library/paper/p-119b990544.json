@@ -1,7 +1,7 @@
 {
   "kind": "paper",
   "title": "Cross-approach simulations of toroidal Alfvén eigenmode modulational instability and the generation of zonal fields",
-  "authors": "Xinran Xu; Jian Bao; W. J. Sun; Zekun Wang; L. Z. Guo; Chao Dong; Pengfei Liu; Jintao Cao; Wenlu Zhang; Zhihong Lin; Ding Li",
+  "authors": "Xinran Xu; Jian Bao; Wenjie Sun; Zekun Wang; Lizhe Guo; Chao Dong; Pengfei Liu; Jintao Cao; Wenlu Zhang; Zhihong Lin; Ding Li",
   "published": "2026-11-27",
   "source": "Nuclear Fusion",
   "url": "https://doi.org/10.1088/1741-4326/aec77f",
@@ -10,9 +10,9 @@
   "cited_by": 0,
   "tags": "journal",
   "status": "indexed",
-  "license": "open access",
   "id": "p-119b990544",
   "added": 1795915081.421288,
   "added_by": "journal-ingester",
-  "format": "library-item.v1"
+  "format": "library-item.v1",
+  "license": "CC BY"
 }

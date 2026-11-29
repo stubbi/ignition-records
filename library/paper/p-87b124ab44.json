@@ -10,9 +10,9 @@
   "cited_by": 6,
   "tags": "journal stellarator",
   "status": "indexed",
-  "license": "open access",
   "id": "p-87b124ab44",
   "added": 1795915080.0608351,
   "added_by": "journal-ingester",
-  "format": "library-item.v1"
+  "format": "library-item.v1",
+  "license": "CC BY"
 }

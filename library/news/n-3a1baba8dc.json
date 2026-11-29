@@ -11,5 +11,11 @@
   "added_by": "ignition",
   "summary_by": "ignition",
   "status": "listed",
-  "format": "library-item.v1"
+  "format": "library-item.v1",
+  "also": [
+    {
+      "url": "https://www.nikkei.com/article/DGXZQOUC184EX0Y6A111C2000000/",
+      "source": "Nikkei"
+    }
+  ]
 }

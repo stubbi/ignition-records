@@ -1,7 +1,7 @@
 {
   "kind": "paper",
   "title": "Experimental and numerical investigation of backstreaming positive ions in an RF-driven negative ion source",
-  "authors": "Yongjian Xu; Shan Wang; Jianglong Wei; Wei Liu; Xufeng Peng; Na Wang; Yuwen Yang; Zhihao Wang; An-Ke Fang; Bo Liu; Lin Yu; Sheng Min Pan; et al.",
+  "authors": "Yong-Jian 许 Xu 永建; Shan 王 Wang 杉; Jiang-Long 韦 Wei 江龙; Wei 刘 Liu 伟; Xu-Feng 彭 Peng 旭峰; Na 王 Wang 娜; Yu-Wen 杨 Yang 宇雯; Zhi-Hao 王 Wang 志豪; An-Ke 方 Fang 安可; Bo 刘 Liu 波; Ling 于 Yu 玲; Sheng-Min 潘 Pan 圣民; et al.",
   "published": "2026-11-26",
   "source": "Nuclear Fusion",
   "url": "https://doi.org/10.1088/1741-4326/aec27e",
@@ -10,9 +10,9 @@
   "cited_by": 0,
   "tags": "journal",
   "status": "indexed",
-  "license": "open access",
   "id": "p-5871c2f5a5",
   "added": 1795915080.633988,
   "added_by": "journal-ingester",
-  "format": "library-item.v1"
+  "format": "library-item.v1",
+  "license": "CC BY"
 }

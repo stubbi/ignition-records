@@ -1,7 +1,7 @@
 {
   "kind": "paper",
   "title": "Upgrade of the BX-U sequence control system using a digital I/O board",
-  "authors": "Akihito Ogawa; Akio Sanpei; Takeru INOUE; Shinichiro INAGAKI; Haruhiko HIMURA",
+  "authors": "Akihito Ogawa; Akio Sanpei; Takeru Inoue; Shinichiro Inagaki; Haruhiko Himura",
   "published": "2026-11-24",
   "source": "Fusion Engineering and Design",
   "url": "https://doi.org/10.1016/j.fusengdes.2026.116162",
@@ -10,9 +10,9 @@
   "cited_by": 0,
   "tags": "journal",
   "status": "indexed",
-  "license": "open access",
   "id": "p-b39cf44c97",
   "added": 1795915082.8899958,
   "added_by": "journal-ingester",
-  "format": "library-item.v1"
+  "format": "library-item.v1",
+  "license": "CC BY NC ND"
 }

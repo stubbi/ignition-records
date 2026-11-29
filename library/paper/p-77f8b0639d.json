@@ -1,7 +1,7 @@
 {
   "kind": "paper",
   "title": "Impacts of energetic ion on the unstable spectra of kinetic ballooning modes and zonal flow generation",
-  "authors": "W. J. Sun; Jian Bao; L. Z. Guo; Xinran Xu; Zekun Wang; Chao Dong; Wenlu Zhang; Jintao Cao; Pengfei Liu; Zhihong Lin; Ding Li",
+  "authors": "W.J. Sun; J. Bao; L.Z. Guo; X.R. Xu; Z.K. Wang; C. Dong; W.L. Zhang; J.T. Cao; P.F. Liu; Z. Lin; D. Li",
   "published": "2026-11-26",
   "source": "Nuclear Fusion",
   "url": "https://doi.org/10.1088/1741-4326/aec30d",
@@ -10,9 +10,9 @@
   "cited_by": 0,
   "tags": "journal",
   "status": "indexed",
-  "license": "open access",
   "id": "p-77f8b0639d",
   "added": 1795915080.6690514,
   "added_by": "journal-ingester",
-  "format": "library-item.v1"
+  "format": "library-item.v1",
+  "license": "CC BY"
 }

@@ -1,7 +1,7 @@
 {
   "kind": "paper",
   "title": "Edge ion heat flux as a key parameter of the L-H transition: insights from ion and electron heating experiments on TCV",
-  "authors": "L. Aucone; M. Cavedon; B. Labit; Pietro Vincenzi; Reinart Coosemans; L. Frassinetti; P. Hennequin; Terry Hoekstra; Anders Henry Nielsen; Francesco Pastore; M. Podestá; Alexander Simon Thrysøe; et al.",
+  "authors": "Lorenzo Aucone; Marco Cavedon; Benoit Labit; Pietro Vincenzi; Reinart Coosemans; Lorenzo Frassinetti; Pascale Hennequin; Terry Hoekstra; Anders Nielsen; Francesco Pastore; Mario Podesta; Alexander Simon Thrysøe; et al.",
   "published": "2026-11-19",
   "source": "Nuclear Fusion",
   "url": "https://doi.org/10.1088/1741-4326/aec465",
@@ -10,9 +10,9 @@
   "cited_by": 0,
   "tags": "journal",
   "status": "indexed",
-  "license": "open access",
   "id": "p-d26d1d6288",
   "added": 1795915081.0137198,
   "added_by": "journal-ingester",
-  "format": "library-item.v1"
+  "format": "library-item.v1",
+  "license": "CC BY"
 }

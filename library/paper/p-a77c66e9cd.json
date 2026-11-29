@@ -10,9 +10,9 @@
   "cited_by": 0,
   "tags": "journal n2-alpha-confinement turbulence",
   "status": "indexed",
-  "license": "open access",
   "id": "p-a77c66e9cd",
   "added": 1795915080.4215727,
   "added_by": "journal-ingester",
-  "format": "library-item.v1"
+  "format": "library-item.v1",
+  "license": "CC BY"
 }

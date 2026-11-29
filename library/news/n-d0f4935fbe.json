@@ -11,5 +11,15 @@
   "added_by": "ignition",
   "summary_by": "ignition",
   "status": "listed",
-  "format": "library-item.v1"
+  "format": "library-item.v1",
+  "also": [
+    {
+      "url": "https://www.fusionindustryassociation.org/iaea-releases-2026-world-fusion-outlook/",
+      "source": "Fusion Industry Association"
+    },
+    {
+      "url": "https://www.iaea.org/newscenter/news/world-fusion-outlook-2026-ai-the-us-80-billion-financing-challenge-and-future-deployment-scenarios",
+      "source": "IAEA"
+    }
+  ]
 }

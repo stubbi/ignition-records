@@ -1,7 +1,7 @@
 {
   "kind": "paper",
   "title": "Core-edge integration of negative triangularity plasmas in TCV",
-  "authors": "O. Février; G. Durr-Legoupil-Nicoud; C.E. Contré; Riccardo Ian Morgan; O. Sauter; C. Theiler; S. Coda; A. Perek; H. Reimerdes; E. Tonello; Benjamin Vincent; M. Zurita; et al.",
+  "authors": "O. Février; G. Durr-Legoupil-Nicoud; C.E. Contré; R.I. Morgan; O. Sauter; C. Theiler; S. Coda; A. Perek; H. Reimerdes; E. Tonello; B. Vincent; M. Zurita; et al.",
   "published": "2026-11-20",
   "source": "Nuclear Fusion",
   "url": "https://doi.org/10.1088/1741-4326/aeb89f",
@@ -10,9 +10,9 @@
   "cited_by": 0,
   "tags": "journal",
   "status": "indexed",
-  "license": "open access",
   "id": "p-d6718cb078",
   "added": 1795915081.072763,
   "added_by": "journal-ingester",
-  "format": "library-item.v1"
+  "format": "library-item.v1",
+  "license": "CC BY"
 }

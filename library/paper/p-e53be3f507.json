@@ -1,7 +1,7 @@
 {
   "kind": "paper",
   "title": "Cross-machine density control experiments in DIII-D and KSTAR with relevance for ITER and FPPs",
-  "authors": "Andres Pajares; Hassan Al Khawaldeh; T. Pederson; Vincent Graber; Sai Tej Paruchuri; Eugenio Schuster; D. Shiraki; Francesca Turco; Andrew Oakleigh Nelson; J.-W. Juhn; SooHwan Park; O. Kudláček; et al.",
+  "authors": "Andres Pajares; Hassan Al Khawaldeh; T Pederson; Vincent Graber; Sai Tej Paruchuri; Eugenio Schuster; Daisuke Shiraki; Francesca Turco; Andrew Oakleigh Nelson; June-Woo Juhn; SooHwan Park; Ondrej Kudlacek; et al.",
   "published": "2026-11-24",
   "source": "Nuclear Fusion",
   "url": "https://doi.org/10.1088/1741-4326/aec613",
@@ -10,9 +10,9 @@
   "cited_by": 0,
   "tags": "journal",
   "status": "indexed",
-  "license": "open access",
   "id": "p-e53be3f507",
   "added": 1795915081.241131,
   "added_by": "journal-ingester",
-  "format": "library-item.v1"
+  "format": "library-item.v1",
+  "license": "CC BY"
 }

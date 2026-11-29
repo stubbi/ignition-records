@@ -1,7 +1,7 @@
 {
   "kind": "paper",
   "title": "Confinement property in the JT-60SA first operation phase",
-  "authors": "Ohtani Yoshiaki; Yoshida Maiko; Nakano Tomohide; Sano Ryuichi; Yokoyama Tatsuya; Wakatsuki Takuma; Inoue Shizuo; Urano Hajime",
+  "authors": "Y. Ohtani; M. Yoshida; T. Nakano; R. Sano; T. Yokoyama; T. Wakatsuki; S. Inoue; H. Urano",
   "published": "2026-11-26",
   "source": "Nuclear Fusion",
   "url": "https://doi.org/10.1088/1741-4326/aec27c",
@@ -10,9 +10,9 @@
   "cited_by": 0,
   "tags": "journal",
   "status": "indexed",
-  "license": "open access",
   "id": "p-1c825c2224",
   "added": 1795915080.300998,
   "added_by": "journal-ingester",
-  "format": "library-item.v1"
+  "format": "library-item.v1",
+  "license": "CC BY"
 }

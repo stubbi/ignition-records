@@ -1,7 +1,7 @@
 {
   "kind": "paper",
   "title": "Impact of helium cooling channels and flow channel inserts on magnetohydrodynamic mixed convection in a liquid metal blanket",
-  "authors": "Qi-Xian Hu; Xuan Zheng; Haibo Xu; Long Chen; Mingjiu Ni",
+  "authors": "Qi-Xian Hu; Xuan Zheng; Hai-Bo Xu; Long Chen; Ming-Jiu Ni",
   "published": "2026-11-26",
   "source": "Nuclear Fusion",
   "url": "https://doi.org/10.1088/1741-4326/aec30c",
@@ -10,9 +10,9 @@
   "cited_by": 0,
   "tags": "journal n3-breeding-blanket",
   "status": "indexed",
-  "license": "open access",
   "id": "p-018effa1d6",
   "added": 1795915080.9172297,
   "added_by": "journal-ingester",
-  "format": "library-item.v1"
+  "format": "library-item.v1",
+  "license": "CC BY"
 }

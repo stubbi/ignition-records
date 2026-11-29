@@ -10,9 +10,9 @@
   "cited_by": 2,
   "tags": "journal n3-breeding-blanket",
   "status": "indexed",
-  "license": "open access",
   "id": "p-c2cf740bf1",
   "added": 1795915082.5670216,
   "added_by": "journal-ingester",
-  "format": "library-item.v1"
+  "format": "library-item.v1",
+  "license": "CC BY NC ND"
 }

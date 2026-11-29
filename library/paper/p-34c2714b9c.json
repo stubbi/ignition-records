@@ -1,7 +1,7 @@
 {
   "kind": "paper",
   "title": "First divertor exposure experiments of a renewable boron pebble aggregate in DIII-D",
-  "authors": "Erick Martinez Loran; Angelica Ottaviano; Santhosh T. A. Kumar; Gabriel Brewster; R. Perillo; Dmitry L. Rudakov; Jun Ren; Jonathan D. Coburn; Robert D Kolasinski; Ryan Hood; Cedric Kar-Wai Tsui; Charles Lasnier; et al.",
+  "authors": "Erick Rolando Martinez Loran; Angelica Ottaviano; Santhosh Kumar; Gabriel Brewster; Renato Perillo; Dmitry L Rudakov; Jun Ren; Jonathan Coburn; Robert Kolasinski; Ryan Hood; Cedric Kar-Wai Tsui; Charles Lasnier; et al.",
   "published": "2026-11-25",
   "source": "Nuclear Fusion",
   "url": "https://doi.org/10.1088/1741-4326/aec6b1",
@@ -10,9 +10,9 @@
   "cited_by": 0,
   "tags": "journal",
   "status": "indexed",
-  "license": "open access",
   "id": "p-34c2714b9c",
   "added": 1795915080.3582573,
   "added_by": "journal-ingester",
-  "format": "library-item.v1"
+  "format": "library-item.v1",
+  "license": "CC BY"
 }

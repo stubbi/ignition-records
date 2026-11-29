@@ -11,5 +11,11 @@
   "added_by": "ignition",
   "summary_by": "ignition",
   "status": "listed",
-  "format": "library-item.v1"
+  "format": "library-item.v1",
+  "also": [
+    {
+      "url": "https://www.world-nuclear-news.org/articles/pacific-fusion-secures-key-licence-for-new-mexico-campus",
+      "source": "World Nuclear News"
+    }
+  ]
 }

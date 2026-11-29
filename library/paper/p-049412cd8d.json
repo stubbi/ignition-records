@@ -1,7 +1,7 @@
 {
   "kind": "paper",
   "title": "Microstructure-Dependent surface degradation under deuterium plasma Exposure: A comparative study of DS-W, APS-W, and PW",
-  "authors": "Hamna Rasheed; Xingli Wang; Guanchao Yin; Qilai Zhou; Yiming Lv; Zifeng Deng; Zhilu Liu; Jieyao He; Wei Cao; Zongxiao Guo; Fan Wang; Yunming Qiu; et al.",
+  "authors": "Hamna Rasheed; Xingli Wang; Guanchao Yin; Qilai Zhou; Yiming Lyu; Zifeng Deng; Zhilu Liu; Jieyao He; Wei Cao; Zongxiao Guo; Fan Wang; Yunming Qiu; et al.",
   "published": "2026-11-21",
   "source": "Nuclear Materials and Energy",
   "url": "https://doi.org/10.1016/j.nme.2026.102269",
@@ -10,9 +10,9 @@
   "cited_by": 0,
   "tags": "journal",
   "status": "indexed",
-  "license": "open access",
   "id": "p-049412cd8d",
   "added": 1795915084.4013178,
   "added_by": "journal-ingester",
-  "format": "library-item.v1"
+  "format": "library-item.v1",
+  "license": "CC BY NC"
 }
