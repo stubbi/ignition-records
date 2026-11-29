@@ -1,7 +1,7 @@
 {
   "kind": "paper",
   "title": "CoilStellaration: A Dataset and Benchmark for Engineering-Aware Stellarator Coilset Generation",
-  "authors": "J.-H. Ewers; N. Foppiani; S. A. Cadena; A. Merlo",
+  "authors": "J.-H. Ewers; S. A. Cadena; N. Foppiani; A. Merlo",
   "published": "2026-11",
   "source": "arXiv (Proxima Fusion)",
   "url": "https://arxiv.org/abs/2611.12689",
