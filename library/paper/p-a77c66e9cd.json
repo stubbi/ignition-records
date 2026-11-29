@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Linear and nonlinear benchmark of gyrokinetic simulation of energetic particle driven toroidal Alfvén eigenmodes in ITPA TAE benchmark case",
+  "authors": "Youjun Hu; Yang Chen; Lei Ye; Zhiyong Qiu; Youwen Sun",
+  "published": "2026-11-24",
+  "source": "Nuclear Fusion",
+  "url": "https://doi.org/10.1088/1741-4326/aec02d",
+  "doi": "10.1088/1741-4326/aec02d",
+  "ext_id": "https://openalex.org/W7202147622",
+  "cited_by": 0,
+  "tags": "journal n2-alpha-confinement turbulence",
+  "status": "indexed",
+  "license": "open access",
+  "id": "p-a77c66e9cd",
+  "added": 1795915080.4215727,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

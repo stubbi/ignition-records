@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Multiphysics tritium transport modelling of the ARC breeding blanket with FESTIM",
+  "authors": "James Dark; Arpan Sircar; Jin Whan Bae; Jørgen S. Dokken; Rémi Delaporte-Mathurin",
+  "published": "2026-11-21",
+  "source": "Fusion Engineering and Design",
+  "url": "https://doi.org/10.1016/j.fusengdes.2026.116159",
+  "doi": "10.1016/j.fusengdes.2026.116159",
+  "ext_id": "https://openalex.org/W7201851125",
+  "cited_by": 2,
+  "tags": "journal n3-breeding-blanket",
+  "status": "indexed",
+  "license": "open access",
+  "id": "p-c2cf740bf1",
+  "added": 1795915082.5670216,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "A fully electromagnetic hybrid PIC-fluid model for predictive fusion neutron yield in dense plasma focus",
+  "authors": "Yinjian Zhao; Zhe Liu; Qiang Sun; Qianhong Zhou; Guangrui Sun",
+  "published": "2026-11-20",
+  "source": "Nuclear Fusion",
+  "url": "https://doi.org/10.1088/1741-4326/aebda4",
+  "doi": "10.1088/1741-4326/aebda4",
+  "ext_id": "https://openalex.org/W7154011722",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "open access",
+  "id": "p-0920972d56",
+  "added": 1795915080.333149,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

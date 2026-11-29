@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Augmenting the extrapolation capability of disruption prediction to extended parameter regimes by predict-first neural network",
+  "authors": "Zongyu Yang; W.L. Zhong; Jiyuan Li; Yihang Chen; Da Li; Junzhao zhang; Xia Fan; B Li; 张轶泼; Y B Dong; F.J. Artola; T.F. Sun; et al.",
+  "published": "2026-11-27",
+  "source": "Nuclear Fusion",
+  "url": "https://doi.org/10.1088/1741-4326/aec306",
+  "doi": "10.1088/1741-4326/aec306",
+  "ext_id": "https://openalex.org/W7235330089",
+  "cited_by": 0,
+  "tags": "journal n6-plasma-prediction",
+  "status": "indexed",
+  "license": "open access",
+  "id": "p-c0178984d8",
+  "added": 1795915080.7101183,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

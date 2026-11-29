@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Hierarchical multi-to-single-modal knowledge distillation for disruption prediction in EAST",
+  "authors": "Qiang Chen; Xiao Wang; Hao Si; Qingquan Yang; Meiwen Chen; Jianhua Yang; Xiaofeng Han; Yunhu Jia; Ran Chen; Liang Wang; Jin Tang; GuoSheng Xu",
+  "published": "2026-11-23",
+  "source": "Nuclear Fusion",
+  "url": "https://doi.org/10.1088/1741-4326/aec576",
+  "doi": "10.1088/1741-4326/aec576",
+  "ext_id": "https://openalex.org/W7167612339",
+  "cited_by": 1,
+  "tags": "journal n6-plasma-prediction",
+  "status": "indexed",
+  "license": "open access",
+  "id": "p-d1086e7b66",
+  "added": 1795915080.1849575,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

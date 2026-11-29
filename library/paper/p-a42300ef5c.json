@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Real-time control vs data acquisition in long-lasting experiments: The SPIDER experience",
+  "authors": "Gabriele Manduchi; N. Ferron; C. Taliercio; N. Cruz; Rita Sabrina Delogu; A. Luchetta; Martini G.; Luca Trevisan",
+  "published": "2026-11-25",
+  "source": "Fusion Engineering and Design",
+  "url": "https://doi.org/10.1016/j.fusengdes.2026.116164",
+  "doi": "10.1016/j.fusengdes.2026.116164",
+  "ext_id": "https://openalex.org/W7172390427",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "open access",
+  "id": "p-a42300ef5c",
+  "added": 1795915082.6693194,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

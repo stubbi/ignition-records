@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Exact force-free three-dimensional toroidal equilibria and the sawtooth q(0) problem",
+  "authors": "W. Sengupta; A. Bhattacharjee; T. J. Klotz; A. O. Brown",
+  "published": "2026-11-23",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2611.31603",
+  "arxiv": "2611.31603",
+  "summary": "We construct exact, closed-form solutions of curl of B=lambda B with nested toroidal flux surfaces around a closed magnetic axis, finite rotational transform and, in general, no continuous Euclidean symmetry.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv equilibrium tokamak",
+  "status": "indexed",
+  "id": "p-bff8064c30",
+  "added": 1795915079.4409738,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

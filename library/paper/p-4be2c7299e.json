@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Edge transport mechanisms in small-ELM and type-I ELM regimes at JET using global gyrokinetic simulations",
+  "authors": "Mattia Dicorato; Jeronimo Garcia; Tobias Görler; Elena de la Luna; Gabriele Merlo; Emiliano Fable; Frank Jenko; Žiga Štancar; Luca Garzotti; Vito K. Zotta; Fernanda Rimini; Domenico Frigione; JET Contributors; the EUROfusion Tokamak Exploitation Team",
+  "published": "2026-11-20",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2611.27566",
+  "arxiv": "2611.27566",
+  "summary": "To explore tokamak operating regimes that combine high energy confinement with edge dynamics relevant for ITER, new regimes with small edge-localized modes (ELMs), referred to as baseline small-ELM (BSE), have been obtained at JET with the Be wall and W divertor.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv equilibrium tokamak turbulence",
+  "status": "indexed",
+  "id": "p-4be2c7299e",
+  "added": 1795915079.624975,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

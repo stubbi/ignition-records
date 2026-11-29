@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Reconciling chemical models of X-ray Thomson Scattering with the Bethe f -sum rule",
+  "authors": "Maximilian Böhme; Paul Hamann; Veronika Kruse; Hannah M. Bellenbaum; Armin Bergermann; D. T. Bishel; Thomas Gawne; Dirk O. Gericke; Zhandos A. Moldabekov; Pontus Svensson; Jan Vorberger; Tobias Dornheim",
+  "published": "2026-11-19",
+  "source": "Plasma Physics and Controlled Fusion",
+  "url": "https://doi.org/10.1088/1361-6587/aec47b",
+  "doi": "10.1088/1361-6587/aec47b",
+  "ext_id": "https://openalex.org/W7171902039",
+  "cited_by": 1,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "open access",
+  "id": "p-17d708c9fb",
+  "added": 1795915081.922475,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

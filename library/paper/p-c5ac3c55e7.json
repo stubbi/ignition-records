@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "On nonlinear saturation of toroidal Alfvén eigenmode due to thermal plasma nonlinearities",
+  "authors": "Ningfei Chen; T. Hayward-Schneider; F. Zonca; Zhiyong Qiu; Zhixin Lu; Matteo Valerio Falessi; Xin Wang; A. Biancalani; A. Mishchenko; A. Bottino; P. Lauber",
+  "published": "2026-11-24",
+  "source": "Nuclear Fusion",
+  "url": "https://doi.org/10.1088/1741-4326/aec616",
+  "doi": "10.1088/1741-4326/aec616",
+  "ext_id": "https://openalex.org/W7154695227",
+  "cited_by": 1,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "open access",
+  "id": "p-c5ac3c55e7",
+  "added": 1795915080.1609871,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

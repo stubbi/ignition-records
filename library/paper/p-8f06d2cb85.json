@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "First experimental observation of ‘Staircase’ high confinement mode in tokamak plasma",
+  "authors": "Y. Zhang; Zhibin Guo; Xiaogang Wang; Chao Li; Yiren Zhu; G.Q. Dong; Yifeng Wang; Zeyu Li; M. Choi; LI Zhengji; Zhuo Wang; Na Wu; et al.",
+  "published": "2026-11-19",
+  "source": "Nuclear Fusion",
+  "url": "https://doi.org/10.1088/1741-4326/aebcf9",
+  "doi": "10.1088/1741-4326/aebcf9",
+  "ext_id": "https://openalex.org/W7225164885",
+  "cited_by": 0,
+  "tags": "journal tokamak",
+  "status": "indexed",
+  "license": "open access",
+  "id": "p-8f06d2cb85",
+  "added": 1795915080.4450383,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Integrated simulation and instability analysis of drift wave turbulence for the hot ion mode on HL-3 tokamak",
+  "authors": "Yukun Shu; Wei Chen; LI Zhengji; Baolong Hao; Zhuo Wang; D.L. Yu; W. Y. Zhai; T. Wu; 李永高; Y. Zhang; P.W. Shi; Xiaolong Zhu; et al.",
+  "published": "2026-11-27",
+  "source": "Nuclear Fusion",
+  "url": "https://doi.org/10.1088/1741-4326/aec0b5",
+  "doi": "10.1088/1741-4326/aec0b5",
+  "ext_id": "https://openalex.org/W7225821688",
+  "cited_by": 0,
+  "tags": "journal tokamak",
+  "status": "indexed",
+  "license": "open access",
+  "id": "p-7d6ed465ac",
+  "added": 1795915080.6050014,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

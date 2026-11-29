@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "CHORD: Learning Latent Spaces for Constrained Stellarator Design",
+  "authors": "Santiago A. Cadena; Andrea Merlo",
+  "published": "2026-11-23",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2611.31486",
+  "arxiv": "2611.31486",
+  "summary": "In high-dimensional, PDE-constrained design, interpolating between known feasible solutions can reveal trade-offs without repeating expensive optimization campaigns.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv stellarator",
+  "status": "indexed",
+  "id": "p-6f48728a42",
+  "added": 1795915079.4729245,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

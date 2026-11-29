@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Design and experimental validation of a 17 kA, 5 mH pulse inductor for the TT-1 tokamak heating-field power supply",
+  "authors": "Jian Zhang; Wendi Fan; Rui Guan; Haozhang Sun; Fei Guo; Yiyun Huang",
+  "published": "2026-11-20",
+  "source": "Fusion Engineering and Design",
+  "url": "https://doi.org/10.1016/j.fusengdes.2026.116158",
+  "doi": "10.1016/j.fusengdes.2026.116158",
+  "ext_id": "https://openalex.org/W7212458892",
+  "cited_by": 0,
+  "tags": "journal tokamak",
+  "status": "indexed",
+  "license": "open access",
+  "id": "p-67feae5052",
+  "added": 1795915082.7012775,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

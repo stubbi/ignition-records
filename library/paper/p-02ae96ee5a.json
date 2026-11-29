@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Optimized finite- β tokamak-stellarator hybrid configurations achieved by planar dipole-field coils",
+  "authors": "Yihui Liang; Hengqian Liu; Guodong Yu; Zhenyu Zhou; Caoxiang Zhu; Yao Zhou",
+  "published": "2026-11-27",
+  "source": "Nuclear Fusion",
+  "url": "https://doi.org/10.1088/1741-4326/aec30b",
+  "doi": "10.1088/1741-4326/aec30b",
+  "ext_id": "https://openalex.org/W7169553736",
+  "cited_by": 1,
+  "tags": "coils journal stellarator tokamak",
+  "status": "indexed",
+  "license": "open access",
+  "id": "p-02ae96ee5a",
+  "added": 1795915080.2129855,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

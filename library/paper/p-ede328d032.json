@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Theory of correlation short pulse reflectometry",
+  "authors": "O. Krutkin; S. Brunner; S. Coda",
+  "published": "2026-11-25",
+  "source": "Nuclear Fusion",
+  "url": "https://doi.org/10.1088/1741-4326/aec6b2",
+  "doi": "10.1088/1741-4326/aec6b2",
+  "ext_id": "https://openalex.org/W7239789161",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "open access",
+  "id": "p-ede328d032",
+  "added": 1795915081.3170633,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

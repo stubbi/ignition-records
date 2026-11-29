@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Suppressed stiffness of energetic particle transport due to thermal plasma nonlinearity in tokamak plasmas",
+  "authors": "Guo Meng; Zhixin Lu; Gengxian Li",
+  "published": "2026-11-19",
+  "source": "Plasma Physics and Controlled Fusion",
+  "url": "https://doi.org/10.1088/1361-6587/aec47d",
+  "doi": "10.1088/1361-6587/aec47d",
+  "ext_id": "https://openalex.org/W7164823561",
+  "cited_by": 0,
+  "tags": "journal n2-alpha-confinement tokamak",
+  "status": "indexed",
+  "license": "open access",
+  "id": "p-76d9d71006",
+  "added": 1795915081.969248,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

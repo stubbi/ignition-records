@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Design and implementation of an event-based program announcement service for wendelstein 7-X",
+  "authors": "M. Grahl; Anett Spring; T. Andreeva; Torsten Bluhm; D. Böckenhoff; B. Buttenschön; J. Geiger; M. Grün; A. Holtz; C. Klug; H. Laqua; A. Malinowski; et al.",
+  "published": "2026-11-24",
+  "source": "Fusion Engineering and Design",
+  "url": "https://doi.org/10.1016/j.fusengdes.2026.116175",
+  "doi": "10.1016/j.fusengdes.2026.116175",
+  "ext_id": "https://openalex.org/W7164619265",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "open access",
+  "id": "p-1748163448",
+  "added": 1795915082.5921066,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

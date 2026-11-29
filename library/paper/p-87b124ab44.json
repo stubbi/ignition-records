@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Bayesian optimization of stellarator alpha-particle confinement using data-informed parameter spaces and dimensionality reduction",
+  "authors": "Matt Landreman; Michael Czekanski; Andrew Giuliani; Byoungchan Jang; Rory Conlin",
+  "published": "2026-11-23",
+  "source": "Nuclear Fusion",
+  "url": "https://doi.org/10.1088/1741-4326/aec575",
+  "doi": "10.1088/1741-4326/aec575",
+  "ext_id": "https://openalex.org/W7165369478",
+  "cited_by": 6,
+  "tags": "journal stellarator",
+  "status": "indexed",
+  "license": "open access",
+  "id": "p-87b124ab44",
+  "added": 1795915080.0608351,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

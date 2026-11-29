@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Parameter scan of multi-fluid equilibria in rotating p-11B plasmas: Effects on fusion power and Bremsstrahlung losses",
+  "authors": "Xingyu Li; Huasheng Xie; Lai Wei; Zhengxiong Wang",
+  "published": "2026-11-23",
+  "source": "Nuclear Fusion",
+  "url": "https://doi.org/10.1088/1741-4326/aec577",
+  "doi": "10.1088/1741-4326/aec577",
+  "ext_id": "https://openalex.org/W7169605604",
+  "cited_by": 1,
+  "tags": "equilibrium journal",
+  "status": "indexed",
+  "license": "open access",
+  "id": "p-b357bf7ac3",
+  "added": 1795915080.2395556,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

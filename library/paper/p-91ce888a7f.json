@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Effects of 3D-printed capsule materials on activation foil measurements for neutron yield assessment in nuclear fusion",
+  "authors": "D. Lobelo; E. Panontin; X. F. Wang; I. Holmes; Davide Pettinari; Prasoon Raj; J. Rice; R. A. Tinguely",
+  "published": "2026-11-20",
+  "source": "Fusion Engineering and Design",
+  "url": "https://doi.org/10.1016/j.fusengdes.2026.116105",
+  "doi": "10.1016/j.fusengdes.2026.116105",
+  "ext_id": "https://openalex.org/W7134276525",
+  "cited_by": 4,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "open access",
+  "id": "p-91ce888a7f",
+  "added": 1795915082.5348353,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

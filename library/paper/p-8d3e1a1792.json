@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "CNN-Based Locked Mode Detection and Prospects for Prediction Utilizing Density Fluctuation Signals",
+  "authors": "Randall Clark; Maxim Nurgaliev; Georgy Subbotin; Jie Chen; Terry L. Rhodes; Dmitri M. Orlov",
+  "published": "2026-11-20",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2611.28266",
+  "arxiv": "2611.28266",
+  "summary": "The deceleration of Magnetohydrodynamic (MHD) modes in tokamak plasmas is an observed behavior commonly associated with growing mode amplitude.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv n6-plasma-prediction tokamak",
+  "status": "indexed",
+  "id": "p-8d3e1a1792",
+  "added": 1795915079.5569499,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

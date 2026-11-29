@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Single-Shot Single-Stage Stellarators",
+  "authors": "Pedro F. Gil; Lanke Fu; Alan A. Kaptanoglu",
+  "published": "2026-11-21",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2611.29090",
+  "arxiv": "2611.29090",
+  "summary": "In stellarator design, the plasma and the coils are so geometrically complex that they are usually designed separately, so that a high-performance plasma may be impossible to reproduce with coils that can actually be manufactured and assembled.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv coils stellarator tokamak",
+  "status": "indexed",
+  "id": "p-29cc5ce2ef",
+  "added": 1795915079.5249977,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

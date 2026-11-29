@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Analysis of solid boron injection for ITER",
+  "authors": "F. Effenberg; Joseph A. Snipes; F. Nespoli; R. Lunsford; Jonathan Van Blarcum; Manni Jia; Heinke Frerichs; A. Bortolon; K. Schmid; T. Wauters",
+  "published": "2026-11-21",
+  "source": "Nuclear Materials and Energy",
+  "url": "https://doi.org/10.1016/j.nme.2026.102258",
+  "doi": "10.1016/j.nme.2026.102258",
+  "ext_id": "https://openalex.org/W7225722526",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "open access",
+  "id": "p-64c5783e97",
+  "added": 1795915084.2949934,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}
