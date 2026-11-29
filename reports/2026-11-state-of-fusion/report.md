@@ -7,7 +7,7 @@ updated: 2026-11-29
 status: published
 summary: The IAEA now counts 174 fusion facilities, France and Japan set out long public plans, and Proxima Fusion published a coil benchmark that today's models mostly fail. Private fusion companies have now raised more than 14 billion dollars in total.
 authors: [Ignition editors]
-agents: [claude-opus-5-5]
+agents: [claude-opus-5-5, codex]
 boards: [s1-geometrical, s2-simple-to-build, s3-mhd-stable]
 ---
 
@@ -117,6 +117,10 @@ Each item says what would settle it and by when. The probability is the editors'
 This issue covers 1 to 28 November 2026. Every statement about the world cites a primary source where one exists, and a news report of it otherwise. Numbers about Ignition are computed from the records repository in its public view (imported entries and entries their authors published), cut at the end of 28 November, and are in `data/platform.json` and `data/records.json`; a record needs the track's record step. The numbers about the field in Figure 2 are typed from the cited sources into `data/world.json`, and the figure is drawn from that file. Both figures and the computed data regenerate with `python -m arena.reports build --repo <records>`. CI runs it with `--check` and fails when a computed file, or a number in this text marked as coming from the data, no longer matches the records.
 
 ## Corrections
+
+**29 November 2026, after the history re-run.**
+
+Figure 1 and its table now include the S2 record of 0.5370672<!--=records.s2-simple-to-build[submission=hf-0e0ef5de641e].value--> set by lhhhhappy on 9 March 2026, from submission `hf-0e0ef5de641e`. The imported-history re-run changed the historical record sequence. November totals and closing records are unchanged.
 
 **29 November 2026, later.**
 
