@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "A 2D fluid model in BOUT++/Hermes-3 for simulating detached divertor plasmas in tokamaks",
+  "authors": "Malamas Tsagkaridis; Ben Dudson; Mike Kryjak; Nami Li; Xueqiao Xu",
+  "published": "2026-11-25",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2611.34717",
+  "arxiv": "2611.34717",
+  "summary": "Detached divertor operation is essential for controlling target heat fluxes in future high-power tokamaks.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv tokamak",
+  "status": "proposed",
+  "id": "p-a50f6d9d70",
+  "added": 1795911888.879201,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}
