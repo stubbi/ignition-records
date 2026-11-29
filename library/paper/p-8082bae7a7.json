@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Global self-organisation via driven interchange turbulence in a hard-core Z-pinch",
+  "authors": "Jonathan Squire; Christopher Hill; Laoisa Huckle",
+  "published": "2026-11-25",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2611.33618",
+  "arxiv": "2611.33618",
+  "summary": "Whereas most magnetic-confinement concepts seek to suppress turbulent transport, the levitated dipole exploits it, with plasma turbulently self-organising to concentrate into the stronger-field region near the levitating coil.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv coils",
+  "status": "proposed",
+  "id": "p-8082bae7a7",
+  "added": 1795911889.0957174,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}
