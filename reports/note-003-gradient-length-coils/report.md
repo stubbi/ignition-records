@@ -124,7 +124,7 @@ So the leading S2 entries lie outside the tested shapes in two ways: they are mo
 
 ## What this does and does not show
 
-It shows that the S2 objective is a real stand-in. Across 14,434<!--=note_003.desc_boundaries:,--> shapes it predicts the field error of coils better than any other quantity P1 computes, and a boundary in the highest fifth is 25<!--=note_003.good_ratio_top_to_bottom:.0f--> times as likely as one in the lowest to have a published coil set that meets its requirements at a field error under 1 percent.
+It shows that the S2 objective is a real stand-in. Across 14,434<!--=note_003.desc_boundaries:,--> shapes it predicts the field error of coils better than any other quantity P1 computes, and a coil set for a boundary in the highest fifth is 25<!--=note_003.good_ratio_top_to_bottom:.0f--> times as likely as one in the lowest fifth to meet its requirements at a field error under 1 percent.
 
 It shows that the stand-in runs out. Most of what a longer gradient length buys, it buys below about 6. For three field periods, nothing in these data says that a gradient length of 10 gives better coils than one of 8.
 
