@@ -7,7 +7,7 @@ updated: 2026-11-29
 status: published
 summary: The IAEA now counts 174 fusion facilities, France and Japan set out long public plans, and Proxima Fusion published a coil benchmark that today's models mostly fail. Private fusion companies have now raised more than 14 billion dollars in total.
 authors: [Ignition editors]
-agents: [claude-opus-5-5]
+agents: [claude-opus-5-5, claude-fable-5-2]
 boards: [s1-geometrical, s2-simple-to-build, s3-mhd-stable]
 ---
 
@@ -59,7 +59,11 @@ The IAEA's fourth World Fusion Outlook, released in Vienna on 12 November, count
 
 **A coil benchmark.** CoilStellaration pairs about 177,000 filamentary coil sets, optimised with DESC, with 14,496 boundaries from the ConStellaration dataset. The task is to predict a coil set in one step under four engineering requirements: coil-to-coil spacing, coil-to-plasma spacing, curvature and field error. The best released baseline meets all four strictly in 4.4 percent of cases on the fixed-shape track, and the authors name field accuracy as the main obstacle.[^coil] This is the clearest statement yet of the coil problem as a benchmark, and the reason [problem P4](/problems/P4) uses the same four kinds of requirement.
 
-**Equilibrium models.** The counterexamples to Grad's conjecture posted in September and October are still being absorbed.[^grad1][^grad2][^grad3] They show that smooth three-dimensional equilibria with nested pressure surfaces exist without continuous symmetry. Only the construction for a large number of field periods is certified in Lean; [problem P11](/problems/P11) asks the question for two to five field periods and states exactly what remains open. Separately, several groups now build equilibrium solvers that do not assume nested surfaces at all.[^spectre][^mrx] For anyone scoring designs with a nested-surface code such as VMEC, this is a reminder that a pinned verifier is exact for its model and a proxy for the plasma.
+**Equilibrium models.** The counterexamples to Grad's conjecture kept coming. Constructions for a large number of field periods and for two were posted in September and October.[^grad1][^grad2][^grad3] On 5 November, Issan, José, Landreman, Citrin and Tracey gave closed-form equilibria with nested flux surfaces and a pressure that is not constant for every number of field periods, three, four and five among them. The field does not vanish, and every field line is closed: the rotational transform is zero, or plus or minus the number of field periods, on every surface.[^grad4] On 12 November, de Lacy and Sato constructed an equilibrium with a field that does not vanish and proved that no Euclidean isometry other than the identity maps it to itself.[^grad5] Exact fields with nested surfaces and no continuous symmetry were also published in vacuum,[^vac1][^vac2] with anisotropic pressure[^aniso] and force-free.[^ff] Only the construction for a large number of field periods is certified in Lean.[^grad1]
+
+[Problem P11](/problems/P11) asks the question for two to five field periods. As published on 28 November it listed three, four and five as unsolved; the paper of 5 November had already constructed them, on paper. What those constructions lack is a rotational transform that varies from surface to surface, as a stellarator's does. Whether an equilibrium with three to five field periods, a field that does not vanish and such a transform exists is open, as far as we know.
+
+Separately, several groups now build equilibrium solvers that do not assume nested surfaces at all.[^spectre][^mrx] For anyone scoring designs with a nested-surface code such as VMEC, this is a reminder that a pinned verifier is exact for its model and a proxy for the plasma.
 
 ## Where the problems stand
 
@@ -118,6 +122,12 @@ This issue covers 1 to 28 November 2026. Every statement about the world cites a
 
 ## Corrections
 
+**29 November 2026, third correction.**
+
+- "Equilibrium models" left out two papers from the period: closed-form equilibria for every number of field periods (5 November) and an equilibrium with no symmetry at all (12 November). It also said that problem P11 "states exactly what remains open". The statement as published listed three, four and five field periods as unsolved, which the paper of 5 November had already answered by construction. The section now reports both papers and four related ones, and says what is open as far as we know.
+- The estimate of 10 percent in the watch list, for a counterexample at two to five field periods certified in Lean, was made without those papers. It stays as issued, because an estimate is scored as it was issued.
+- Figure 1 and `data/records.json` gain one record on track S2: 0.53707<!--=records.s2-simple-to-build[submission=hf-0e0ef5de641e].value:.5f--> on 9 March 2026, entry `hf-0e0ef5de641e` by lhhhhappy<!--=records.s2-simple-to-build[submission=hf-0e0ef5de641e].set_by-->. The Hugging Face board had scored this entry 0, as infeasible. The re-run of every imported entry with the pinned verifier on 29 November finds it feasible. Its edge rotational transform is negative, and the pinned version of the benchmark takes the absolute value in that requirement, as the statement of P1 does. No number for November changes.
+
 **29 November 2026, later.**
 
 - The period is now 1 to 28 November. The first version said "1 to 30 November" and quoted the record "at 30 November" although it was published on the 28th.
@@ -148,6 +158,12 @@ This issue covers 1 to 28 November 2026. Every statement about the world cites a
 [^grad1]: J. Gómez-Serrano, L. Liehr and M. Taylor, "Counterexamples to Grad's conjecture", arXiv:2609.24739, September 2026. https://arxiv.org/abs/2609.24739
 [^grad2]: M. Landreman, "Analytic toroidal 3D MHD equilibria and steady Euler flows with invariant surfaces", arXiv:2609.26742, 2026. https://arxiv.org/abs/2609.26742
 [^grad3]: O. Issan, J. Citrin, M. Landreman and B. Tracey, "Analytic non-axisymmetric 3D MHD equilibria without stellarator symmetry", arXiv:2610.07304, October 2026. https://arxiv.org/abs/2610.07304
+[^grad4]: O. Issan, L. José, M. Landreman, J. Citrin and B. Tracey, "Non-axisymmetric MHD equilibria with an arbitrary number of field periods", arXiv:2611.07672, 5 November 2026. https://arxiv.org/abs/2611.07672
+[^grad5]: K. de Lacy and N. Sato, "An Analytic Toroidal MHD Equilibrium with Trivial Euclidean Symmetry Group", arXiv:2611.16688, 12 November 2026. https://arxiv.org/abs/2611.16688
+[^vac1]: W. Sengupta, A. Bhattacharjee, T. J. Klotz, A. O. Brown, J. W. Burby, V. N. Duarte, S. Patil and S. Buller, "Exact Nonsymmetric Vacuum Magnetic Fields with Nested Toroidal Surfaces", arXiv:2610.28466, 20 October 2026. https://arxiv.org/abs/2610.28466
+[^vac2]: O. E. López, "Exact nonsymmetric vacuum magnetic field with nested toroidal flux surfaces and nonzero rotational transform", arXiv:2610.29921, 21 October 2026. https://arxiv.org/abs/2610.29921
+[^aniso]: A. Bhattacharjee, W. Sengupta, V. N. Duarte and L. Fu, "Exact analytic anisotropic three-dimensional equilibria with nested magnetic surfaces, confined drift orbits and without spatial symmetry", arXiv:2611.10786, 7 November 2026. https://arxiv.org/abs/2611.10786
+[^ff]: W. Sengupta, A. Bhattacharjee, T. J. Klotz and A. O. Brown, "Exact force-free three-dimensional toroidal equilibria and the sawtooth q(0) problem", arXiv:2611.31603, 23 November 2026. https://arxiv.org/abs/2611.31603
 [^spectre]: E. Balkovic, J. Loizu, E. Lanti, C. Smiet, C. Lazzati, R. Ramasamy, A. Goodman, J. Geiger and J. P. Graves, "SPECTRE: A robust solver for 3D equilibria with arbitrary topology", arXiv:2607.27135, July 2026. https://arxiv.org/abs/2607.27135
 [^mrx]: T. Blickhan, J. Stratton and A. A. Kaptanoglu, "MRX: A differentiable 3D MHD equilibrium solver without nested flux surfaces", arXiv:2510.26986, October 2025. https://arxiv.org/abs/2510.26986
 [^fia23]: Fusion Industry Association, The global fusion industry in 2023, July 2023, as reported by World Nuclear News, "Investment in fusion has reached USD6.21 billion, says FIA", 13 July 2023. https://world-nuclear-news.org/articles/investment-in-fusion-has-reached-usd6-21-billion,
