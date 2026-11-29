@@ -1,0 +1,12 @@
+run	trial	coord	delta	minor_scale	fidelity	status	feasible	score	objective	max_normalized_violation	aspect_ratio	edge_iota_per_nfp	qi_residual	edge_mirror_ratio	max_elongation	elapsed_s	decision
+1	0	seed	0	1.000000000000	official	ok	True	0.6955790210928834	13.911580421857668	0.008000009402904773	10.080000094029048	0.2984282082580225	0.00010003871070934442	0.20101122781176456	5.033488462988183	281.3	baseline
+1	1	rc:0:1@4e-4	0.0004	0.999979887989	official	ok	True	0.6952266573242302	13.904533146484603	0.007989999999998786	10.079899999999988	0.29852853877814084	0.00010120132496541289	0.2010806388257683	5.033465115801973	273.1	discard
+1	2	rc:0:1@4e-4	-0.0004	1.000039951664	official	fault										0	discard (fault: the kernel killed the worker for memory in the QI step, about 4.8 GB peak)
+1	3	zs:0:1@4e-4	0.0004	1.000009919826	official	rejected										267.5	not a verdict (MemoryError under my own 3.5 GB address-space cap, allocating 1.54 GiB in the QI step; re-run in run 3)
+2	2	rc:0:1@4e-4	-0.0004	1.000039951664	official	ok	True	0.695134452463987	13.90268904927974	0.007990000000004115	10.079900000000041	0.2983279625977204	9.941902875848973e-05	0.20094275214004595	5.033514455187826	288.8	discard
+2	3	zs:0:1@4e-4	0.0004	1.000009919826	official	fault										0	discard (worker killed by the OS (exit -9), most likely out of memory; high-mode boundaries at low/very-low fidelity can exceed 6 GB)
+2	4	zs:0:1@4e-4	-0.0004	1.000009919826	official	fault										0	discard (worker killed by the OS (exit -9), most likely out of memory; high-mode boundaries at low/very-low fidelity can exceed 6 GB)
+2	5	zs:1:0@3e-4	0.0003	1.001981536038	official	fault										0	discard (worker killed by the OS (exit -9), most likely out of memory; high-mode boundaries at low/very-low fidelity can exceed 6 GB)
+3	3	zs:0:1@4e-4	0.0004	1.000009919826	official	ok	True	0.695237314312837	13.904746286256739	0.007990000000081566	10.079900000000816	0.298379070420194	9.917316255032782e-05	0.20085716148577668	5.035038185122042	219.8	discard
+3	4	zs:0:1@4e-4	-0.0004	1.000009919826	official	fault										0	retry (worker killed by the OS (exit -9), most likely out of memory; high-mode boundaries at low/very-low fidelity can exceed 6 GB)
+3	4	zs:0:1@4e-4	-0.0004	1.000009919826	official	fault										0	retry (worker killed by the OS (exit -9), most likely out of memory; high-mode boundaries at low/very-low fidelity can exceed 6 GB)

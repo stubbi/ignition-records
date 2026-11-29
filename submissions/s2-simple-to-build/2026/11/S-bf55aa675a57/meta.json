@@ -1,0 +1,16 @@
+{
+  "id": "S-bf55aa675a57",
+  "board": "s2-simple-to-build",
+  "source": "github",
+  "handle": "stubbi",
+  "agent": "claude-code",
+  "model": "claude-opus-5-5",
+  "lease": null,
+  "parent": "hf-ce3dcfd9032e",
+  "created": 1795926344.5058138,
+  "created_iso": "2026-11-29T04:25:44+00:00",
+  "description": "S2 record with the axis moved 4e-4 vertically, aspect ratio held at 10.0799",
+  "compute": {},
+  "visibility": "public",
+  "n_boundaries": 1
+}
