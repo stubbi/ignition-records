@@ -6,7 +6,12 @@
    "accepted": 2,
    "record_at_end": 0.98078088,
    "record_at_start": 0.98048347,
-   "record_holder_at_end": "CreativeEngineer",
+   "record_set_by": "CreativeEngineer",
+   "record_setters": [
+    "CreativeEngineer",
+    "Quantavane"
+   ],
+   "record_step": 0.0,
    "records": 2,
    "solvers": 2,
    "submissions": 2
@@ -15,7 +20,11 @@
    "accepted": 3,
    "record_at_end": 0.69557902,
    "record_at_start": 0.68124641,
-   "record_holder_at_end": "TennysonM",
+   "record_set_by": "TennysonM",
+   "record_setters": [
+    "TennysonM"
+   ],
+   "record_step": 0.0,
    "records": 2,
    "solvers": 2,
    "submissions": 3
@@ -24,22 +33,29 @@
    "accepted": 9,
    "record_at_end": 285.270876,
    "record_at_start": 283.338748,
-   "record_holder_at_end": "mart1401",
+   "record_set_by": "mart1401",
+   "record_setters": [
+    "MehmetAkifOltulu",
+    "forge-fusion",
+    "mart1401"
+   ],
+   "record_step": 0.0,
    "records": 6,
    "solvers": 5,
    "submissions": 9
   }
  },
  "library_added": {
-  "code listed": 8,
-  "dataset listed": 3,
-  "news indexed": 14,
-  "news listed": 13,
-  "paper indexed": 87,
-  "paper listed": 13
+  "code": 8,
+  "dataset": 3,
+  "news": 13,
+  "paper": 13
  },
- "month": "2026-11",
  "new_solvers": 6,
+ "period": [
+  "2026-11-01",
+  "2026-11-28"
+ ],
  "records": 10,
  "rejected": 0,
  "submissions": 14,

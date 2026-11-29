@@ -7,6 +7,24 @@
  "accepted_submissions": 71,
  "solvers": 16,
  "community_hv": 285.2709,
+ "first_hv": 129.7961,
+ "added_since_first": 155.4748,
+ "top3_after_first": [
+  {
+   "handle": "hf:phanerozoic",
+   "added": 78.3708
+  },
+  {
+   "handle": "hf:AnonymousAussie",
+   "added": 33.0672
+  },
+  {
+   "handle": "hf:canyon-ant",
+   "added": 19.4743
+  }
+ ],
+ "top3_share_pct": 84.2,
+ "max_exclusive": 0.8464,
  "kendall_tau_own_vs_moved": -0.1,
  "front_owners": [
   "hf:AnonymousAussie",
@@ -32,7 +50,7 @@
    "rank_moved": 13,
    "own_hv": 285.2477,
    "moved": 0.4293,
-   "exclusive": 0.3711,
+   "exclusive": 0.3679,
    "front_points": 1181,
    "duplicates_of_others": 1156,
    "submissions": 3
@@ -43,7 +61,7 @@
    "rank_moved": 9,
    "own_hv": 284.5477,
    "moved": 1.4797,
-   "exclusive": 0.8667,
+   "exclusive": 0.8464,
    "front_points": 380,
    "duplicates_of_others": 0,
    "submissions": 1
@@ -54,7 +72,7 @@
    "rank_moved": 3,
    "own_hv": 283.3256,
    "moved": 33.0672,
-   "exclusive": 0.1946,
+   "exclusive": 0.1939,
    "front_points": 191,
    "duplicates_of_others": 0,
    "submissions": 2
@@ -109,7 +127,7 @@
    "rank_moved": 14,
    "own_hv": 233.7439,
    "moved": 0.0232,
-   "exclusive": 0.0254,
+   "exclusive": 0.0232,
    "front_points": 49,
    "duplicates_of_others": 2,
    "submissions": 2

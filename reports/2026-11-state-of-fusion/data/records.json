@@ -1,0 +1,614 @@
+{
+ "s1-geometrical": [
+  {
+   "date": "2025-07-02",
+   "set_by": "scadena-pf",
+   "submission": "hf-06fd34619f76",
+   "value": 0.9694574
+  },
+  {
+   "date": "2026-01-07",
+   "set_by": "hi",
+   "submission": "hf-3b83df27943a",
+   "value": 0.97014096
+  },
+  {
+   "date": "2026-05-01",
+   "set_by": "triaxis-atum",
+   "submission": "hf-b63554225df4",
+   "value": 0.97148734
+  },
+  {
+   "date": "2026-05-09",
+   "set_by": "phanerozoic",
+   "submission": "hf-18646a4a8c53",
+   "value": 0.9717784
+  },
+  {
+   "date": "2026-05-10",
+   "set_by": "phanerozoic",
+   "submission": "hf-c422d8e33b70",
+   "value": 0.97198714
+  },
+  {
+   "date": "2026-05-10",
+   "set_by": "phanerozoic",
+   "submission": "hf-75bcbb76d892",
+   "value": 0.97202795
+  },
+  {
+   "date": "2026-05-14",
+   "set_by": "triaxis-atum",
+   "submission": "hf-c1ce930e86ef",
+   "value": 0.97213456
+  },
+  {
+   "date": "2026-05-29",
+   "set_by": "Weissberg",
+   "submission": "hf-96ca90748966",
+   "value": 0.97439611
+  },
+  {
+   "date": "2026-07-05",
+   "set_by": "davidkh",
+   "submission": "hf-2402305b3d06",
+   "value": 0.97652073
+  },
+  {
+   "date": "2026-07-05",
+   "set_by": "davidkh",
+   "submission": "hf-05243e91620f",
+   "value": 0.97713429
+  },
+  {
+   "date": "2026-07-31",
+   "set_by": "DIL",
+   "submission": "hf-cb537abada5a",
+   "value": 0.97747807
+  },
+  {
+   "date": "2026-08-14",
+   "set_by": "abraxas",
+   "submission": "hf-28209977a8ff",
+   "value": 0.97815328
+  },
+  {
+   "date": "2026-08-21",
+   "set_by": "DIL (T10)",
+   "submission": "hf-fc430cbd7554",
+   "value": 0.97822851
+  },
+  {
+   "date": "2026-08-21",
+   "set_by": "DIL (T09)",
+   "submission": "hf-9bcdf2388737",
+   "value": 0.97838518
+  },
+  {
+   "date": "2026-08-21",
+   "set_by": "DIL (T08)",
+   "submission": "hf-0e2a81d02e4b",
+   "value": 0.97855924
+  },
+  {
+   "date": "2026-08-21",
+   "set_by": "DIL (T07)",
+   "submission": "hf-f83ded05f115",
+   "value": 0.97872524
+  },
+  {
+   "date": "2026-08-21",
+   "set_by": "DIL (T06)",
+   "submission": "hf-005848d1ec6f",
+   "value": 0.97889549
+  },
+  {
+   "date": "2026-08-21",
+   "set_by": "DIL (T05)",
+   "submission": "hf-9af1909df5ef",
+   "value": 0.97906807
+  },
+  {
+   "date": "2026-08-21",
+   "set_by": "DIL (T04)",
+   "submission": "hf-f705147f4306",
+   "value": 0.97923445
+  },
+  {
+   "date": "2026-08-21",
+   "set_by": "DIL(T03)",
+   "submission": "hf-5ccafaabedf2",
+   "value": 0.97940085
+  },
+  {
+   "date": "2026-08-21",
+   "set_by": "DIL(T02)",
+   "submission": "hf-eb47d264804d",
+   "value": 0.9796066
+  },
+  {
+   "date": "2026-08-21",
+   "set_by": "DIL(T01)",
+   "submission": "hf-460bbaad60e9",
+   "value": 0.97973933
+  },
+  {
+   "date": "2026-09-09",
+   "set_by": "canyon-ant",
+   "submission": "hf-b21651f09df4",
+   "value": 0.98048347
+  },
+  {
+   "date": "2026-11-11",
+   "set_by": "Quantavane",
+   "submission": "hf-73a7c1cfb78c",
+   "value": 0.98077894
+  },
+  {
+   "date": "2026-11-19",
+   "set_by": "CreativeEngineer",
+   "submission": "hf-ace439211aa4",
+   "value": 0.98078088
+  }
+ ],
+ "s2-simple-to-build": [
+  {
+   "date": "2025-07-01",
+   "set_by": "scadena-pf",
+   "submission": "hf-27ea14b46473",
+   "value": 0.43072306
+  },
+  {
+   "date": "2025-08-14",
+   "set_by": "NianRan1",
+   "submission": "hf-14f91dff3ca2",
+   "value": 0.43670982
+  },
+  {
+   "date": "2025-09-02",
+   "set_by": "DMCXE",
+   "submission": "hf-ab621c680601",
+   "value": 0.49853603
+  },
+  {
+   "date": "2026-01-07",
+   "set_by": "CreativeEngineer",
+   "submission": "hf-b5bb92b4cbfe",
+   "value": 0.51186254
+  },
+  {
+   "date": "2026-04-22",
+   "set_by": "RisoLiao",
+   "submission": "hf-801207414c27",
+   "value": 0.607063
+  },
+  {
+   "date": "2026-04-27",
+   "set_by": "RisoLiao",
+   "submission": "hf-3de4ca02750d",
+   "value": 0.62360588
+  },
+  {
+   "date": "2026-05-09",
+   "set_by": "phanerozoic",
+   "submission": "hf-c7ed8c8ff72d",
+   "value": 0.62803986
+  },
+  {
+   "date": "2026-05-10",
+   "set_by": "phanerozoic",
+   "submission": "hf-e60bb8a36d9c",
+   "value": 0.62839225
+  },
+  {
+   "date": "2026-07-10",
+   "set_by": "davidkh",
+   "submission": "hf-fd0ab41a4045",
+   "value": 0.63607774
+  },
+  {
+   "date": "2026-09-09",
+   "set_by": "canyon-ant",
+   "submission": "hf-8e1f5e5d4aec",
+   "value": 0.65772947
+  },
+  {
+   "date": "2026-10-22",
+   "set_by": "Eppy@Ep-Hard",
+   "submission": "hf-aaee959f38f6",
+   "value": 0.65796416
+  },
+  {
+   "date": "2026-10-23",
+   "set_by": "Eppy@Ep-Hard",
+   "submission": "hf-6d37f5ddcaa4",
+   "value": 0.66968484
+  },
+  {
+   "date": "2026-10-27",
+   "set_by": "AnonymousAussie",
+   "submission": "hf-03f3be737d3d",
+   "value": 0.68068054
+  },
+  {
+   "date": "2026-10-30",
+   "set_by": "MehmetAkifOltulu",
+   "submission": "hf-7876e71867c7",
+   "value": 0.68124641
+  },
+  {
+   "date": "2026-11-13",
+   "set_by": "TennysonM",
+   "submission": "hf-9d1cb2b95bdd",
+   "value": 0.68292371
+  },
+  {
+   "date": "2026-11-13",
+   "set_by": "TennysonM",
+   "submission": "hf-ce3dcfd9032e",
+   "value": 0.69557902
+  }
+ ],
+ "s3-mhd-stable": [
+  {
+   "date": "2025-07-02",
+   "set_by": "scadena-pf",
+   "submission": "hf-306ce78ec45a",
+   "value": 129.796069
+  },
+  {
+   "date": "2025-08-12",
+   "set_by": "NianRan1",
+   "submission": "hf-15d92a8ba4c7",
+   "value": 133.500511
+  },
+  {
+   "date": "2026-01-08",
+   "set_by": "CreativeEngineer",
+   "submission": "hf-e80b7d7b7173",
+   "value": 135.417598
+  },
+  {
+   "date": "2026-05-09",
+   "set_by": "phanerozoic",
+   "submission": "hf-b3be3997bfe0",
+   "value": 135.782181
+  },
+  {
+   "date": "2026-05-10",
+   "set_by": "phanerozoic",
+   "submission": "hf-c8232004b368",
+   "value": 137.107223
+  },
+  {
+   "date": "2026-05-10",
+   "set_by": "phanerozoic",
+   "submission": "hf-a165584f8db2",
+   "value": 137.654915
+  },
+  {
+   "date": "2026-05-10",
+   "set_by": "phanerozoic",
+   "submission": "hf-c06bcb366b42",
+   "value": 139.296333
+  },
+  {
+   "date": "2026-05-10",
+   "set_by": "phanerozoic",
+   "submission": "hf-4c2d6a856e79",
+   "value": 140.790607
+  },
+  {
+   "date": "2026-05-10",
+   "set_by": "phanerozoic",
+   "submission": "hf-04095193447a",
+   "value": 141.135997
+  },
+  {
+   "date": "2026-05-10",
+   "set_by": "phanerozoic",
+   "submission": "hf-b2294dd8fd72",
+   "value": 141.676755
+  },
+  {
+   "date": "2026-05-10",
+   "set_by": "phanerozoic",
+   "submission": "hf-12a71db0af9b",
+   "value": 142.001044
+  },
+  {
+   "date": "2026-05-11",
+   "set_by": "phanerozoic",
+   "submission": "hf-d75587a1368d",
+   "value": 142.030295
+  },
+  {
+   "date": "2026-05-11",
+   "set_by": "phanerozoic",
+   "submission": "hf-89b03b96c223",
+   "value": 142.183401
+  },
+  {
+   "date": "2026-05-11",
+   "set_by": "phanerozoic",
+   "submission": "hf-2b92d267bd36",
+   "value": 142.327005
+  },
+  {
+   "date": "2026-05-11",
+   "set_by": "phanerozoic",
+   "submission": "hf-546dde8b76fc",
+   "value": 143.435211
+  },
+  {
+   "date": "2026-05-11",
+   "set_by": "phanerozoic",
+   "submission": "hf-88cf9bfc4431",
+   "value": 144.390588
+  },
+  {
+   "date": "2026-05-11",
+   "set_by": "phanerozoic",
+   "submission": "hf-47386672c311",
+   "value": 146.896574
+  },
+  {
+   "date": "2026-05-11",
+   "set_by": "phanerozoic",
+   "submission": "hf-00f88e14d0ce",
+   "value": 148.128195
+  },
+  {
+   "date": "2026-05-11",
+   "set_by": "phanerozoic",
+   "submission": "hf-84f033908829",
+   "value": 148.441746
+  },
+  {
+   "date": "2026-05-12",
+   "set_by": "phanerozoic",
+   "submission": "hf-4d84cac3af3c",
+   "value": 149.039009
+  },
+  {
+   "date": "2026-05-13",
+   "set_by": "phanerozoic",
+   "submission": "hf-3cab3b75a1d9",
+   "value": 151.260311
+  },
+  {
+   "date": "2026-05-14",
+   "set_by": "phanerozoic",
+   "submission": "hf-dae705dac5b2",
+   "value": 151.476418
+  },
+  {
+   "date": "2026-05-15",
+   "set_by": "phanerozoic",
+   "submission": "hf-3276e9c6a4f7",
+   "value": 154.558295
+  },
+  {
+   "date": "2026-05-15",
+   "set_by": "phanerozoic",
+   "submission": "hf-4ab3a2453d55",
+   "value": 155.151162
+  },
+  {
+   "date": "2026-05-16",
+   "set_by": "phanerozoic",
+   "submission": "hf-a1f01ba08c78",
+   "value": 160.253881
+  },
+  {
+   "date": "2026-05-18",
+   "set_by": "phanerozoic",
+   "submission": "hf-35bf66919af7",
+   "value": 164.415589
+  },
+  {
+   "date": "2026-05-18",
+   "set_by": "phanerozoic",
+   "submission": "hf-154e23d8bab4",
+   "value": 165.750905
+  },
+  {
+   "date": "2026-05-19",
+   "set_by": "phanerozoic",
+   "submission": "hf-358d5cbc228d",
+   "value": 168.233718
+  },
+  {
+   "date": "2026-05-23",
+   "set_by": "phanerozoic",
+   "submission": "hf-83635789d031",
+   "value": 172.157071
+  },
+  {
+   "date": "2026-05-28",
+   "set_by": "phanerozoic",
+   "submission": "hf-584143cc5169",
+   "value": 176.032733
+  },
+  {
+   "date": "2026-05-29",
+   "set_by": "phanerozoic",
+   "submission": "hf-1ba0465ca01f",
+   "value": 177.289203
+  },
+  {
+   "date": "2026-06-10",
+   "set_by": "phanerozoic",
+   "submission": "hf-2bfc2503ecef",
+   "value": 181.026794
+  },
+  {
+   "date": "2026-07-10",
+   "set_by": "davidkh",
+   "submission": "hf-01d5a5f27cf2",
+   "value": 188.054525
+  },
+  {
+   "date": "2026-09-09",
+   "set_by": "canyon-ant",
+   "submission": "hf-109a7ad3775e",
+   "value": 207.528804
+  },
+  {
+   "date": "2026-09-17",
+   "set_by": "phanerozoic",
+   "submission": "hf-5525bf8011be",
+   "value": 220.539149
+  },
+  {
+   "date": "2026-09-19",
+   "set_by": "phanerozoic",
+   "submission": "hf-46bd4cd5c712",
+   "value": 223.418479
+  },
+  {
+   "date": "2026-09-23",
+   "set_by": "phanerozoic",
+   "submission": "hf-01a44074dde9",
+   "value": 224.574435
+  },
+  {
+   "date": "2026-09-24",
+   "set_by": "phanerozoic",
+   "submission": "hf-ad57dd09eef8",
+   "value": 228.328885
+  },
+  {
+   "date": "2026-09-25",
+   "set_by": "phanerozoic",
+   "submission": "hf-ffb1b0bc82a5",
+   "value": 233.104768
+  },
+  {
+   "date": "2026-09-25",
+   "set_by": "phanerozoic",
+   "submission": "hf-230aab197a69",
+   "value": 234.047242
+  },
+  {
+   "date": "2026-09-26",
+   "set_by": "phanerozoic",
+   "submission": "hf-668960b7a49e",
+   "value": 235.542208
+  },
+  {
+   "date": "2026-09-28",
+   "set_by": "phanerozoic",
+   "submission": "hf-002bba53a60c",
+   "value": 237.4216
+  },
+  {
+   "date": "2026-10-01",
+   "set_by": "phanerozoic",
+   "submission": "hf-109f34f710e3",
+   "value": 238.252257
+  },
+  {
+   "date": "2026-10-08",
+   "set_by": "scadena-pf",
+   "submission": "hf-a88805a78e73",
+   "value": 241.336154
+  },
+  {
+   "date": "2026-10-08",
+   "set_by": "phanerozoic",
+   "submission": "hf-499398dfa561",
+   "value": 242.088764
+  },
+  {
+   "date": "2026-10-11",
+   "set_by": "mmdeuss",
+   "submission": "hf-09978b46366b",
+   "value": 245.938679
+  },
+  {
+   "date": "2026-10-13",
+   "set_by": "phanerozoic",
+   "submission": "hf-713426601bf6",
+   "value": 247.186968
+  },
+  {
+   "date": "2026-10-18",
+   "set_by": "Wenyang Li",
+   "submission": "hf-745455b147f9",
+   "value": 248.227515
+  },
+  {
+   "date": "2026-10-22",
+   "set_by": "doublemcyber",
+   "submission": "hf-45bb4c8d6151",
+   "value": 248.589963
+  },
+  {
+   "date": "2026-10-23",
+   "set_by": "Eppy@EP-Hard",
+   "submission": "hf-859d8a69f110",
+   "value": 249.837963
+  },
+  {
+   "date": "2026-10-24",
+   "set_by": "doublemcyber",
+   "submission": "hf-3b0deba1d935",
+   "value": 250.234268
+  },
+  {
+   "date": "2026-10-26",
+   "set_by": "phanerozoic",
+   "submission": "hf-54c5a975388c",
+   "value": 250.271513
+  },
+  {
+   "date": "2026-10-28",
+   "set_by": "AnonymousAussie",
+   "submission": "hf-89554ce6c715",
+   "value": 268.487964
+  },
+  {
+   "date": "2026-10-29",
+   "set_by": "AnonymousAussie",
+   "submission": "hf-22554879d1d8",
+   "value": 283.338748
+  },
+  {
+   "date": "2026-11-02",
+   "set_by": "MehmetAkifOltulu",
+   "submission": "hf-0bdcd44a0e82",
+   "value": 283.364781
+  },
+  {
+   "date": "2026-11-02",
+   "set_by": "forge-fusion",
+   "submission": "hf-36c12f8a7409",
+   "value": 284.844454
+  },
+  {
+   "date": "2026-11-03",
+   "set_by": "MehmetAkifOltulu",
+   "submission": "hf-6abc71ee5dfb",
+   "value": 284.923759
+  },
+  {
+   "date": "2026-11-04",
+   "set_by": "MehmetAkifOltulu",
+   "submission": "hf-cb623ce7c0df",
+   "value": 285.247723
+  },
+  {
+   "date": "2026-11-10",
+   "set_by": "mart1401",
+   "submission": "hf-d7c0358b930c",
+   "value": 285.248289
+  },
+  {
+   "date": "2026-11-10",
+   "set_by": "mart1401",
+   "submission": "hf-85e0e233336b",
+   "value": 285.270876
+  }
+ ]
+}
