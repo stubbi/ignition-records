@@ -1,35 +1,47 @@
 {
- "month": "2026-11",
- "submissions": 15,
  "accepted": 14,
- "rejected": 1,
- "records": 10,
- "active_solvers": 10,
- "new_solvers": 7,
+ "active_solvers": 9,
  "boards": {
   "s1-geometrical": {
-   "submissions": 3,
    "accepted": 2,
+   "record_at_end": 0.98078088,
+   "record_at_start": 0.98048347,
+   "record_holder_at_end": "CreativeEngineer",
    "records": 2,
-   "solvers": 3
+   "solvers": 2,
+   "submissions": 2
   },
   "s2-simple-to-build": {
-   "submissions": 3,
    "accepted": 3,
+   "record_at_end": 0.69557902,
+   "record_at_start": 0.68124641,
+   "record_holder_at_end": "TennysonM",
    "records": 2,
-   "solvers": 2
+   "solvers": 2,
+   "submissions": 3
   },
   "s3-mhd-stable": {
-   "submissions": 9,
    "accepted": 9,
+   "record_at_end": 285.270876,
+   "record_at_start": 283.338748,
+   "record_holder_at_end": "mart1401",
    "records": 6,
-   "solvers": 5
+   "solvers": 5,
+   "submissions": 9
   }
  },
- "notes": {
-  "DEAD END": 1,
-  "PLAN": 1
+ "library_added": {
+  "code listed": 8,
+  "dataset listed": 3,
+  "news indexed": 14,
+  "news listed": 13,
+  "paper indexed": 87,
+  "paper listed": 13
  },
- "library_added": {},
- "generated": 1795905516.1415627
+ "month": "2026-11",
+ "new_solvers": 6,
+ "records": 10,
+ "rejected": 0,
+ "submissions": 14,
+ "view": "public: imported entries and published desk entries; desk notes are not in the records"
 }
