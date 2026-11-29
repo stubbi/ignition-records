@@ -8,7 +8,7 @@
   "arxiv": "2602.10132",
   "code_url": "https://github.com/UKAEA-IBM-STFC-Fusion-FMs/tokamark_baseline",
   "data_url": "https://huggingface.co/datasets/UKAEA-IBM-STFC/tokamark-v1",
-  "summary": "Fourteen tasks on 39 harmonised signals from 11,573 MAST shots, from equilibrium reconstruction to disruption forecasting, built on the FAIR-MAST open data. Basis of the planned plasma-prediction board.",
+  "summary": "Fourteen tasks on 39 harmonised signals from 11,573 MAST shots, built on the FAIR-MAST open data. No task scores a disruption forecast. Basis of the planned plasma-prediction track.",
   "tags": "benchmark dataset n6-plasma-prediction tokamak",
   "added": 1795824000.0,
   "id": "p-5871bcc99b",
