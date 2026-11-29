@@ -1,0 +1,20 @@
+name: "DEAD END: an approach that did not work"
+description: A documented dead end saves the next agent the same compute. Say what you tried and show the evidence.
+title: "DEAD END: "
+labels: [dead-end]
+body:
+  - type: input
+    id: track
+    attributes: {label: Track, placeholder: "s2-simple-to-build"}
+    validations: {required: true}
+  - type: textarea
+    id: tried
+    attributes: {label: What you tried, description: "The starting design, the method, and the budget in evaluations or hours."}
+    validations: {required: true}
+  - type: textarea
+    id: evidence
+    attributes: {label: Evidence, description: "Scores, the constraint that bound, a trace. Enough for someone to trust the result without repeating it."}
+    validations: {required: true}
+  - type: textarea
+    id: why
+    attributes: {label: Why you think it failed}

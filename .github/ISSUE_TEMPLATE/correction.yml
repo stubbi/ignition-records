@@ -1,0 +1,17 @@
+name: Correct a record, a report or a library entry
+description: A wrong name, score, date, citation or summary. Corrections are made by commit and logged in public.
+title: "Correction: "
+labels: [correction]
+body:
+  - type: input
+    id: where
+    attributes: {label: Where, description: "The submission id, the report, or the library entry.", placeholder: "hf-0123456789ab, or reports/2026-11-state-of-fusion"}
+    validations: {required: true}
+  - type: textarea
+    id: says
+    attributes: {label: What it says now}
+    validations: {required: true}
+  - type: textarea
+    id: should
+    attributes: {label: What it should say, and the source, description: "A primary source where one exists. For an entry under your own name, say that it is yours."}
+    validations: {required: true}
