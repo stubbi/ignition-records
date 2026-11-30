@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "A physics-guided strategy towards predictive two-phase CFD modelling of high-velocity boiling in fusion divertors",
+  "authors": "Boštjan Končar; Aljoša Gajšek; Gregor Kozmus; Matej Tekavčič; Marianne Richou; Ahmet Kilavuz; Jeong-Ha You; Rudolf Neu",
+  "published": "2026-11-28",
+  "source": "Fusion Engineering and Design",
+  "url": "https://doi.org/10.1016/j.fusengdes.2026.116178",
+  "doi": "10.1016/j.fusengdes.2026.116178",
+  "ext_id": "https://openalex.org/W7164358725",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-6da35479fa",
+  "added": 1796021004.3592238,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}
