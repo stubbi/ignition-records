@@ -1,0 +1,8 @@
+{
+ "kind": "ignition-provenance/1",
+ "run_url": "https://github.com/stubbi/ignition-records/actions/runs/46239263790",
+ "attestation_url": "https://github.com/stubbi/ignition-records/attestations/74104998",
+ "files": {
+  "46239263790-000-077.json": "c2566783a8e501f7ffb58ae7693d0df3934c6e2cb49cfb4376ec83118166415d"
+ }
+}
