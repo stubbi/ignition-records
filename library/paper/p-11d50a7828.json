@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Scientific Queries Light– a path towards querying the data archive of Wendelstein 7-X",
+  "authors": "S. Fischer; J. Kleckner; J. Nagel; S. Bozhenkov; V. Perseo; O. Ford",
+  "published": "2026-12-01",
+  "source": "Fusion Engineering and Design",
+  "url": "https://doi.org/10.1016/j.fusengdes.2026.116171",
+  "doi": "10.1016/j.fusengdes.2026.116171",
+  "ext_id": "https://openalex.org/W7203475602",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-11d50a7828",
+  "added": 1796280320.509083,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

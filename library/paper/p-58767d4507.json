@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Numerical simulation of vapor deposition during beta-layering process in the cryogenic ICF D-T targets",
+  "authors": "Jiaqi Zhang; Akifumi Iwamoto; Keisuke Shigemori; Masanori Hara; Yamanoi Kohei",
+  "published": "2026-12-01",
+  "source": "Nuclear Fusion",
+  "url": "https://doi.org/10.1088/1741-4326/aec892",
+  "doi": "10.1088/1741-4326/aec892",
+  "ext_id": "https://openalex.org/W7241959288",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-58767d4507",
+  "added": 1796280319.5055249,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Electromagnetic pressure-gradient-driven instabilities with moderately high mode numbers in tokamak plasmas",
+  "authors": "Yann Narbutt; Ksenia Aleynikova; Matthias Borchardt; Thomas Hayward-Schneider; Ralf Kleiber; Axel Koenies; Alexey Mishchenko; Carolin Nuehrenberg; Edilberto Sanchez",
+  "published": "2026-12-01",
+  "source": "Nuclear Fusion",
+  "url": "https://doi.org/10.1088/1741-4326/aec891",
+  "doi": "10.1088/1741-4326/aec891",
+  "ext_id": "https://openalex.org/W7204766612",
+  "cited_by": 0,
+  "tags": "journal tokamak",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-0af75112e2",
+  "added": 1796280319.4792144,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

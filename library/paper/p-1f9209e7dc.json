@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Experimental investigations of impurity enrichment in the divertor of Wendelstein 7-X",
+  "authors": "Frederik Henke; Maciej Krychowiak; Felix Reimold; Dorothea Gradic; Victoria Winters; Georg Schlisio; Thilo Romba; Oliver Ford",
+  "published": "2026-11-28",
+  "source": "Nuclear Materials and Energy",
+  "url": "https://doi.org/10.1016/j.nme.2026.102268",
+  "doi": "10.1016/j.nme.2026.102268",
+  "ext_id": "https://openalex.org/W7164627224",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY NC ND",
+  "id": "p-1f9209e7dc",
+  "added": 1796280321.207131,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

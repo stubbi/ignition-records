@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Heating-history-dependent emissivity of tungsten relevant to ITER divertor diagnostics",
+  "authors": "Tomohiko Ushiki; Tatsuo Sugie; Sin-iti Kitazawa; Hiroyuki Okazaki; Ryota Imazawa",
+  "published": "2026-12-01",
+  "source": "Nuclear Fusion",
+  "url": "https://doi.org/10.1088/1741-4326/aec893",
+  "doi": "10.1088/1741-4326/aec893",
+  "ext_id": "https://openalex.org/W7241995679",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-d0a3605750",
+  "added": 1796280319.521969,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

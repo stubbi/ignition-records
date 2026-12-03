@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "A density-free path to ignition from integrated transport and plasma-wall interaction",
+  "authors": "Jiaxing Liu; Ping Zhu; Dominique Franck Escande",
+  "published": "2026-12-01",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.01751",
+  "arxiv": "2612.01751",
+  "summary": "The attainable density of a burning plasma set by the coupled evolution of heat transport, impurity radiation, and plasma-wall interaction has been found well above the Greenwald limit in a tokamak regime.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv stellarator tokamak",
+  "status": "indexed",
+  "id": "p-d843c53751",
+  "added": 1796280318.5889266,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Neural network prediction of scrape-off layer and divertor physics for SPARC",
+  "authors": "Stefan Dasbach; Ivana Abramovic; Sean Ballinger; Thomas Body; Thomas Bosman; Sebastian De Pascuale; Abdourahmane Diaw; Thomas Eich; Stijn Kobussen; Bart Lomanowski; Tom Looby; Jeremy Lore; et al.",
+  "published": "2026-12-01",
+  "source": "Nuclear Materials and Energy",
+  "url": "https://doi.org/10.1016/j.nme.2026.102272",
+  "doi": "10.1016/j.nme.2026.102272",
+  "ext_id": "https://openalex.org/W7242024827",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY NC ND",
+  "id": "p-4b71c54db6",
+  "added": 1796280321.3112879,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

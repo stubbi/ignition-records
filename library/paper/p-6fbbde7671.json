@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Deep Learning-Accelerated dynamic kinetic Monte Carlo Simulation for hydrogen transport in tungsten",
+  "authors": "Seiki Saito; Keisuke Takeuchi; Hiromu Igarashi; Shunya Kawada; Hiroaki Nakamura; Yasuhiro Oda; Kazuo Hoshino; Yuki Homma; Shohei Yamoto; Yuki Uchida",
+  "published": "2026-12-01",
+  "source": "Nuclear Materials and Energy",
+  "url": "https://doi.org/10.1016/j.nme.2026.102283",
+  "doi": "10.1016/j.nme.2026.102283",
+  "ext_id": "https://openalex.org/W7163154712",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY NC ND",
+  "id": "p-6fbbde7671",
+  "added": 1796280321.197355,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

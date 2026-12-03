@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Scrape Off Layer current in W7-X and its effect on the target heat flux",
+  "authors": "Arun Pandey; Michael Endler; Carsten Killer; Yu Gao; Sebastian Thiede; Dario Cipciar; Felix Reimold",
+  "published": "2026-11-30",
+  "source": "Plasma Physics and Controlled Fusion",
+  "url": "https://doi.org/10.1088/1361-6587/aec7fb",
+  "doi": "10.1088/1361-6587/aec7fb",
+  "ext_id": "https://openalex.org/W7241631757",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-795bc4d1c8",
+  "added": 1796280320.0768843,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

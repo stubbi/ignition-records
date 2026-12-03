@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "QMS-assisted ps-LIBS for quantified depth profiling of deeply implanted deuterium in tungsten",
+  "authors": "C. Kawan; E. Wüst; H. Wu; S. Brezinsek; S. Cipelli; T. Dittmar; L. Gao; F. Keiling; D. Matveev; S. Möller; M. Popova; M. Rasinski; et al.",
+  "published": "2026-11-26",
+  "source": "Nuclear Materials and Energy",
+  "url": "https://doi.org/10.1016/j.nme.2026.102261",
+  "doi": "10.1016/j.nme.2026.102261",
+  "ext_id": "https://openalex.org/W7240028687",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-6f88b9a437",
+  "added": 1796280321.2163212,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

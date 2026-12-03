@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Quasi-single-stage optimization for advanced stellarators",
+  "authors": "Guodong Yu; Yidong Xie; Hengqian Liu; Caoxiang Zhu",
+  "published": "2026-12-01",
+  "source": "Nuclear Fusion",
+  "url": "https://doi.org/10.1088/1741-4326/aec88f",
+  "doi": "10.1088/1741-4326/aec88f",
+  "ext_id": "https://openalex.org/W7172488242",
+  "cited_by": 2,
+  "tags": "journal stellarator",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-d0e323f74a",
+  "added": 1796280319.3042068,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}
