@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Gyrokinetic calculations of pedestal transport in neon-seeded JET-ITER baseline plasmas",
+  "authors": "Italo Predebon; Carine Giroud; Alberto Mariani; Paolo Innocente; Fulvio Auriemma; Benjamin Chapman-Oplopoiou; Lorenzo Frassinetti; Aaro Einari Järvinen; Michele Marin; Ou Pan; Sven Wiesen; Ivo Samuel Carvalho; et al.",
+  "published": "2026-12-02",
+  "source": "Nuclear Fusion",
+  "url": "https://doi.org/10.1088/1741-4326/aec96d",
+  "doi": "10.1088/1741-4326/aec96d",
+  "ext_id": "https://openalex.org/W7242342565",
+  "cited_by": 0,
+  "tags": "journal turbulence",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-c0000ee857",
+  "added": 1796365965.930974,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

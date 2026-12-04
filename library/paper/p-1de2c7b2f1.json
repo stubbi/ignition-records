@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Real-time virtual circuits for plasma shape control via neural network emulators: Integration and testing in the MAST-U PCS",
+  "authors": "Matthew J. Marshall; Edward Jones; Graham J. McArdle; Alasdair Ross; Kamran Pentland; Nicola C. Amorisco; Charles Vincent; Martin Kochan; Colin Hogben; Graham Jones; Adam Stephen; George K. Holt; et al.",
+  "published": "2026-12-02",
+  "source": "Fusion Engineering and Design",
+  "url": "https://doi.org/10.1016/j.fusengdes.2026.116177",
+  "doi": "10.1016/j.fusengdes.2026.116177",
+  "ext_id": "https://openalex.org/W7204568951",
+  "cited_by": 2,
+  "tags": "journal",
+  "status": "indexed",
+  "id": "p-1de2c7b2f1",
+  "added": 1796365966.7992125,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

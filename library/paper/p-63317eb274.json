@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Observation of island asymmetries in the divertor SOL of W7-X",
+  "authors": "F. Scharmer; A. von Stechow; C. Killer; S.G. Baek; S. Ballinger; Y. Gao; O. Grulke; M. Jakubowski; E. Maragkoudakis; S. Thiede",
+  "published": "2026-12-01",
+  "source": "Nuclear Materials and Energy",
+  "url": "https://doi.org/10.1016/j.nme.2026.102273",
+  "doi": "10.1016/j.nme.2026.102273",
+  "ext_id": "https://openalex.org/W7242271904",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY NC ND",
+  "id": "p-63317eb274",
+  "added": 1796365967.6327243,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

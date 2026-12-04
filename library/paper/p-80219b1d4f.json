@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Exact collision-invariant reduction and semi-analytical propagation of the full linearized Fokker-Planck operator",
+  "authors": "Jian Wang; Lei Ye; Yefeng Yu; Yang Chen",
+  "published": "2026-12-03",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.04933",
+  "arxiv": "2612.04933",
+  "summary": "An exact collision-invariant reduction of the full linearized Fokker--Planck operator is developed for collision dynamics in magnetically confined plasmas.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv",
+  "status": "indexed",
+  "id": "p-80219b1d4f",
+  "added": 1796365965.2477856,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

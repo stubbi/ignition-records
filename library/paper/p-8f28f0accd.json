@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Assigning PIDs to metadata and related documents explaining the research context to enable cross-referencing with experiment data",
+  "authors": "Hideya Nakanishi; Masahiko Emoto; Arimichi Takayama; Kenjiro Yamanaka; Setsuo Imazu; Masanobu Yoshida; Shiho Umemura; Yuriko Ichihara",
+  "published": "2026-12-02",
+  "source": "Fusion Engineering and Design",
+  "url": "https://doi.org/10.1016/j.fusengdes.2026.116161",
+  "doi": "10.1016/j.fusengdes.2026.116161",
+  "ext_id": "https://openalex.org/W7203485624",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "id": "p-8f28f0accd",
+  "added": 1796365966.8083866,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

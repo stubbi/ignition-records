@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Decoder-Predicted Skip Alignment for Multiscale Dynamics with Advection",
+  "authors": "Alexander Khrabry; Igor Kaganovich",
+  "published": "2026-12-03",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.04779",
+  "arxiv": "2612.04779",
+  "summary": "A central challenge in learning the dynamics of turbulence is its multiscale nature: accurate prediction requires accounting for interactions across features of vastly different scales.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv",
+  "status": "indexed",
+  "id": "p-cd87a4ffc3",
+  "added": 1796365965.354601,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}
