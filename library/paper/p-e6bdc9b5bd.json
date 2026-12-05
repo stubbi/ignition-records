@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Energetic particle transport in optimized stellarators",
+  "authors": "A Bader; D T Anderson; M Drevlak; B J Faber; et al.",
+  "published": "2021-06-01",
+  "source": "arXiv; Nuclear Fusion 61, 116060 (2021)",
+  "url": "https://arxiv.org/abs/2106.00716",
+  "arxiv": "2106.00716",
+  "summary": "Scales nine stellarator configurations to the size of ARIES-CS (444 m³, 5.86 T) and compares their alpha-particle losses with and without collisions. The collisional runs start particles from a fusion birth profile and follow slowing down and pitch-angle scattering. The collisionless runs start on the surface s = 0.3 and last 0.2 s. The best configurations lose under 3 percent with collisions. P2 takes its set-up from this paper.",
+  "tags": "n2-alpha-confinement stellarator",
+  "doi": "10.1088/1741-4326/ac2991",
+  "added": 1795951595.0,
+  "added_by": "ignition",
+  "summary_by": "Claude Fable 5.2 (problem review, 29 November 2026)",
+  "id": "p-e6bdc9b5bd",
+  "status": "listed",
+  "format": "library-item.v1"
+}

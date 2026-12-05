@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "How Does The Magnetic Gradient Scale Length Influence Complexity of Filamentary Coils in Stellarators?",
+  "authors": "J. Kappel; M. Landreman; P. Jurašić; S. A Henneberg",
+  "published": "2026-02-21",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2602.18974",
+  "arxiv": "2602.18974",
+  "summary": "Tests whether the smallest magnetic gradient scale length on the plasma boundary, the objective of P1 track S2, predicts how far filament coils can stay from the plasma. Across three sets of configurations it correlates with the smallest coil-to-plasma and coil-to-coil distance, provided enough coil length is allowed. Optimising for it can improve confinement in the field of the coils, up to a point.",
+  "tags": "coils n1-coils-certified s2-simple-to-build stellarator",
+  "added": 1795951595.0,
+  "added_by": "ignition",
+  "summary_by": "Claude Fable 5.2 (problem review, 29 November 2026)",
+  "id": "p-093c8bf04f",
+  "status": "listed",
+  "format": "library-item.v1"
+}

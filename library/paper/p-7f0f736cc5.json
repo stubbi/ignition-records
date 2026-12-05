@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Some mathematics for quasi-symmetry",
+  "authors": "J. W. Burby; N. Kallinikos; R. S. MacKay",
+  "published": "2019-12-13",
+  "source": "arXiv; J. Math. Phys. 61, 093503 (2020)",
+  "url": "https://arxiv.org/abs/1912.06468",
+  "arxiv": "1912.06468",
+  "summary": "Defines quasisymmetry as a continuous symmetry of first-order guiding-centre motion and proves that a vector field u is one exactly when three coordinate-free conditions hold (Theorem 4.2): u·∇|B| = 0, curl(B × u) = 0, and a condition on the unit field. It derives many consequences, among them an analogue of the Grad-Shafranov equation. The draft Lean statement of P12 uses these conditions in place of Boozer coordinates.",
+  "tags": "lean-quasisymmetry quasisymmetry theory",
+  "added": 1795951595.0,
+  "added_by": "ignition",
+  "summary_by": "Claude Fable 5.2 (problem review, 29 November 2026)",
+  "id": "p-7f0f736cc5",
+  "status": "listed",
+  "format": "library-item.v1"
+}

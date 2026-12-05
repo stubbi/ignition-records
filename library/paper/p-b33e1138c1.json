@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "ParaStell: parametric modeling and neutronics support for stellarator fusion power plants",
+  "authors": "C. Moreno; A. Bader; P. Wilson",
+  "published": "2024-04-04",
+  "source": "Frontiers in Nuclear Engineering 3, 1384788",
+  "url": "https://doi.org/10.3389/fnuen.2024.1384788",
+  "doi": "10.3389/fnuen.2024.1384788",
+  "code_url": "https://github.com/svalinn/parastell",
+  "summary": "An open-source toolset (MIT licence) that builds the in-vessel components, magnets and neutron source of a stellarator from equilibrium data and a few parameters, and exports the geometry for Monte Carlo neutronics. It is demonstrated by the effect of the three-dimensional blanket space on tritium breeding and magnet heating. A route from a P1 boundary to a P8 blanket.",
+  "tags": "codes n3-breeding-blanket neutronics stellarator",
+  "added": 1795951595.0,
+  "added_by": "ignition",
+  "summary_by": "Claude Fable 5.2 (problem review, 29 November 2026)",
+  "id": "p-b33e1138c1",
+  "status": "listed",
+  "format": "library-item.v1"
+}

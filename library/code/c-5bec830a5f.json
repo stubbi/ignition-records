@@ -1,0 +1,14 @@
+{
+  "kind": "code",
+  "title": "PROCESS",
+  "source": "GitHub (UK Atomic Energy Authority)",
+  "url": "https://github.com/ukaea/PROCESS",
+  "summary": "The UK Atomic Energy Authority's systems code for fusion power plants, under the MIT licence and in pure Python since version 3. It finds a self-consistent plant that optimises a chosen figure of merit, cost of electricity among them, and has a stellarator model. Its developers say version 3 does not keep backward compatibility, so a checker must pin an exact release.",
+  "tags": "codes stellarator tokamak",
+  "added": 1795951595.0,
+  "added_by": "ignition",
+  "summary_by": "Claude Fable 5.2 (problem review, 29 November 2026)",
+  "id": "c-5bec830a5f",
+  "status": "listed",
+  "format": "library-item.v1"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "An Analytic Toroidal MHD Equilibrium with Trivial Euclidean Symmetry Group",
+  "authors": "K. de Lacy; N. Sato",
+  "published": "2026-11-12",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2611.16688",
+  "arxiv": "2611.16688",
+  "summary": "Constructs a real-analytic equilibrium in a solid torus with nested pressure surfaces, a field that vanishes nowhere and rotational transform 2 on every surface, and proves that no Euclidean isometry other than the identity maps it to itself, even when a reversal of the field is allowed. It belongs to a one-parameter family that starts at an axisymmetric equilibrium. The proof is on paper, not in Lean.",
+  "tags": "equilibrium lean-grad-small-n theory",
+  "added": 1795951595.0,
+  "added_by": "ignition",
+  "summary_by": "Claude Fable 5.2 (problem review, 29 November 2026)",
+  "id": "p-82d1570dbc",
+  "status": "listed",
+  "format": "library-item.v1"
+}
