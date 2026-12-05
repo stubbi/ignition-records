@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Latency is everything: Benchmarking fusion data access for machine-learning dataset construction",
+  "authors": "J. Stillerman; M. Winkel; S. Lane-Walsh; A. Jelenak; J. Ready; G.L. Trevisan; C. Rea",
+  "published": "2026-12-03",
+  "source": "Fusion Engineering and Design",
+  "url": "https://doi.org/10.1016/j.fusengdes.2026.116172",
+  "doi": "10.1016/j.fusengdes.2026.116172",
+  "ext_id": "https://openalex.org/W7204130229",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "id": "p-1fd2e5a8f4",
+  "added": 1796452238.7012775,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}
