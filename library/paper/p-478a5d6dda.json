@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Numerical evaluation of Paschen- α Zeeman spectroscopy for recombination front position measurement in JT-60SA detached divertor plasma",
+  "authors": "Tsunehiro Morita; Taiichi Shikama; Tomohide Nakano; Ryuichi Sano; Shohei Yamoto; Tomoko Kawate; Mengnan Xu; Masahiro Hasuo",
+  "published": "2026-12-04",
+  "source": "Nuclear Fusion",
+  "url": "https://doi.org/10.1088/1741-4326/aec27d",
+  "doi": "10.1088/1741-4326/aec27d",
+  "ext_id": "https://openalex.org/W7233788286",
+  "cited_by": 1,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-478a5d6dda",
+  "added": 1796538616.6157897,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

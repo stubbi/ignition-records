@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Multiphysics modelling of molten salt blankets for ARC-class fusion reactors",
+  "authors": "Marco Caravello; Nicolò Abrate; Alex Aimetta; Emilio Baglietto; Sandra Dulla; Antonio Froio; Nicola Mancini; Fabrizio Podenzani; Roberto Zanino",
+  "published": "2026-12-04",
+  "source": "Nuclear Fusion",
+  "url": "https://doi.org/10.1088/1741-4326/aec27b",
+  "doi": "10.1088/1741-4326/aec27b",
+  "ext_id": "https://openalex.org/W7234531679",
+  "cited_by": 0,
+  "tags": "journal n3-breeding-blanket",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-956faafbed",
+  "added": 1796538616.718709,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}
