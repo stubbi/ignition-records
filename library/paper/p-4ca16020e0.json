@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "System Identification and ranking Table for material science applied to severe accidents",
+  "authors": "Christophe Journeau; Jules Delacroix; Sevostian Bechta; Marc Barrachin; David Bottomley; Ayumi Itoh; Masaki Kurata; Ernesto Geiger; Christine Guéneau; Afiqa Mohamad; Kinya Nakamura; Hiroshi Ohgi; et al.",
+  "published": "2026-12-01",
+  "source": "Nuclear Materials and Energy",
+  "url": "https://doi.org/10.1016/j.nme.2026.102288",
+  "doi": "10.1016/j.nme.2026.102288",
+  "ext_id": "https://openalex.org/W7243813825",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY NC ND",
+  "id": "p-4ca16020e0",
+  "added": 1796625786.8730478,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}
