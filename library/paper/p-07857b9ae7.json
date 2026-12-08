@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "BOUT++-K: A kinetic--fluid hybrid extension of BOUT++",
+  "authors": "Kaixuan Fan; Chang Liu; Xueqiao Xu; Yang Chen; Jian Bao; Yao Zhou; Yanlong Li; Tianyang Xia",
+  "published": "2026-12-07",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.10417",
+  "arxiv": "2612.10417",
+  "summary": "We present BOUT++-K, a hybrid extension of BOUT++ that couples a gyrokinetic description of energetic particles to a reduced two-fluid model of the bulk plasma.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv equilibrium n2-alpha-confinement tokamak turbulence",
+  "status": "indexed",
+  "id": "p-07857b9ae7",
+  "added": 1796711523.700402,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Investigating the effect of profile shaping on Trapped Electron Mode turbulence in the Helically Symmetric eXperiment with global gyrokinetics",
+  "authors": "J. L. Marshall; A. Bañón Navarro; P. W. Terry; A. M. Wright",
+  "published": "2026-12-05",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.08500",
+  "arxiv": "2612.08500",
+  "summary": "As the world's only quasi-helically symmetric (QHS) stellarator, the Helically Symmetric eXperiment (HSX) provides a unique testbed for investigating turbulent transport in low shear quasi-symmetric stellarators.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv stellarator turbulence",
+  "status": "indexed",
+  "id": "p-7342fedd74",
+  "added": 1796711524.5730662,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

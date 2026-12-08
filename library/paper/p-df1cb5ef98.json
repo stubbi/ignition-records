@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "MDG-Net: Recovering Disrupted Plasma Density Signals for the EAST Tokamak",
+  "authors": "Xiao Wang; Jiale Hu; Hao Si; Guangxin Cui; Dijia Gu; Ting Lan; Yunxiang Xiang; Jianghao Wang; Guosheng Xu; Jin Tang",
+  "published": "2026-12-05",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.08685",
+  "arxiv": "2612.08685",
+  "summary": "Electron density is key for tokamak operation.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv lean tokamak",
+  "status": "indexed",
+  "id": "p-df1cb5ef98",
+  "added": 1796711524.5615845,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}
