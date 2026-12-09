@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "A non-perturbative framework for ion stopping in partially ionized warm dense matter with a physics-informed neural-network solver",
+  "authors": "Lulin Shi; Rui Cheng; Yanhong Chen; Xiaoxia Wu; Zhao Wang; Zexian Zhou; Guodong Wang; Xuejian Jin; Y P Chen; Yu Lei; Yuyu Wang; Maijuan Li; et al.",
+  "published": "2026-12-01",
+  "source": "Plasma Physics and Controlled Fusion",
+  "url": "https://doi.org/10.1088/1361-6587/aec0cc",
+  "doi": "10.1088/1361-6587/aec0cc",
+  "ext_id": "https://openalex.org/W7225794199",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "id": "p-3c5812124c",
+  "added": 1796798337.0368812,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

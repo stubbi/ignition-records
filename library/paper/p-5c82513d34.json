@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "The edge radial electric field dependence on the tokamak magnetic configuration as a constrained response to mean-field pressure asymmetries",
+  "authors": "Michele Lambresa; Raffael Dull; Hugo Bufferand; Guido Ciraolo; Eric Serre; Patrick Tamain; Diego Sales de Oliveira; Nicolas Fedorczak; Philippe Ghendrih",
+  "published": "2026-12-08",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.13237",
+  "arxiv": "2612.13237",
+  "summary": "Understanding the dependence of the edge radial electric field $E_r$ on the magnetic configuration is essential to better predict the transition to the high-confinement mode in tokamaks.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv tokamak",
+  "status": "indexed",
+  "id": "p-5c82513d34",
+  "added": 1796798335.4559026,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

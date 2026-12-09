@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Deep-Learning based surrogate models for plasma exhaust simulations—SOLPS-NN",
+  "authors": "S. Dasbach; S. Brezinsek; Y. Liang; D. Reiser; S. Wiesen",
+  "published": "2026-12-07",
+  "source": "Nuclear Fusion",
+  "url": "https://doi.org/10.1088/1741-4326/aec614",
+  "doi": "10.1088/1741-4326/aec614",
+  "ext_id": "https://openalex.org/W7155181868",
+  "cited_by": 3,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-da731d1afa",
+  "added": 1796798336.3090613,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}
