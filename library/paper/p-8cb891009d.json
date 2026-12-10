@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Recent improvements in EMC3-EIRENE modeling for divertor detachment in ITER burning plasmas",
+  "authors": "H. Frerichs; Y. Feng; D. Reiter; X. Bonnin; R.A. Pitts",
+  "published": "2026-12-01",
+  "source": "Nuclear Materials and Energy",
+  "url": "https://doi.org/10.1016/j.nme.2026.102282",
+  "doi": "10.1016/j.nme.2026.102282",
+  "ext_id": "https://openalex.org/W7164618526",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY NC",
+  "id": "p-8cb891009d",
+  "added": 1796884766.195293,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

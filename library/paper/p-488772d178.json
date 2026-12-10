@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "A coherent-mode-based criterion for diffusion-dominated transport of runaway electrons during disruptions",
+  "authors": "Yuxiang Sun; Bo Li; Feng Wang; Di Hu",
+  "published": "2026-12-08",
+  "source": "Plasma Physics and Controlled Fusion",
+  "url": "https://doi.org/10.1088/1361-6587/aecba2",
+  "doi": "10.1088/1361-6587/aecba2",
+  "ext_id": "https://openalex.org/W7248801613",
+  "cited_by": 0,
+  "tags": "journal n6-plasma-prediction",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-488772d178",
+  "added": 1796884764.1739337,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

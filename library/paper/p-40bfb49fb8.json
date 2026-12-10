@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Empirical Pellet-Size Scaling of Quasi-Steady-State Plasma Performance in Wendelstein 7-X",
+  "authors": "Keisuke Fujii; E Villalobos Granados; Maryam Huck; Naoki Tamura; Steve J Meitner; Larry Baylor; Golo Fuchert; Kai Jakob Brunner; Jens P Knauer; Ekkehard Pasch; Jannik Wagner; Bartosz Lomanowski",
+  "published": "2026-12-08",
+  "source": "Plasma Physics and Controlled Fusion",
+  "url": "https://doi.org/10.1088/1361-6587/aecba1",
+  "doi": "10.1088/1361-6587/aecba1",
+  "ext_id": "https://openalex.org/W7213513558",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-40bfb49fb8",
+  "added": 1796884764.1516998,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}
