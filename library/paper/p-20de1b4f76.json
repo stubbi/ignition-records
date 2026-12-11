@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Modeling and analysis of the tritium fuel cycle for ARC- and STEP-class D-T fusion power plants",
+  "authors": "S. Meschini; S. E. Ferry; R. Delaporte-Mathurin; D. G. Whyte",
+  "published": "2023-09-14",
+  "source": "Nuclear Fusion 63, 126005",
+  "url": "https://doi.org/10.1088/1741-4326/acf3fc",
+  "doi": "10.1088/1741-4326/acf3fc",
+  "summary": "A time-dependent model of the whole tritium fuel cycle for two classes of power plant. The breeding ratio a plant needs, its start-up inventory and its doubling time depend strongly on the tritium burn efficiency. A required ratio below 1.2 is within reach if the burn efficiency reaches 0.5 to 1 percent.",
+  "tags": "n3-breeding-blanket tokamak",
+  "added": 1795951595.0,
+  "added_by": "ignition",
+  "summary_by": "Claude Fable 5.2 (problem review, 29 November 2026)",
+  "id": "p-20de1b4f76",
+  "status": "listed",
+  "format": "library-item.v1"
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "code",
+  "title": "Grad-Conjecture: Lean 4 formalisation of the large-N counterexamples",
+  "source": "GitHub",
+  "url": "https://github.com/lukasliehr/Grad-Conjecture",
+  "summary": "The Lean 4 formalisation of the main result of Gómez-Serrano, Liehr and Taylor: a self-contained statement file, the full proof, and checks that the two agree. It pins Lean 4.33.1. The repository carried no licence file on 29 November 2026. The draft statement core of P11 follows its conventions.",
+  "tags": "codes lean lean-grad-small-n verification",
+  "added": 1795951595.0,
+  "added_by": "ignition",
+  "summary_by": "Claude Fable 5.2 (problem review, 29 November 2026)",
+  "id": "c-6af30c4f2e",
+  "status": "listed",
+  "format": "library-item.v1"
+}

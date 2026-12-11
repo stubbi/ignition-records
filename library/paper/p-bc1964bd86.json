@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "FIRM3D: Fast ion reduced models in 3D",
+  "authors": "E. Paul; A. Knyazev; M. Czekanski; A. Lachmann; et al.",
+  "published": "2026-05-16",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2605.16734",
+  "arxiv": "2605.16734",
+  "summary": "An open-source suite (Python, C++, CUDA; MIT licence) for energetic-particle orbits in three-dimensional fields: guiding-centre integration on CPU and GPU, interfaces to equilibrium and Alfvén-eigenmode codes, and transport diagnostics. A candidate checker for P2.",
+  "tags": "codes n2-alpha-confinement stellarator",
+  "code_url": "https://github.com/ColumbiaStellaratorTheory/firm3d",
+  "added": 1795951595.0,
+  "added_by": "ignition",
+  "summary_by": "Claude Fable 5.2 (problem review, 29 November 2026)",
+  "id": "p-bc1964bd86",
+  "status": "listed",
+  "format": "library-item.v1"
+}

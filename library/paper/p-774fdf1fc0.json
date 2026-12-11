@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "An In-depth Study of Stochastic Stellarator Coil Optimization",
+  "authors": "V. Gallegos; E. Laljit; J. Stratton; G. Perez-Giz; A. Kaptanoglu",
+  "published": "2026-10-24",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2610.33374",
+  "arxiv": "2610.33374",
+  "summary": "Reviews how coil tolerances were set on NCSX (1.5 mm), W7-X (2 mm), LHD and smaller devices and what they cost, and studies stochastic coil optimisation, in which coils are optimised for their performance under random manufacturing errors.",
+  "tags": "coils n1-coils-certified stellarator",
+  "added": 1795951595.0,
+  "added_by": "ignition",
+  "summary_by": "Claude Fable 5.2 (problem review, 29 November 2026)",
+  "id": "p-774fdf1fc0",
+  "status": "listed",
+  "format": "library-item.v1"
+}

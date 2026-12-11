@@ -1,0 +1,19 @@
+{
+  "kind": "paper",
+  "title": "How does ion temperature gradient turbulence depend on magnetic geometry? Insights from data and machine learning",
+  "authors": "M. Landreman; J. Y. Choi; C. Alves; P. Balaprakash; et al.",
+  "published": "2025-02-17",
+  "source": "arXiv; J. Plasma Phys. 91, E120 (2025)",
+  "url": "https://arxiv.org/abs/2502.11657",
+  "arxiv": "2502.11657",
+  "summary": "More than 200,000 nonlinear gyrokinetic simulations of ion-temperature-gradient turbulence with the GX code, with adiabatic electrons, in optimised and random stellarator geometries. At fixed gradients the heat flux varies between geometries by several orders of magnitude. Machine-learning regressions identify the geometric features that matter. One simulation took about 8 minutes on one GPU, and the data set is public.",
+  "tags": "stellarator turbulence",
+  "data_url": "https://doi.org/10.5281/zenodo.14867776",
+  "doi": "10.1017/S0022377825100536",
+  "added": 1795951595.0,
+  "added_by": "ignition",
+  "summary_by": "Claude Fable 5.2 (problem review, 29 November 2026)",
+  "id": "p-c7fb01d099",
+  "status": "listed",
+  "format": "library-item.v1"
+}

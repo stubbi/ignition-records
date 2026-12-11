@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Conceptual design study for heat exhaust management in the ARC fusion pilot plant",
+  "authors": "A. Q. Kuang; N. M. Cao; A. J. Creely; C. A. Dennett; et al.",
+  "published": "2018-09-26",
+  "source": "arXiv; Fusion Engineering and Design 137 (2018)",
+  "url": "https://arxiv.org/abs/1809.10555",
+  "arxiv": "1809.10555",
+  "summary": "Design study of heat exhaust for the ARC pilot plant. Its shielding section takes 3 × 10¹⁸ neutrons per cm² above 0.1 MeV as the fluence at which a superconductor's critical current begins to degrade, a value from Nb₃Sn data used as a conservative stand-in for high-temperature superconductors.",
+  "tags": "hts n3-breeding-blanket neutronics tokamak",
+  "doi": "10.1016/j.fusengdes.2018.09.007",
+  "added": 1795951595.0,
+  "added_by": "ignition",
+  "summary_by": "Claude Fable 5.2 (problem review, 29 November 2026)",
+  "id": "p-5630a9027b",
+  "status": "listed",
+  "format": "library-item.v1"
+}
