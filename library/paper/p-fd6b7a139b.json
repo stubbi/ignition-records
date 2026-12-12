@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Hard-constrained two-stage cascade regression for real-time optical plasma boundary reconstruction on the EAST tokamak",
+  "authors": "Chong Fan; Jianhua Yang; Jichao Wang; Jingang Chen; Jie Xu; Jiahui Hu; Lixiang Zhang; Xiaofeng Han",
+  "published": "2026-12-10",
+  "source": "Nuclear Fusion",
+  "url": "https://doi.org/10.1088/1741-4326/aeccb6",
+  "doi": "10.1088/1741-4326/aeccb6",
+  "ext_id": "https://openalex.org/W7250244956",
+  "cited_by": 0,
+  "tags": "journal tokamak",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-fd6b7a139b",
+  "added": 1797057357.7443285,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}
