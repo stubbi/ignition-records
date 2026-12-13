@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Effect of finite wall resistivity on the stablity and growth rate of tearing modes: analytic modelling and benchmark against 3D MHD codes",
+  "authors": "Lili Édes; Mengdi Kong; Jonathan P Graves; Jonas Puchmayr; Matthias Hölzl",
+  "published": "2026-12-11",
+  "source": "Plasma Physics and Controlled Fusion",
+  "url": "https://doi.org/10.1088/1361-6587/aecdb2",
+  "doi": "10.1088/1361-6587/aecdb2",
+  "ext_id": "https://openalex.org/W7250350447",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-8f2d4eb632",
+  "added": 1797143751.7298143,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

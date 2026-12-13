@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Reproducibility of thermal loads on the ICRH limiter in the ASDEX Upgrade tokamak by means of EMC3-Eirene",
+  "authors": "L. Scotti; D. Brida; M. Cavedon; A. Redl; M. Faitsch; G. Grenfell; T. Lunt; P. David; R. Fischer",
+  "published": "2026-12-10",
+  "source": "Nuclear Materials and Energy",
+  "url": "https://doi.org/10.1016/j.nme.2026.102278",
+  "doi": "10.1016/j.nme.2026.102278",
+  "ext_id": "https://openalex.org/W7250232952",
+  "cited_by": 0,
+  "tags": "journal tokamak",
+  "status": "indexed",
+  "license": "CC BY NC ND",
+  "id": "p-e80daf0557",
+  "added": 1797143753.5349677,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

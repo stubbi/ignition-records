@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "SOL decay lengths in SPARC SOLPS-ITER simulations: transport sensitivity and non-conductive modification of the heat flux width",
+  "authors": "Jae-Sun Park; Jeremy D Lore; Bartosz Lomanowski; Thomas Eich; Thomas A Body",
+  "published": "2026-12-11",
+  "source": "Nuclear Fusion",
+  "url": "https://doi.org/10.1088/1741-4326/aecd94",
+  "doi": "10.1088/1741-4326/aecd94",
+  "ext_id": "https://openalex.org/W7250358867",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-d77860e0ed",
+  "added": 1797143751.0702617,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}
