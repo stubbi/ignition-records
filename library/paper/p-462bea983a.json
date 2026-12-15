@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Finding self-consistent solutions by physics-informed neural network",
+  "authors": "Takahiro BANDO; Kotaro OTOMURA; Genta YOSHIMURA; Akinobu MATSUYAMA; Mitsuru HONDA",
+  "published": "2026-12-12",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.19933",
+  "arxiv": "2612.19933",
+  "summary": "A physics-informed neural network (PINN) can be used as a differential equation solver by using only the residuals of the differential equations, boundary conditions, and initial conditions.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv equilibrium",
+  "status": "indexed",
+  "id": "p-462bea983a",
+  "added": 1797316755.3967285,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

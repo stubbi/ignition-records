@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "The ability to build vacuum stellarators is predetermined",
+  "authors": "Pedro F. Gil; Alan A. Kaptanoglu",
+  "published": "2026-12-12",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.20126",
+  "arxiv": "2612.20126",
+  "summary": "Stellarators confine a plasma in a three-dimensional magnetic field made by external coils, and the coils often decide whether a design can be built.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv coils quasisymmetry stellarator",
+  "status": "indexed",
+  "id": "p-43be7ab23f",
+  "added": 1797316755.0683074,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

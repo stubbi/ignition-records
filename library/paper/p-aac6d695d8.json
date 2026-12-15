@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "IMAS integration of SPECE for synthetic electron cyclotron emission diagnostics in KSTAR and ITER applications",
+  "authors": "Seyeon Heo; Lorenzo Figini; Stefan Schmuck; Kyu-Dong Lee; Laurent Jung; Chanyoung Lee; Jungpyo Lee",
+  "published": "2026-12-13",
+  "source": "Fusion Engineering and Design",
+  "url": "https://doi.org/10.1016/j.fusengdes.2026.116206",
+  "doi": "10.1016/j.fusengdes.2026.116206",
+  "ext_id": "https://openalex.org/W7251506645",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "id": "p-aac6d695d8",
+  "added": 1797316756.8113267,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}
