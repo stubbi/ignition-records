@@ -1,0 +1,14 @@
+{
+ "status": "accepted",
+ "reason": "Scored by the ConStellaration leaderboard on Hugging Face, which did not record the constellaration version it used. Ignition has not re-run it yet: python -m harness.cs reproduce re-runs it locally.",
+ "score": 0.7069626842087771,
+ "objective": 14.139253684175541,
+ "feasibility": 0.009999897042660355,
+ "robust": false,
+ "verify_s": null,
+ "versions": {},
+ "finished": 1797448013.461815,
+ "results": null,
+ "receipt": null,
+ "payload_sha256": "1fb23ab4f695f3be10fdec80838b7a34cd0879275b1fafe976070d54873c847c"
+}
