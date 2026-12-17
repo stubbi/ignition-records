@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "HCPB Monoblock concept for the European Breeding Blanket system: rationale and optimization of the helium flow path",
+  "authors": "A. Gioè; F.A. Hernández; G. Bongiovi; A. Quartararo; P. Chiovaro; E. Vallone; P.A. Di Maio",
+  "published": "2026-12-15",
+  "source": "Fusion Engineering and Design",
+  "url": "https://doi.org/10.1016/j.fusengdes.2026.116215",
+  "doi": "10.1016/j.fusengdes.2026.116215",
+  "ext_id": "https://openalex.org/W7252398535",
+  "cited_by": 0,
+  "tags": "journal n3-breeding-blanket",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-a7e780e811",
+  "added": 1797489008.6737437,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}
