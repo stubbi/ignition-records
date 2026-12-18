@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Assessment of the fluid transport model for neutral atoms in Hermes-3 in detached Wendelstein 7-X conditions",
+  "authors": "A. Stier; T. Tork; F. Reimold; V. Winters; D. Bold",
+  "published": "2026-12-15",
+  "source": "Nuclear Materials and Energy",
+  "url": "https://doi.org/10.1016/j.nme.2026.102291",
+  "doi": "10.1016/j.nme.2026.102291",
+  "ext_id": "https://openalex.org/W7252407909",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY NC ND",
+  "id": "p-6072d223a7",
+  "added": 1797575357.8496819,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

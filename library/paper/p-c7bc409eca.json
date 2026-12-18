@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Optimization of Non-stellarator-symmetric Omnigenous Magnetic Fields",
+  "authors": "Junhao Liu; Guodong Yu; Hengqian Liu; Caoxiang Zhu",
+  "published": "2026-12-17",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.28230",
+  "arxiv": "2612.28230",
+  "summary": "Modern stellarator optimization typically imposes stellarator symmetry to reduce the number of degrees of freedom required to describe the three-dimensional plasma boundary.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv equilibrium stellarator",
+  "status": "indexed",
+  "id": "p-c7bc409eca",
+  "added": 1797575355.7036397,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}
