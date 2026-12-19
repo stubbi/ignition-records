@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Exact nonsymmetric vacuum magnetic field with nested toroidal flux surfaces and nonzero rotational transform",
+  "authors": "O. E. López",
+  "published": "2026-10-21",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2610.29921",
+  "arxiv": "2610.29921",
+  "summary": "One exact vacuum field, in closed form and nowhere zero, that fills a bounded solid torus with nested toroidal flux surfaces and has no continuous Euclidean symmetry. Every field line off the axis closes after one toroidal and one poloidal turn, so the rotational transform is −1 on every surface.",
+  "tags": "equilibrium lean-quasisymmetry theory",
+  "added": 1795951595.0,
+  "added_by": "ignition",
+  "summary_by": "Claude Fable 5.2 (problem review, 29 November 2026)",
+  "id": "p-db38242900",
+  "status": "listed",
+  "format": "library-item.v1"
+}

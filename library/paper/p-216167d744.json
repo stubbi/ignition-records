@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "The performance of REBCO coated conductor during in situ cryogenic irradiation with fusion-spectrum neutrons",
+  "authors": "K. Adams; J. R. Winger; J. C. Lewis; C. Cazzaniga; et al.",
+  "published": "2026-02-19",
+  "source": "Superconductor Science and Technology 39, 02LT01",
+  "url": "https://doi.org/10.1088/1361-6668/ae4548",
+  "doi": "10.1088/1361-6668/ae4548",
+  "summary": "The first measurements of a REBCO tape's superconducting performance during irradiation with 14 MeV neutrons, at 40 K. The critical current fell linearly with fluence and recovered fully after annealing at room temperature. The onset lies orders of magnitude below the fluences that earlier tests made after irradiation suggested, so magnets may live shorter than assumed.",
+  "tags": "hts n3-breeding-blanket",
+  "added": 1795951690.0,
+  "added_by": "ignition",
+  "summary_by": "Claude Fable 5.2 (problem review, 29 November 2026)",
+  "id": "p-216167d744",
+  "status": "listed",
+  "format": "library-item.v1"
+}

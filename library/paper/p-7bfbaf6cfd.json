@@ -1,0 +1,16 @@
+{
+  "kind": "paper",
+  "title": "Key Physics Uncertainties and Related Investigation Needs towards Stellarator Reactor",
+  "authors": "M. Jakubowski; K. Aleynikova; P. Aleynikov; A. Alonso; et al.",
+  "published": "2026-04",
+  "source": "EUROfusion",
+  "url": "https://euro-fusion.org/wp-content/uploads/2026/04/Report-on-Key-Physics-Uncertainties-for-Stellarator-Reactor-final.pdf",
+  "summary": "A community assessment of the physics gaps between W7-X and a quasi-isodynamic reactor. Each gap has a priority and a readiness level from 1 (hypothesis) to 9 (resolved). The high-priority gaps include pellet fuelling (level 1), fast-ion confinement at high beta and losses driven by Alfvén modes, profile prediction and electromagnetic turbulence, nonlinear stability at high beta, drift effects and closure of the island divertor, and tungsten migration.",
+  "tags": "experiment stellarator",
+  "added": 1795951595.0,
+  "added_by": "ignition",
+  "summary_by": "Claude Fable 5.2 (problem review, 29 November 2026)",
+  "id": "p-7bfbaf6cfd",
+  "status": "listed",
+  "format": "library-item.v1"
+}

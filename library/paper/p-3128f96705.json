@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Electron root optimisation for stellarator reactor designs",
+  "authors": "E. L. Neto; R. Jorge; C. D. Beidler; J. Lion",
+  "published": "2024-05-20",
+  "source": "arXiv; J. Plasma Phys. 91, E24 (2025)",
+  "url": "https://arxiv.org/abs/2405.12058",
+  "arxiv": "2405.12058",
+  "summary": "Proposes optimising stellarators so that the radial electric field has an electron-root solution, which can keep heavy impurities from accumulating and help exhaust helium ash, and shows that such an optimisation is possible for quasi-isodynamic configurations in vacuum and at finite pressure.",
+  "tags": "confinement stellarator",
+  "doi": "10.1017/S0022377824001466",
+  "added": 1795951595.0,
+  "added_by": "ignition",
+  "summary_by": "Claude Fable 5.2 (problem review, 29 November 2026)",
+  "id": "p-3128f96705",
+  "status": "listed",
+  "format": "library-item.v1"
+}

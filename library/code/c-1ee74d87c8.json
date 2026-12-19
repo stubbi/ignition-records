@@ -1,0 +1,14 @@
+{
+  "kind": "code",
+  "title": "SIMPLE",
+  "source": "GitHub (TU Graz)",
+  "url": "https://github.com/itpplasma/SIMPLE",
+  "summary": "Symplectic guiding-centre tracing of fusion alpha particles in stellarator fields, under the MIT licence. The tracing code the P2 draft names.",
+  "tags": "codes n2-alpha-confinement",
+  "added": 1795951595.0,
+  "added_by": "ignition",
+  "summary_by": "Claude Fable 5.2 (problem review, 29 November 2026)",
+  "id": "c-1ee74d87c8",
+  "status": "listed",
+  "format": "library-item.v1"
+}

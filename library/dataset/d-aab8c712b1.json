@@ -1,0 +1,14 @@
+{
+  "kind": "dataset",
+  "title": "NIFS Large Helical Device (LHD) experiment data",
+  "source": "National Institute for Fusion Science; Registry of Open Data on AWS",
+  "url": "https://registry.opendata.aws/nifs-lhd/",
+  "summary": "All diagnostic and analysed data of the Large Helical Device, about 2 petabytes, open to anyone with no embargo period, from the institute's repository and from AWS. It is the largest public data set from a stellarator-type machine, and collapse predictors trained on it have been used for real-time avoidance. A basis for a stellarator track of P7.",
+  "tags": "experiment helical stellarator",
+  "added": 1795951595.0,
+  "added_by": "ignition",
+  "summary_by": "Claude Fable 5.2 (problem review, 29 November 2026)",
+  "id": "d-aab8c712b1",
+  "status": "listed",
+  "format": "library-item.v1"
+}

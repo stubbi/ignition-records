@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Exact analytic anisotropic three-dimensional equilibria with nested magnetic surfaces, confined drift orbits and without spatial symmetry",
+  "authors": "A. Bhattacharjee; W. Sengupta; V. N. Duarte; L. Fu",
+  "published": "2026-11-07",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2611.10786",
+  "arxiv": "2611.10786",
+  "summary": "Builds exact equilibria with anisotropic pressure from the exact vacuum fields of Sengupta et al. by a classical transformation. The flux surfaces and the rotational transform stay those of the vacuum field, and one parameter switches on the anisotropy and the current. The examples have nested surfaces, a sheared rotational transform and no continuous symmetry. Their pressure is not a scalar, so they do not answer P11 or P12 as stated.",
+  "tags": "equilibrium lean-quasisymmetry theory",
+  "added": 1795951595.0,
+  "added_by": "ignition",
+  "summary_by": "Claude Fable 5.2 (problem review, 29 November 2026)",
+  "id": "p-f1ae2bd1f6",
+  "status": "listed",
+  "format": "library-item.v1"
+}

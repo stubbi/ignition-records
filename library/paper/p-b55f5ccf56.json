@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "DisruptionBench and Complimentary New Models: Two Advancements in Machine Learning Driven Disruption Prediction",
+  "authors": "L. Spangher; M. Bonotto; W. Arnold; et al.",
+  "published": "2025",
+  "source": "Journal of Fusion Energy",
+  "url": "https://doi.org/10.1007/s10894-025-00495-2",
+  "doi": "10.1007/s10894-025-00495-2",
+  "summary": "A benchmark for disruption prediction across three tokamaks (Alcator C-Mod, DIII-D, EAST), with zero-shot, few-shot and many-shot regimes for a machine held out of training, evaluated as a real-time alarm would be. It has nine tasks. Predicting on a machine not seen in training is the question a plant poses, and TokaMark does not score it.",
+  "tags": "benchmark n6-plasma-prediction tokamak",
+  "added": 1795951595.0,
+  "added_by": "ignition",
+  "summary_by": "Claude Fable 5.2 (problem review, 29 November 2026)",
+  "id": "p-b55f5ccf56",
+  "status": "listed",
+  "format": "library-item.v1"
+}

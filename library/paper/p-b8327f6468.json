@@ -1,0 +1,16 @@
+{
+  "kind": "paper",
+  "title": "Physics and technology considerations for the deuterium-tritium fuel cycle and conditions for tritium fuel self sufficiency",
+  "authors": "M. Abdou; et al.",
+  "published": "2021-01",
+  "source": "Nuclear Fusion 61, 013001",
+  "url": "https://ui.adsabs.harvard.edu/abs/2021NucFu..61a3001A",
+  "summary": "Shows with a dynamic fuel-cycle model that tritium self-sufficiency and the start-up inventory are set by the burn fraction, the fuelling efficiency, the processing time of the exhaust, the plant's availability and the reserve time. For a 3 GW plant the start-up inventory is about 11 kg when fuelling efficiency times burn fraction is 2 percent and processing takes 4 hours, and under 5 kg at 5 percent and 1 hour.",
+  "tags": "n3-breeding-blanket",
+  "added": 1795951595.0,
+  "added_by": "ignition",
+  "summary_by": "Claude Fable 5.2 (problem review, 29 November 2026)",
+  "id": "p-b8327f6468",
+  "status": "listed",
+  "format": "library-item.v1"
+}
