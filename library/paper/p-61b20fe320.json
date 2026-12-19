@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Integrated modelling of disruptions and their mitigation",
+  "authors": "Di Hu; Eric Nardon; F J Artola; Mengdi Kong; Daniele Bonfiglio; Nina Schwarz; Yuxiang Sun; Matthias Hölzl; Yuhao Li; Long Cheng; Yue Yuan",
+  "published": "2026-12-17",
+  "source": "Plasma Physics and Controlled Fusion",
+  "url": "https://doi.org/10.1088/1361-6587/aed03f",
+  "doi": "10.1088/1361-6587/aed03f",
+  "ext_id": "https://openalex.org/W7252676225",
+  "cited_by": 0,
+  "tags": "journal n6-plasma-prediction",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-61b20fe320",
+  "added": 1797661639.1592605,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

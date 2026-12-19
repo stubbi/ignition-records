@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Update on the heat diffusion solver code THEODOR including 3D geometry and non-uniform material parameters",
+  "authors": "Dirk Stieglitz; Michael Faitsch; Bernhard Sieglin",
+  "published": "2026-12-17",
+  "source": "Plasma Physics and Controlled Fusion",
+  "url": "https://doi.org/10.1088/1361-6587/aed040",
+  "doi": "10.1088/1361-6587/aed040",
+  "ext_id": "https://openalex.org/W7252717201",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-05a3a685d9",
+  "added": 1797661639.8841195,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}
