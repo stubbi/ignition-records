@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Calibration of LIBS diagnostics operated on remote handling arm in JET",
+  "authors": "G. Sergienko; R. Rayaprolu; R. Yi; S. Almaviva; I. Jepu; A. Widdowson; N. Jones; J. Likonen; J. Karhunen; T. Dittmar; E. Wüst; Ch. Kawan; et al.",
+  "published": "2026-12-01",
+  "source": "Nuclear Materials and Energy",
+  "url": "https://doi.org/10.1016/j.nme.2026.102289",
+  "doi": "10.1016/j.nme.2026.102289",
+  "ext_id": "https://openalex.org/W7248797228",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY NC ND",
+  "id": "p-365ede70f5",
+  "added": 1796884766.2060518,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

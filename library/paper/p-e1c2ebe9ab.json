@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Synergistic Effects of Neoclassical Dynamics and Pitch-Angle Scattering on Runaway Electron Avalanche",
+  "authors": "Qihang Li; Yiwei Deng; Zhaoke Yu; Rongbin Zhu; Ziheng Zhou; Chang Liu; Feng Wang",
+  "published": "2026-12-01",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.01500",
+  "arxiv": "2612.01500",
+  "summary": "The exponential growth of high-energy runaway electron populations during disruption events poses a significant challenge to the safe operation of tokamak fusion reactors.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv n6-plasma-prediction tokamak",
+  "status": "indexed",
+  "id": "p-e1c2ebe9ab",
+  "added": 1796280318.6076837,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

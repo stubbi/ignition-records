@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Frequency-selective initial-value calculation of Alfvén eigenmodes and quasimodes with arbitrary fast-ion distributions",
+  "authors": "Zeyu Cai; Yutian Ren; Huasheng Xie; Chang Liu",
+  "published": "2026-12-02",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.04075",
+  "arxiv": "2612.04075",
+  "summary": "Coherent Alfvén modes can resonate with fast ions in fusion plasmas and affect their transport.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv equilibrium tokamak",
+  "status": "indexed",
+  "id": "p-e820987f1a",
+  "added": 1796280318.1940286,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Photomultiplier Tube Pulse Discrimination using Machine Learning Methods in ITER Hard X-Ray Monitor System",
+  "authors": "P. Pietrzak; P. Nowak vel Nowakowski; P. Perek; D. Makowski",
+  "published": "2026-12-14",
+  "source": "Journal of Fusion Energy",
+  "url": "https://doi.org/10.1007/s10894-026-00619-2",
+  "doi": "10.1007/s10894-026-00619-2",
+  "ext_id": "https://openalex.org/W7252159795",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY NC ND",
+  "id": "p-5fc3ba228c",
+  "added": 1797402528.1203806,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "3D modeling of runaway electron deconfinement by MHD instabilities in ITER mitigated disruptions: from avalanche to termination",
+  "authors": "C. Wang; M. Kong; F.J. Artola; E. Nardon; V. Bandaru; J. Graves; M. Hoelzl; D. Hu; the JOREK team",
+  "published": "2026-12-07",
+  "source": "Nuclear Fusion",
+  "url": "https://doi.org/10.1088/1741-4326/aec3bd",
+  "doi": "10.1088/1741-4326/aec3bd",
+  "ext_id": "https://openalex.org/W7236497057",
+  "cited_by": 0,
+  "tags": "journal n6-plasma-prediction",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-e003911e72",
+  "added": 1796798336.3184617,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

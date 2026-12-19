@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Quasisymmetry Rigidity Theorem: From strong quasisymmetry to axisymmetry in toroidal magnetohydrostatic equilibria",
+  "authors": "Li Hengyu; The University of Tokyo",
+  "published": "2026-12-16",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.27180",
+  "arxiv": "2612.27180",
+  "summary": "In its geometric form, the Garren-Boozer conjecture asks whether exact quasisymmetry forces a toroidal plasma equilibrium to be axisymmetric.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv equilibrium lean quasisymmetry stellarator",
+  "status": "indexed",
+  "id": "p-eb354bc721",
+  "added": 1797489006.193157,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

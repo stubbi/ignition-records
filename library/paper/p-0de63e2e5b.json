@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "UniPlasmaTurb: A Unified Multi-Field Reconstruction and Forecasting Framework for Tokamak Edge Plasma Turbulence",
+  "authors": "Xinxu Du; Xiao Wang; Xiang Gao; Qingquan Yang; Yaowei Wang; Yonghong Tian; Jin Tang; Guosheng Xu",
+  "published": "2026-11-26",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2611.36156",
+  "arxiv": "2611.36156",
+  "summary": "Observations of tokamak edge turbulence have limited resolution, sparse sampling, or missing physical fields.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv tokamak",
+  "status": "indexed",
+  "id": "p-0de63e2e5b",
+  "added": 1796021003.1119199,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

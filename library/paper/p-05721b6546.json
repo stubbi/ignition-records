@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "XCoil: Stellarator coil optimization with thousand-fold speedups",
+  "authors": "Pedro F. Gil; Alan A. Kaptanoglu",
+  "published": "2026-12-12",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.20118",
+  "arxiv": "2612.20118",
+  "summary": "The design of stellarator coils can decide whether a stellarator can be built at all.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv coils stellarator",
+  "status": "indexed",
+  "id": "p-05721b6546",
+  "added": 1797316755.3845336,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

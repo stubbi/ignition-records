@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Integrated modelling of Tungsten using SOLEDGE-3X and comparison to WEST experiment",
+  "authors": "N. Varadarajan; H. Bufferand; G. Ciraolo; S. Sureshkumar; D. Oliveira; P. Tamain; N. Rivals; P. Manas; B. McGibbon",
+  "published": "2026-12-01",
+  "source": "Nuclear Materials and Energy",
+  "url": "https://doi.org/10.1016/j.nme.2026.102275",
+  "doi": "10.1016/j.nme.2026.102275",
+  "ext_id": "https://openalex.org/W7242094544",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY NC ND",
+  "id": "p-5a3d2cf4bb",
+  "added": 1796365967.6156812,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

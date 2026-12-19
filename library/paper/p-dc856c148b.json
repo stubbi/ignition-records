@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Application of the FLIPEC, free-boundary, 2D equilibrium code to the interpretation of tokamak discharges with plasma flows and anisotropy",
+  "authors": "Sergio García Herreros; Luis Raúl Sánchez Fernández",
+  "published": "2026-12-11",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.18700",
+  "arxiv": "2612.18700",
+  "summary": "The calculation of MHD equilibrium configurations for tokamak plasmas is routinely performed for these fusion devices.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv equilibrium tokamak",
+  "status": "indexed",
+  "id": "p-dc856c148b",
+  "added": 1797231001.0026035,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

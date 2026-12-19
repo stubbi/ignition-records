@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "A toroidally spectral field solver in the X-point Gyrokinetic Code for accurate simulation of reduced magneto-hydrodynamic modes",
+  "authors": "Robert Hager; Choong-Seock Seock Chang; Thomas Francis Gade; Eric Held; Seung-Hoe Ku; Alexey Mishchenko; Aaron Scheinberg; Benjamin Sturdevant",
+  "published": "2026-11-30",
+  "source": "Plasma Physics and Controlled Fusion",
+  "url": "https://doi.org/10.1088/1361-6587/aec803",
+  "doi": "10.1088/1361-6587/aec803",
+  "ext_id": "https://openalex.org/W7165946573",
+  "cited_by": 0,
+  "tags": "journal turbulence",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-31997f7b4b",
+  "added": 1796280319.9974515,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

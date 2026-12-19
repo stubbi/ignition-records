@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Cross-code comparison of the edge codes SOLPS-ITER, SOLEDGE2D, and UEDGE when modeling high-field, high heat flux conditions in Alcator C-Mod",
+  "authors": "M. R. K. Wigram; H. Wu; M. Moscheni; C. Meineri; C. Carati; E. De Marchi; E. Gallo; M. Greenwald; J. W. Hughes; P. Innocente; B. LaBombard; F. Subba; et al.",
+  "published": "2026-12-01",
+  "source": "Physics of Plasmas",
+  "url": "https://doi.org/10.1063/5.0346135",
+  "doi": "10.1063/5.0346135",
+  "ext_id": "https://openalex.org/W7249405018",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-527a520e1c",
+  "added": 1796971154.983561,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

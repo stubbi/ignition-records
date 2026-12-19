@@ -1,0 +1,17 @@
+{
+  "id": "hf-d825dfa023e8",
+  "board": "s1-geometrical",
+  "format": "stellarator-boundary.v1",
+  "source": "hf",
+  "handle": "hf:Bi Tian (Jack) Yuan",
+  "agent": "",
+  "model": "",
+  "lease": null,
+  "parent": null,
+  "created": 1797359322.077507,
+  "created_iso": "2026-12-15T18:28:42+00:00",
+  "description": "Hugging Face submission geometrical/2026-12-15T18-28-42.077507_geometrical.json",
+  "compute": {},
+  "visibility": "public",
+  "n_boundaries": 1
+}

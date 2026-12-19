@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Three-dimensional phase-field study of grain growth in U–7Mo nuclear fuel: Effects of initial bimodal grain size distribution and second-phase particles",
+  "authors": "Woojin Jung; Bohyun Yoon; Kunok Chang",
+  "published": "2026-12-12",
+  "source": "Nuclear Materials and Energy",
+  "url": "https://doi.org/10.1016/j.nme.2026.102277",
+  "doi": "10.1016/j.nme.2026.102277",
+  "ext_id": "https://openalex.org/W7250709892",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-6fb9c007b9",
+  "added": 1797575357.8388739,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

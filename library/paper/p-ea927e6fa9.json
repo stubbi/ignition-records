@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Preliminary Design of Balance of Plant Layout for Spherical Tokamak with SCYLLA Breeding Blanket",
+  "authors": "Annie Liang; Luigi Candido; Colin Baus; Chris Else",
+  "published": "2026-12-12",
+  "source": "Journal of Fusion Energy",
+  "url": "https://doi.org/10.1007/s10894-026-00616-5",
+  "doi": "10.1007/s10894-026-00616-5",
+  "ext_id": "https://openalex.org/W7250731453",
+  "cited_by": 0,
+  "tags": "journal n3-breeding-blanket tokamak",
+  "status": "indexed",
+  "id": "p-ea927e6fa9",
+  "added": 1797231004.9555788,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

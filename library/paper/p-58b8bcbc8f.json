@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Scalable Solvers for Implicit Eulerian Models of Magnetized Plasmas",
+  "authors": "Mark F. Adams",
+  "published": "2026-11-30",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2611.40181",
+  "arxiv": "2611.40181",
+  "summary": "Implicit Eulerian models of magnetized plasmas need GPU solvers for their stiff terms: the advection along the magnetic field, the field equation and the collisions.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv tokamak turbulence",
+  "status": "indexed",
+  "id": "p-58b8bcbc8f",
+  "added": 1796107453.1655204,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

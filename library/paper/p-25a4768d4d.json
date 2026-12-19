@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Impact of turbulent SOL fluctuations on tungsten sources in ASDEX Upgrade",
+  "authors": "H.A. Kumpulainen; W. Zholobenko; J. Romazanov; S. Brezinsek; R. Dux; C. Pitzal; T. Pütterich",
+  "published": "2026-12-01",
+  "source": "Nuclear Materials and Energy",
+  "url": "https://doi.org/10.1016/j.nme.2026.102281",
+  "doi": "10.1016/j.nme.2026.102281",
+  "ext_id": "https://openalex.org/W7244019367",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY NC ND",
+  "id": "p-25a4768d4d",
+  "added": 1796625786.8849916,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

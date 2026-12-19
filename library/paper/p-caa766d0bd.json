@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Optimization of direct-drive implosions for economically feasible IFE systems",
+  "authors": "Igor V. Morozov; Esmat Ghorbanpour; Alexander Fuerbach; Sergey Pikuz",
+  "published": "2026-12-17",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.28424",
+  "arxiv": "2612.28424",
+  "summary": "Advances in high-power diode-pumped lasers would enable implosions of targets with a larger deuterium-tritium (DT) fuel mass and facilitate commercial viability of an inertial fusion energy (IFE) power plant due to lower target fabrication costs per unit of output energy.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv",
+  "status": "indexed",
+  "id": "p-caa766d0bd",
+  "added": 1797575355.2169065,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

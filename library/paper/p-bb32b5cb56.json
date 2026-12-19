@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Neutronics characterisation of the radiation environment for the qualification of magnetic sensors on DEMO",
+  "authors": "Raul Luís; Antonio Quercia",
+  "published": "2026-12-08",
+  "source": "Nuclear Fusion",
+  "url": "https://doi.org/10.1088/1741-4326/aeba9a",
+  "doi": "10.1088/1741-4326/aeba9a",
+  "ext_id": "https://openalex.org/W7224084643",
+  "cited_by": 1,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-bb32b5cb56",
+  "added": 1796884763.2421048,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

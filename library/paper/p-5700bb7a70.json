@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Plasma Radiation Studies During Inductively Driven Pellet-Induced Disruption Mitigation Experiments on the ADITYA-U Tokamak",
+  "authors": "Ashok K. Kumawat; Santosh P. Pandya; Praveena Kumari; Kumarpal Sinh Jadeja; Shwetang N. Pandya;  Komal; Injamul Hoque; Suman Aich; Soumitra Banerjee; Bharat Hegde; Subhojit Bose; Dipexa Modi; Rohit Kumar; Harshita Raj; Suman Dolui; Ananya Kundu;  Ruchi; Vinod H. N.; Ankit Patel; Kaushal M. Patel; Priyanka Verma; Kunal Shah; Subhadip Das; Vishal Sharma; Nilam Ramaiya; Vismay Raulji; Praveenlal E. V.; Kalpesh Galodiya; Devilal Kumawat; Asha Adhiya; Kumudni Tahiliani; Malay B. Chowdhuri; Saroj Kumar Jha; Neeraj Shiv; Sambaran Pahari; Rakesh L. Tanna; Joydeep Ghosh",
+  "published": "2026-12-01",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.01819",
+  "arxiv": "2612.01819",
+  "summary": "Disruption mitigation experiments using heavy solid impurities were carried out to investigate the reduction in heat loads on plasma-facing components by radiating the stored plasma energy and externally supplied energy, which is crucial for the safe operation of large tokamaks.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv n6-plasma-prediction tokamak",
+  "status": "indexed",
+  "id": "p-5700bb7a70",
+  "added": 1796280318.5801768,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

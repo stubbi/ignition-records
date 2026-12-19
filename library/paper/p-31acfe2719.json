@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "A multiscale system code for transient simulation of fusion blanket cooling systems",
+  "authors": "Michael McDermott; James Bailey; Nakul Sashidharan; Marat Margulis; Chris Harrington; Shuisheng He",
+  "published": "2026-12-01",
+  "source": "Fusion Engineering and Design",
+  "url": "https://doi.org/10.1016/j.fusengdes.2026.116141",
+  "doi": "10.1016/j.fusengdes.2026.116141",
+  "ext_id": "https://openalex.org/W7140085144",
+  "cited_by": 0,
+  "tags": "journal n3-breeding-blanket",
+  "status": "indexed",
+  "id": "p-31acfe2719",
+  "added": 1796280320.4807045,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

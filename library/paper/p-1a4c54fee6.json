@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Particle-in-cell simulations of the interaction of femtosecond laser pulses with a xenon aerosol target",
+  "authors": "Jan Psikal; Henryk Fiedorowicz",
+  "published": "2026-12-17",
+  "source": "Plasma Physics and Controlled Fusion",
+  "url": "https://doi.org/10.1088/1361-6587/aed042",
+  "doi": "10.1088/1361-6587/aed042",
+  "ext_id": "https://openalex.org/W7252690440",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-1a4c54fee6",
+  "added": 1797661639.8411894,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

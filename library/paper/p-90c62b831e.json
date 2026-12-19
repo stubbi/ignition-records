@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "GyroSplat: Direct and Differentiable Linear Representations of Plasma Turbulence",
+  "authors": "Gerald Gutenbrunner; Andreas Radler; Gianluca Galletti; William Hornsby; Lorenzo Zanisi; Naomi Carey; Edoardo Critelli; Stanislas Pamela; Johannes Brandstetter; Fabian Paischer",
+  "published": "2026-12-01",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.01444",
+  "arxiv": "2612.01444",
+  "summary": "Gyrokinetic simulations model the plasma turbulence governing heat transport in magnetically confined fusion devices.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv turbulence",
+  "status": "indexed",
+  "id": "p-90c62b831e",
+  "added": 1796280318.6180227,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

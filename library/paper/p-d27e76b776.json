@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Dimensioning of HTS Toroidal Field Coils Winding Pack for High-Field Tokamaks: Methodology and Application to the SF-Plant",
+  "authors": "L Pittaluga; A Torre; T Auclair; A Stojcheski; B Boudes; Q Le Coz; E Nardon; F Lebon",
+  "published": "2026-11-24",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.02481",
+  "arxiv": "2612.02481",
+  "summary": "This paper presents a 0D methodology for the preliminary design of Toroidal Field (TF) coils, with a specific emphasis on Winding Pack (WP) sizing for compact, high-field tokamak devices.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv coils tokamak",
+  "status": "indexed",
+  "id": "p-d27e76b776",
+  "added": 1796280318.6577213,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

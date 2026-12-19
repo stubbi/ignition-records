@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "PKURF: A Kinetic Full Wave Solver with FDFD Method",
+  "authors": "Yiting Yin; Ziyu Wang; Pizhao Qin; Liuheng Wu; Andong Xu; Yangbo Lou; Tao Jin; Changkun Shao; Xiheng Jin; Kaixuan Fan; Wei Zhang; Xinjun Zhang; Chang Liu; Tieshuan Fan; Baonian Wan",
+  "published": "2026-12-11",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.18133",
+  "arxiv": "2612.18133",
+  "summary": "Ion cyclotron resonance heating (ICRH) heats ions directly in magnetic confinement fusion devices and supports plasma heating and current drive.Full wave solvers for ICRH must combine accurate kinetic physics with efficient numerical solution.The difficulty is greatest in the mode conversion regions of hot plasmas with several ion species,where the kinetic dielectric tensor varies sharply,and PKUR",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv tokamak",
+  "status": "indexed",
+  "id": "p-daa4e273e9",
+  "added": 1797231001.0204833,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

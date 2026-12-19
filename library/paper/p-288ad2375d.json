@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Time-frequency-informed Bayesian soft X-ray tomography for direct reconstruction of multi-scale and multi-helicity MHD structures",
+  "authors": "Sen Xu; Wei Chen; Tianbo Wang; Dong Li; Y B Dong; hongjia ouyang; Min Jiang; Tengfei Sun; Xiaolong Zhu; Yunpeng Zou; Jiquan Li",
+  "published": "2026-12-01",
+  "source": "Nuclear Fusion",
+  "url": "https://doi.org/10.1088/1741-4326/aec88e",
+  "doi": "10.1088/1741-4326/aec88e",
+  "ext_id": "https://openalex.org/W7242028153",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-288ad2375d",
+  "added": 1796280319.5298858,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

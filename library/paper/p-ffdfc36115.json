@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "PKURF All Domain FD-FEM-FD Coupling Method of ICRH",
+  "authors": "Pizhao Qin; Ziyu Wang; Yiting Yin; Changkun Shao; Xiheng Jin; Chang Liu; Tieshuan Fan; Baonian Wan",
+  "published": "2026-12-11",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.18736",
+  "arxiv": "2612.18736",
+  "summary": "Full wave simulation in the ion cyclotron range of frequencies (ICRF) must represent a hot plasma whose dielectric tensor contains kinetic and nonlocal effects.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv tokamak",
+  "status": "indexed",
+  "id": "p-ffdfc36115",
+  "added": 1797231000.8581717,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

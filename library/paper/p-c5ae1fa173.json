@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Efficient Single-Stage Stellarator Optimization via a Modified Alternating Direction Method of Multipliers",
+  "authors": "Junzhe Liu; Haotian Chen; Xishuo Wei",
+  "published": "2026-11-30",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2611.40936",
+  "arxiv": "2611.40936",
+  "summary": "Designing stellarator magnetic fields with favorable confinement properties and practical coils is a challenging task.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv coils equilibrium stellarator",
+  "status": "indexed",
+  "id": "p-c5ae1fa173",
+  "added": 1796107452.900987,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

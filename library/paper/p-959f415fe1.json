@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Quantum computation of monoenergetic neoclassical transport in stellarators",
+  "authors": "Jaemin Seo",
+  "published": "2026-12-09",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.14274",
+  "arxiv": "2612.14274",
+  "summary": "Stellarator development for low-carbon fusion power requires repeated kinetic transport calculations whose response space grows rapidly with resolution.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv stellarator",
+  "status": "indexed",
+  "id": "p-959f415fe1",
+  "added": 1796884761.7811148,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

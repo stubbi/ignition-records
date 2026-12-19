@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Geometry-aware attention network for point cloud segmentation and welding deformation monitoring of fusion vacuum vessel components",
+  "authors": "Chenguang Yang; Hua Zhai; Qiong Liu; Zhihong Liu; Haibiao Ji; Bowen Tang",
+  "published": "2026-12-17",
+  "source": "Fusion Engineering and Design",
+  "url": "https://doi.org/10.1016/j.fusengdes.2026.116219",
+  "doi": "10.1016/j.fusengdes.2026.116219",
+  "ext_id": "https://openalex.org/W7170197324",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "id": "p-e4525c2c71",
+  "added": 1797661640.5419426,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

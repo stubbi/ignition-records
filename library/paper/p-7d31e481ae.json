@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Implementation and first application of EMC3-EIRENE on DTT for assessing the heat load on the ICRH antenna",
+  "authors": "H.S. 吴 Wu 昊声; Y. 冯 Feng 玉和; F. Subba; S. Ceccuzzi; P. Innocente; M.M. Robaldo; A.A. Tuccillo; R. Zanino",
+  "published": "2026-12-02",
+  "source": "Nuclear Fusion",
+  "url": "https://doi.org/10.1088/1741-4326/aec308",
+  "doi": "10.1088/1741-4326/aec308",
+  "ext_id": "https://openalex.org/W7171531022",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-7d31e481ae",
+  "added": 1796365965.8814492,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

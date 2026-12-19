@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Unified theory for linear and nonlinear tearing modes in a torus with application to double tearing modes",
+  "authors": "Jonathan P Graves",
+  "published": "2026-12-17",
+  "source": "Plasma Physics and Controlled Fusion",
+  "url": "https://doi.org/10.1088/1361-6587/aed041",
+  "doi": "10.1088/1361-6587/aed041",
+  "ext_id": "https://openalex.org/W7252713879",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-4ba38833d0",
+  "added": 1797661639.8698409,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

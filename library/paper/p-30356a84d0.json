@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Nonlinear gyrokinetic prediction of core plasma profiles in the ASDEX-Upgrade tokamak using PORTALS-GX",
+  "authors": "X. Wang; P. Rodriguez-Fernandez; N. Howard; B. Vanovac; R. Bielajew; P. Mantica; T. Happel; A. E. White; the ASDEX Upgrade Team; the EUROfusion Tokamak Exploitation Team",
+  "published": "2026-12-15",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.25610",
+  "arxiv": "2612.25610",
+  "summary": "Accurate prediction of fusion plasma density and temperature profiles is essential for assessing confinement and guiding the design of fusion devices.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv equilibrium stellarator tokamak turbulence",
+  "status": "indexed",
+  "id": "p-30356a84d0",
+  "added": 1797489006.3529873,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

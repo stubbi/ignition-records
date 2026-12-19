@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Experimental Investigation of Restoration Techniques for Degraded IMG-100 Cold Cathode Ionization Gauges in the KTM tokamak Vacuum System",
+  "authors": "A. Korovikov; B. Chektybayev; K. Zhenis; Ye. Kashikbayev; A. Kusainov; D. Olkhovik; V. Polkovnikov; A. Duisen",
+  "published": "2026-12-09",
+  "source": "Fusion Engineering and Design",
+  "url": "https://doi.org/10.1016/j.fusengdes.2026.116210",
+  "doi": "10.1016/j.fusengdes.2026.116210",
+  "ext_id": "https://openalex.org/W7249536358",
+  "cited_by": 0,
+  "tags": "journal tokamak",
+  "status": "indexed",
+  "id": "p-25c9d6dcea",
+  "added": 1796971152.5311646,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

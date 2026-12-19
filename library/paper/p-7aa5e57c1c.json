@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Investigation of pellet fueling accessibility and impact in a compact reactor scenario using PAM in FUSE",
+  "authors": "Blake Matthew Carter; Christopher Holland; Tim Slendebroek; Joseph McClenaghan",
+  "published": "2026-12-09",
+  "source": "Nuclear Fusion",
+  "url": "https://doi.org/10.1088/1741-4326/aecc59",
+  "doi": "10.1088/1741-4326/aecc59",
+  "ext_id": "https://openalex.org/W7250066553",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-7aa5e57c1c",
+  "added": 1796971151.1299582,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

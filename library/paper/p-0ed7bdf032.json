@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Diffusion Priors for Plasma Tomography: Bayesian Data-Driven Methods Applied to Soft X-Ray Reconstruction",
+  "authors": "Daniele Hamm; Youssef Haouchat; Christian Theiler",
+  "published": "2026-11-30",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2611.41488",
+  "arxiv": "2611.41488",
+  "summary": "Plasma emissivity reconstruction from tomographic data is a severely ill-posed problem.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv equilibrium tokamak",
+  "status": "indexed",
+  "id": "p-0ed7bdf032",
+  "added": 1796280318.6384728,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "On the relationship between plasma and tritium fuel cycle through matter injection and particle exhaust",
+  "authors": "Samuele Meschini; Matteo Moscheni",
+  "published": "2026-12-14",
+  "source": "Nuclear Fusion",
+  "url": "https://doi.org/10.1088/1741-4326/aece1c",
+  "doi": "10.1088/1741-4326/aece1c",
+  "ext_id": "https://openalex.org/W7166595051",
+  "cited_by": 2,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-2471890784",
+  "added": 1797402525.79258,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

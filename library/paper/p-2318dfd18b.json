@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Investigating the mechanisms behind current redistribution and energy transport in magnetic flux pumping scenarios: long-term saturated dynamics",
+  "authors": "Federico Stefanelli; Emiliano Fable; Haowei Zhang; Hartmut Zohm; the ASDEX Upgrade team",
+  "published": "2026-11-27",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2611.37365",
+  "arxiv": "2611.37365",
+  "summary": "We develop a reduced analytical and numerical model of the magnetic flux pumping dynamics for a tokamak plasma in the presence of a core saturated quasi-interchange MHD mode.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv equilibrium tokamak",
+  "status": "indexed",
+  "id": "p-2318dfd18b",
+  "added": 1796021002.8316936,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Alpha Particle and Heat Flux to the First Wall and Divertor of the Quasi-Axisymmetric Helios Fusion Power Plant",
+  "authors": "Manav Patel; Omeet N Patel; Angelica Ottaviano; Erik Flom; Jens von der Linden",
+  "published": "2026-12-08",
+  "source": "Plasma Physics and Controlled Fusion",
+  "url": "https://doi.org/10.1088/1361-6587/aecba0",
+  "doi": "10.1088/1361-6587/aecba0",
+  "ext_id": "https://openalex.org/W7248790627",
+  "cited_by": 0,
+  "tags": "journal n2-alpha-confinement",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-3cd6f74494",
+  "added": 1796884764.164477,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

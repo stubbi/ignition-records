@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Effects of D/T mixture ratio on implosion and burn dynamics in fast ignition DT fusion",
+  "authors": "Tomoyuki Johzaki; HIdeo Nagatomo; Akifumi Iwamoto; Shinsuke Fujioka",
+  "published": "2026-12-03",
+  "source": "Nuclear Fusion",
+  "url": "https://doi.org/10.1088/1741-4326/aec9dd",
+  "doi": "10.1088/1741-4326/aec9dd",
+  "ext_id": "https://openalex.org/W7242396196",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-695bbc886d",
+  "added": 1796452237.0120664,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

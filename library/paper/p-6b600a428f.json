@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Raytrax: A Python Package for ECRH Ray Tracing Based on JAX",
+  "authors": "David M. Straub; Pavel Aleynikov; Nikolai Marushchenko; Philipp Jurašić",
+  "published": "2026-12-16",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.26254",
+  "arxiv": "2612.26254",
+  "summary": "Raytrax is an open-source Python package for simulating electron cyclotron resonance heating (ECRH) of magnetic confinement fusion plasmas in the geometric optics approximation.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv equilibrium s1-geometrical stellarator tokamak",
+  "status": "indexed",
+  "id": "p-6b600a428f",
+  "added": 1797489006.341526,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

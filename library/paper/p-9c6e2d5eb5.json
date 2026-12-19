@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Reduced transport modelling of alpha particles in ARC burning plasmas",
+  "authors": "Phillip Bonofiglo; Nikolai Gorelenkov; Mario Podestà; Marina Gorelenkova; Alexandra LeViness; Jon C. Hillesheim; Joseph Snipes; Cesar Clauser; Wenhao Wang; Pablo Rodriguez-Fernandez",
+  "published": "2026-11-26",
+  "source": "Journal of Plasma Physics",
+  "url": "https://doi.org/10.1017/s002237782610258x",
+  "doi": "10.1017/s002237782610258x",
+  "ext_id": "https://openalex.org/W7242630106",
+  "cited_by": 0,
+  "tags": "journal n2-alpha-confinement",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-9c6e2d5eb5",
+  "added": 1796538619.78148,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

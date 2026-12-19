@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Resonant theory with asymptotic-transit effects of toroidal ion-temperature-gradient instability in general geometry",
+  "authors": "M. C. L. Morren; M. J. Pueschel; J. H. E. Proll; G. G. Plunk; Ö. D. Gürcan; A. Manole",
+  "published": "2026-11-30",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2611.41271",
+  "arxiv": "2611.41271",
+  "summary": "Based on an asymptotic expansion for weak parallel-streaming effects, we derive a simplified dispersion relation for the curvature-driven ion-temperature gradient (ITG) instability in the adiabatic-electron limit.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv stellarator tokamak turbulence",
+  "status": "indexed",
+  "id": "p-561d075f78",
+  "added": 1796280318.6480324,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

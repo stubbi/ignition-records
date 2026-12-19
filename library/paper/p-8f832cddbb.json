@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Clean accuracy does not predict how a virtual sensor responds to one faulty sensor",
+  "authors": "Samrendra Roy; Kazuma Kobayashi; Yoon Pyo Lee; Souvik Chakraborty; Syed Bahauddin Alam",
+  "published": "2026-12-12",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.19575",
+  "arxiv": "2612.19575",
+  "summary": "Single-sensor fault vulnerability can differ sharply between trained virtual sensors with nearly identical clean accuracy.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv lean tokamak",
+  "status": "indexed",
+  "id": "p-8f832cddbb",
+  "added": 1797316755.4082816,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "PLASMAFLOW: Data-driven simulation of tokamak plasma diagnostics",
+  "authors": "Milan Tresoor; Mohammadmahdi Mehmanchi; Simon Martinus Koop; Vlado Menkovski",
+  "published": "2026-12-06",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.09728",
+  "arxiv": "2612.09728",
+  "summary": "Simulators of fusion reactors can support the search for plasma control strategies.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv tokamak",
+  "status": "indexed",
+  "id": "p-3f2229f880",
+  "added": 1796711524.5498216,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "A Workflow for Evaluating Implications of Induced Non-axisymmetric Currents in Fusion Devices",
+  "authors": "Thomas Wang; Anson Braun; Christopher Hansen; Nikolas Logan; Matthew Pharr; Ryan Sweeney; Clayton Myers; Carlos Paz-Soldan",
+  "published": "2026-12-15",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.24191",
+  "arxiv": "2612.24191",
+  "summary": "We present a workflow that couples the three-dimensional electromagnetic modeling code ThinCurr to the Generalized Perturbed Equilibrium Code (GPEC), evaluating the time-independent ideal-MHD plasma response to time-dependent induced 3D currents in conducting structures (e.g.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv coils equilibrium tokamak",
+  "status": "indexed",
+  "id": "p-b605b44a85",
+  "added": 1797402524.6131268,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "A Performance-Portable, GPU-Accelerated Release of the GIZMO Code for Multi-Physics Astrophysical Simulations",
+  "authors": "Philip F. Hopkins; Michael Y. Grudic; Ulrich P. Steinwandel; Iryna S. Butsky; Jaeden Bardati",
+  "published": "2026-12-10",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.17558",
+  "arxiv": "2612.17558",
+  "summary": "We present a major new GIZMO code release, rewritten in C++ for performance-portability across CPU+GPU exascale architectures preserving GIZMO's flexibility in numerics+physics.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv equilibrium",
+  "status": "indexed",
+  "id": "p-b66635102a",
+  "added": 1797231001.045435,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

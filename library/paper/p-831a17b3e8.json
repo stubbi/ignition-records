@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Dynamics-Informed Adaptive Offline RL for Real-Time Tokamak Plasma Control",
+  "authors": "Rohit Sonker; Xiaoyan Hu; Hiro Josep Farre Kaga; Andrew Rothstein; Jiayu Chen; Egemen Kolemen; Jeff Schneider",
+  "published": "2026-11-29",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2611.39335",
+  "arxiv": "2611.39335",
+  "summary": "Tracking plasma profiles, such as electron temperature and rotation, remains a challenging task in tokamak nuclear fusion.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv tokamak",
+  "status": "indexed",
+  "id": "p-831a17b3e8",
+  "added": 1796107453.1712155,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

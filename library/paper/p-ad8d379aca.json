@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Optimizing error field correction while minimizing peak heat fluxes in SPARC",
+  "authors": "Stefano Munaretto; Andreas Kleiner; Tom Looby; Manuel Scotto d'Abusco; Andreas Wingen; SeongMoo Yang",
+  "published": "2026-12-02",
+  "source": "Nuclear Fusion",
+  "url": "https://doi.org/10.1088/1741-4326/aec96f",
+  "doi": "10.1088/1741-4326/aec96f",
+  "ext_id": "https://openalex.org/W7242145351",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-ad8d379aca",
+  "added": 1796365965.899582,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

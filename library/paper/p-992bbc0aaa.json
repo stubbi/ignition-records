@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "PCS2MDS: DIII-D plasma control system (PCS) modernization project",
+  "authors": "M.W. Margo; K. Erickson; A. Keller; B. Penaflor; B. Sammuli; S. Flanagan; J. Le; M. Winkel",
+  "published": "2026-12-01",
+  "source": "Fusion Engineering and Design",
+  "url": "https://doi.org/10.1016/j.fusengdes.2026.116176",
+  "doi": "10.1016/j.fusengdes.2026.116176",
+  "ext_id": "https://openalex.org/W7203456833",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "id": "p-992bbc0aaa",
+  "added": 1796280320.500059,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}
