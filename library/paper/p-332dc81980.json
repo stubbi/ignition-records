@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "An autoencoder assisted prediction model for 3D particle reflection distributions of structured surfaces",
+  "authors": "Torben Schmitz; Dirk Reiser; Sebastijan Brezinsek",
+  "published": "2026-12-16",
+  "source": "Nuclear Materials and Energy",
+  "url": "https://doi.org/10.1016/j.nme.2026.102293",
+  "doi": "10.1016/j.nme.2026.102293",
+  "ext_id": "https://openalex.org/W7252562677",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-332dc81980",
+  "added": 1797748087.807653,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

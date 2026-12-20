@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Wide-area spectroscopic observation and machine learning analysis in attached and detached helium plasmas",
+  "authors": "Hirohiko Tanaka; Shin Kajita; Yuta Uematsu; Ryoji Mano; Noriyasu Ohno",
+  "published": "2026-12-15",
+  "source": "Nuclear Materials and Energy",
+  "url": "https://doi.org/10.1016/j.nme.2026.102292",
+  "doi": "10.1016/j.nme.2026.102292",
+  "ext_id": "https://openalex.org/W7252434087",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY NC ND",
+  "id": "p-da778f22ee",
+  "added": 1797748087.7947752,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}
