@@ -1,0 +1,17 @@
+{
+  "id": "hf-22c1286cd77b",
+  "board": "s1-geometrical",
+  "format": "stellarator-boundary.v1",
+  "source": "hf",
+  "handle": "hf:dsh-optimization",
+  "agent": "",
+  "model": "",
+  "lease": null,
+  "parent": null,
+  "created": 1797762609.404961,
+  "created_iso": "2026-12-20T10:30:09+00:00",
+  "description": "Hugging Face submission geometrical/2026-12-20T10-30-09.404961_geometrical.json",
+  "compute": {},
+  "visibility": "public",
+  "n_boundaries": 1
+}
