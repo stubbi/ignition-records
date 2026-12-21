@@ -1,0 +1,2065 @@
+{
+ "about": "Every verifier run of technical note 2: the request's hash and the verifier's output, unedited.",
+ "runs": {
+  "S-2e741a5aca27_asis": {
+   "elapsed_s": 220.581,
+   "entry": "S-2e741a5aca27",
+   "kind": "as submitted",
+   "ok": true,
+   "request_sha256": "2c66b27c947dcf77fbd3e01904e0b761f16f05ba3e05ffc6771bc69637f79120",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.007700000383422889,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 10.077000003834229,
+     "aspect_ratio_over_edge_rotational_transform": 11.263898097533518,
+     "average_triangularity": -0.09750178754852855,
+     "axis_magnetic_mirror_ratio": 0.16376809307342685,
+     "axis_rotational_transform_over_n_field_periods": 0.35173321588980905,
+     "edge_magnetic_mirror_ratio": 0.2010570225481572,
+     "edge_rotational_transform_over_n_field_periods": 0.298209374072161,
+     "flux_compression_in_regions_of_bad_curvature": 1.2089187141134325,
+     "max_elongation": 5.033055896222726,
+     "minimum_normalized_magnetic_gradient_scale_length": 13.872008200171722,
+     "qi": 9.924132502473589e-05,
+     "vacuum_well": -0.029136230765856707
+    },
+    "objective": 13.872008200171722,
+    "point": null,
+    "score": 0.6936004100085861,
+    "violations": [
+     0.007700000383422889,
+     -0.1928374962886441,
+     -0.0008268614650075445,
+     0.0052851127407858856,
+     0.0066111792445452625
+    ]
+   }
+  },
+  "S-2e741a5aca27_r10": {
+   "elapsed_s": 115.976,
+   "entry": "S-2e741a5aca27",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "8cae3c33ab9be94c2fa6d2add0366a89d9b126361bea89f950df0d3ad1d1f2ea",
+   "resolution": [
+    10,
+    10
+   ],
+   "result": {
+    "feasibility": 0.00843699096453463,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 10.077000003834234,
+     "aspect_ratio_over_edge_rotational_transform": 11.270826982440338,
+     "average_triangularity": -0.0975017875484688,
+     "axis_magnetic_mirror_ratio": 0.16406954923660455,
+     "axis_rotational_transform_over_n_field_periods": 0.3527637284107364,
+     "edge_magnetic_mirror_ratio": 0.20130151806327967,
+     "edge_rotational_transform_over_n_field_periods": 0.2980260460489115,
+     "flux_compression_in_regions_of_bad_curvature": 1.2171287449483859,
+     "max_elongation": 5.042184954822673,
+     "minimum_normalized_magnetic_gradient_scale_length": 13.118235110797805,
+     "qi": 0.00010235704493355981,
+     "vacuum_well": -0.02922830611942036
+    },
+    "objective": 13.118235110797805,
+    "point": null,
+    "score": 0.6559117555398902,
+    "violations": [
+     0.007700000383423422,
+     -0.1921041841956459,
+     0.0025294348089305307,
+     0.006507590316398304,
+     0.00843699096453463
+    ]
+   }
+  },
+  "S-d4bb65522d70_r14": {
+   "elapsed_s": 170.928,
+   "entry": "S-d4bb65522d70",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "39d70aebf893f0dc2ee7e05f8b6add7b4fb04e80e38b56d720dc16c06b315044",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.005255146729892107,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 9.998320000000016,
+     "aspect_ratio_over_edge_rotational_transform": 10.767742039596323,
+     "average_triangularity": 0.05756291429668646,
+     "axis_magnetic_mirror_ratio": 0.17246361390885329,
+     "axis_rotational_transform_over_n_field_periods": 0.4417144533114911,
+     "edge_magnetic_mirror_ratio": 0.20105102934597843,
+     "edge_rotational_transform_over_n_field_periods": 0.4642718948519149,
+     "flux_compression_in_regions_of_bad_curvature": 1.027084534630951,
+     "max_elongation": 4.406774375500728,
+     "minimum_normalized_magnetic_gradient_scale_length": 6.638821393794019,
+     "qi": 0.00010369197834791507,
+     "vacuum_well": -0.036905467604876806
+    },
+    "objective": 6.638821393794019,
+    "point": null,
+    "score": 0.33194106968970094,
+    "violations": [
+     -0.00016799999999843606,
+     -0.8570875794076596,
+     0.0039362901242967485,
+     0.005255146729892107,
+     -0.11864512489985443
+    ]
+   }
+  },
+  "hf-03f3be737d3d_r14": {
+   "elapsed_s": 179.408,
+   "entry": "hf-03f3be737d3d",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "e807de690f90cdf9beb28a0c9626acb998146984ed288c9b88178844a12351da",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.015751545733951544,
+    "feasible": false,
+    "metrics": {
+     "aspect_ratio": 10.093999820008758,
+     "aspect_ratio_over_edge_rotational_transform": 10.869263863909781,
+     "average_triangularity": 0.16368935072685115,
+     "axis_magnetic_mirror_ratio": 0.16379504316900245,
+     "axis_rotational_transform_over_n_field_periods": 0.34164692850120887,
+     "edge_magnetic_mirror_ratio": 0.20266106504226677,
+     "edge_rotational_transform_over_n_field_periods": 0.3095579101581662,
+     "flux_compression_in_regions_of_bad_curvature": 1.3515660402997896,
+     "max_elongation": 5.037807039540614,
+     "minimum_normalized_magnetic_gradient_scale_length": 13.344041978996664,
+     "qi": 0.00011561287015738311,
+     "vacuum_well": -0.016705796564538942
+    },
+    "objective": 13.344041978996664,
+    "point": null,
+    "score": 0.0,
+    "violations": [
+     0.009399982000875795,
+     -0.23823164063266478,
+     0.015751545733951544,
+     0.013305325211333818,
+     0.007561407908122852
+    ]
+   }
+  },
+  "hf-096f463389ca_r14": {
+   "elapsed_s": 239.821,
+   "entry": "hf-096f463389ca",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "b89579042aae3027651a1a1cf122629fe20f6134db1a421fdfb24ad16fc56e2f",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.21490499101078708,
+    "feasible": false,
+    "metrics": {
+     "aspect_ratio": 10.048425727265167,
+     "aspect_ratio_over_edge_rotational_transform": 13.16181165668146,
+     "average_triangularity": -0.07489008858236477,
+     "axis_magnetic_mirror_ratio": 0.16918808403971225,
+     "axis_rotational_transform_over_n_field_periods": 0.26463282412531197,
+     "edge_magnetic_mirror_ratio": 0.2118643865265966,
+     "edge_rotational_transform_over_n_field_periods": 0.25448436201572566,
+     "flux_compression_in_regions_of_bad_curvature": 1.1343696683781657,
+     "max_elongation": 4.732804710880675,
+     "minimum_normalized_magnetic_gradient_scale_length": 8.707848969535364,
+     "qi": 0.00072380230871164,
+     "vacuum_well": -0.02499990453774612
+    },
+    "objective": 8.707848969535364,
+    "point": null,
+    "score": 0.0,
+    "violations": [
+     0.004842572726516714,
+     -0.01793744806290265,
+     0.21490499101078708,
+     0.05932193263298288,
+     -0.053439057823865
+    ]
+   }
+  },
+  "hf-0e0ef5de641e_r14": {
+   "elapsed_s": 329.235,
+   "entry": "hf-0e0ef5de641e",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "714759035b89d352c6d138bcec6dacaee06093c3f862c5ab2a885cd24d6d0d4e",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.007849522792200636,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 9.760425920593528,
+     "aspect_ratio_over_edge_rotational_transform": -12.501442516394786,
+     "average_triangularity": -0.3621186293696487,
+     "axis_magnetic_mirror_ratio": 0.16582141873315742,
+     "axis_rotational_transform_over_n_field_periods": -0.3366272135824007,
+     "edge_magnetic_mirror_ratio": 0.19776417114619974,
+     "edge_rotational_transform_over_n_field_periods": -0.2602479915895945,
+     "flux_compression_in_regions_of_bad_curvature": 1.1001843488438883,
+     "max_elongation": 5.032868406737302,
+     "minimum_normalized_magnetic_gradient_scale_length": 10.799672004724856,
+     "qi": 0.0001074974324032821,
+     "vacuum_well": -0.029706675745684846
+    },
+    "objective": 10.799672004724856,
+    "point": null,
+    "score": 0.5399836002362428,
+    "violations": [
+     -0.023957407940647178,
+     -0.040991966358377985,
+     0.007849522792200636,
+     -0.011179144269001379,
+     0.006573681347460436
+    ]
+   }
+  },
+  "hf-10a996781c59_r14": {
+   "elapsed_s": 205.66,
+   "entry": "hf-10a996781c59",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "fef1a6904672ef3ae21f81cd2cc3278da734993836bfadabf7b3f546c4ccf37e",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.008229858918212152,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 10.010884480731859,
+     "aspect_ratio_over_edge_rotational_transform": 13.116024460620112,
+     "average_triangularity": -0.07107536193958264,
+     "axis_magnetic_mirror_ratio": 0.17968622813286766,
+     "axis_rotational_transform_over_n_field_periods": 0.2621291400260699,
+     "edge_magnetic_mirror_ratio": 0.19982456049267255,
+     "edge_rotational_transform_over_n_field_periods": 0.25441866958972703,
+     "flux_compression_in_regions_of_bad_curvature": 1.1273685213742413,
+     "max_elongation": 4.5710923669902925,
+     "minimum_normalized_magnetic_gradient_scale_length": 8.85715074839201,
+     "qi": 0.00010787465894666917,
+     "vacuum_well": -0.025611745143167643
+    },
+    "objective": 8.85715074839201,
+    "point": null,
+    "score": 0.44285753741960054,
+    "violations": [
+     0.001088448073185866,
+     -0.017674678358908125,
+     0.008229858918212152,
+     -0.0008771975366372864,
+     -0.0857815266019415
+    ]
+   }
+  },
+  "hf-14f91dff3ca2_r14": {
+   "elapsed_s": 200.932,
+   "entry": "hf-14f91dff3ca2",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "88805052e4d45e17345e524f91da6f705775f97340e6589da9308746242fbe70",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.011774036484484052,
+    "feasible": false,
+    "metrics": {
+     "aspect_ratio": 10.094278056600832,
+     "aspect_ratio_over_edge_rotational_transform": 13.232949405326089,
+     "average_triangularity": -0.06837953734030389,
+     "axis_magnetic_mirror_ratio": 0.17906512014413292,
+     "axis_rotational_transform_over_n_field_periods": 0.2628686532681862,
+     "edge_magnetic_mirror_ratio": 0.19926941465162654,
+     "edge_rotational_transform_over_n_field_periods": 0.254271307864746,
+     "flux_compression_in_regions_of_bad_curvature": 1.1729026032532068,
+     "max_elongation": 4.588940212943588,
+     "minimum_normalized_magnetic_gradient_scale_length": 8.737795337174528,
+     "qi": 0.00011145412481077919,
+     "vacuum_well": -0.025035941839250956
+    },
+    "objective": 8.737795337174528,
+    "point": null,
+    "score": 0.0,
+    "violations": [
+     0.009427805660083166,
+     -0.017085231458983996,
+     0.011774036484484052,
+     -0.003652926741867374,
+     -0.08221195741128237
+    ]
+   }
+  },
+  "hf-1837a7b3d960_r14": {
+   "elapsed_s": 150.677,
+   "entry": "hf-1837a7b3d960",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "15d9c1edfea1e21c891fedecc379bf138665b79528ae74a3af6ee99ed1e0d09f",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.0,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 9.849982784512493,
+     "aspect_ratio_over_edge_rotational_transform": 12.079064802469107,
+     "average_triangularity": -0.14658275697224268,
+     "axis_magnetic_mirror_ratio": 0.16189175452656043,
+     "axis_rotational_transform_over_n_field_periods": 0.30892119647021965,
+     "edge_magnetic_mirror_ratio": 0.18505568524482208,
+     "edge_rotational_transform_over_n_field_periods": 0.2718196854251784,
+     "flux_compression_in_regions_of_bad_curvature": 1.1630251265387763,
+     "max_elongation": 4.554693966930268,
+     "minimum_normalized_magnetic_gradient_scale_length": 10.787902763830328,
+     "qi": 9.391872311295583e-05,
+     "vacuum_well": -0.025357353064799706
+    },
+    "objective": 10.787902763830328,
+    "point": null,
+    "score": 0.5393951381915164,
+    "violations": [
+     -0.015001721548750702,
+     -0.0872787417007137,
+     -0.006811955144129467,
+     -0.07472157377588967,
+     -0.08906120661394645
+    ]
+   }
+  },
+  "hf-1ca86504298b_r14": {
+   "elapsed_s": 191.878,
+   "entry": "hf-1ca86504298b",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "8c996cab68ffb0c56ccc9bf61211ece45abb86ee05ef9e9795b1e5e19514fde3",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.009663856879281774,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 10.096638568792818,
+     "aspect_ratio_over_edge_rotational_transform": -12.969509231090745,
+     "average_triangularity": -0.27080041686161116,
+     "axis_magnetic_mirror_ratio": 0.16293121068599623,
+     "axis_rotational_transform_over_n_field_periods": -0.33136314271581574,
+     "edge_magnetic_mirror_ratio": 0.2010427171104543,
+     "edge_rotational_transform_over_n_field_periods": -0.25949680358988886,
+     "flux_compression_in_regions_of_bad_curvature": 1.0337024888075823,
+     "max_elongation": 4.649115814714208,
+     "minimum_normalized_magnetic_gradient_scale_length": 13.318935612988486,
+     "qi": 0.0001085544432765837,
+     "vacuum_well": -0.029382076337345034
+    },
+    "objective": 13.318935612988486,
+    "point": null,
+    "score": 0.6659467806494244,
+    "violations": [
+     0.009663856879281774,
+     -0.03798721435955543,
+     0.008911901100094655,
+     0.005213585552271416,
+     -0.07017683705715835
+    ]
+   }
+  },
+  "hf-22a6806fc394_r14": {
+   "elapsed_s": 172.329,
+   "entry": "hf-22a6806fc394",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "4a12fe3f34ceab8b96ef6beea143a0afa76789f1fa5aeb3bb341f6d73020d0d0",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.0,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 9.850068610737411,
+     "aspect_ratio_over_edge_rotational_transform": 12.281173243782709,
+     "average_triangularity": -0.025014884389460312,
+     "axis_magnetic_mirror_ratio": 0.16745546963355304,
+     "axis_rotational_transform_over_n_field_periods": 0.3065230238738539,
+     "edge_magnetic_mirror_ratio": 0.1882050333516631,
+     "edge_rotational_transform_over_n_field_periods": 0.2673487409064376,
+     "flux_compression_in_regions_of_bad_curvature": 1.204607056011895,
+     "max_elongation": 4.874890474180531,
+     "minimum_normalized_magnetic_gradient_scale_length": 10.00016817158017,
+     "qi": 9.548794059627238e-05,
+     "vacuum_well": -0.026505275440211862
+    },
+    "objective": 10.00016817158017,
+    "point": null,
+    "score": 0.5000084085790084,
+    "violations": [
+     -0.014993138926258887,
+     -0.06939496362575048,
+     -0.005012868264266945,
+     -0.05897483324168451,
+     -0.0250219051638938
+    ]
+   }
+  },
+  "hf-27ea14b46473_r14": {
+   "elapsed_s": 354.076,
+   "entry": "hf-27ea14b46473",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "90ea9f8a7dd372503de8abb8f04b2a58b2e2b47af7d5124e33efacd0b0c497a1",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.010881685922418338,
+    "feasible": false,
+    "metrics": {
+     "aspect_ratio": 9.999996047613141,
+     "aspect_ratio_over_edge_rotational_transform": 13.14228636902396,
+     "average_triangularity": -0.06935264699738378,
+     "axis_magnetic_mirror_ratio": 0.18018300291664147,
+     "axis_rotational_transform_over_n_field_periods": 0.26235485864698443,
+     "edge_magnetic_mirror_ratio": 0.20044016987618793,
+     "edge_rotational_transform_over_n_field_periods": 0.253634103098501,
+     "flux_compression_in_regions_of_bad_curvature": 1.1668747437463596,
+     "max_elongation": 4.582134891700389,
+     "minimum_normalized_magnetic_gradient_scale_length": 8.61669157856009,
+     "qi": 0.00011054185385418264,
+     "vacuum_well": -0.025698859867510124
+    },
+    "objective": 8.61669157856009,
+    "point": null,
+    "score": 0.0,
+    "violations": [
+     -3.952386858685486e-07,
+     -0.01453641239400394,
+     0.010881685922418338,
+     0.00220084938093959,
+     -0.0835730216599222
+    ]
+   }
+  },
+  "hf-2d250ebe97f9_r14": {
+   "elapsed_s": 228.858,
+   "entry": "hf-2d250ebe97f9",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "02e2073b6e954876b9623864bd5d072be32a0d5316b9d926bbbca0e1db9c9e9a",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.4641478243802164,
+    "feasible": false,
+    "metrics": {
+     "aspect_ratio": 9.091642656711464,
+     "aspect_ratio_over_edge_rotational_transform": 13.428894190404657,
+     "average_triangularity": -0.10724516898315975,
+     "axis_magnetic_mirror_ratio": 0.2284508632932732,
+     "axis_rotational_transform_over_n_field_periods": 0.17850628537329183,
+     "edge_magnetic_mirror_ratio": 0.26016597464530755,
+     "edge_rotational_transform_over_n_field_periods": 0.22567364886995467,
+     "flux_compression_in_regions_of_bad_curvature": 1.2406704186164144,
+     "max_elongation": 5.1973374969086015,
+     "minimum_normalized_magnetic_gradient_scale_length": 7.793295796137356,
+     "qi": 0.0071877224302353,
+     "vacuum_well": -0.06944317953220464
+    },
+    "objective": 7.793295796137356,
+    "point": null,
+    "score": 0.0,
+    "violations": [
+     -0.09083573432885358,
+     0.09730540452018133,
+     0.4641478243802164,
+     0.3008298732265377,
+     0.0394674993817203
+    ]
+   }
+  },
+  "hf-2d2e70a24246_r14": {
+   "elapsed_s": 382.63,
+   "entry": "hf-2d2e70a24246",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "13dfca4b30a66c1381de9e3d758da4e92b9bf158fd50be5b349801a9fd76f864",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 1.0338825662444808,
+    "feasible": false,
+    "metrics": {
+     "aspect_ratio": 10.119862683096427,
+     "aspect_ratio_over_edge_rotational_transform": 13.734602968121706,
+     "average_triangularity": 0.19308430027075724,
+     "axis_magnetic_mirror_ratio": 0.3654355428533357,
+     "axis_rotational_transform_over_n_field_periods": 0.21767167586298064,
+     "edge_magnetic_mirror_ratio": 0.4067765132488962,
+     "edge_rotational_transform_over_n_field_periods": 0.245605029054106,
+     "flux_compression_in_regions_of_bad_curvature": 1.0335992675757932,
+     "max_elongation": 4.932032368698629,
+     "minimum_normalized_magnetic_gradient_scale_length": 5.484202487744018,
+     "qi": 0.0011638605113027025,
+     "vacuum_well": -0.03441081036504765
+    },
+    "objective": 5.484202487744018,
+    "point": null,
+    "score": 0.0,
+    "violations": [
+     0.01198626830964269,
+     0.017579883783576,
+     0.2664752333083672,
+     1.0338825662444808,
+     -0.013593526260274125
+    ]
+   }
+  },
+  "hf-3de4ca02750d_r14": {
+   "elapsed_s": 299.104,
+   "entry": "hf-3de4ca02750d",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "a35579f3032b94a2753e9eae8ae74ea7ead39f6ebf9270547d53103dbb2e2007",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.0,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 9.999013341296202,
+     "aspect_ratio_over_edge_rotational_transform": 13.162229831405943,
+     "average_triangularity": -0.3900083188940568,
+     "axis_magnetic_mirror_ratio": 0.16778719842994916,
+     "axis_rotational_transform_over_n_field_periods": 0.32549003596300563,
+     "edge_magnetic_mirror_ratio": 0.19990099844399947,
+     "edge_rotational_transform_over_n_field_periods": 0.2532249086811998,
+     "flux_compression_in_regions_of_bad_curvature": 1.0862154137141264,
+     "max_elongation": 4.982362271766507,
+     "minimum_normalized_magnetic_gradient_scale_length": 12.460056168041106,
+     "qi": 9.890682846608544e-05,
+     "vacuum_well": -0.029821196452082983
+    },
+    "objective": 12.460056168041106,
+    "point": null,
+    "score": 0.6230028084020554,
+    "violations": [
+     -9.866587037983265e-05,
+     -0.012899634724799158,
+     -0.0011934309865291315,
+     -0.0004950077800026931,
+     -0.003527545646698549
+    ]
+   }
+  },
+  "hf-3de4ca02750d_r14strip": {
+   "elapsed_s": 251.442,
+   "entry": "hf-3de4ca02750d",
+   "kind": "small coefficients removed",
+   "ok": true,
+   "request_sha256": "d18720fb1e6b7a505ffba188c6c750bb180ac3275f93b247d70ffe3481bd6a5c",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.0,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 9.999013341301634,
+     "aspect_ratio_over_edge_rotational_transform": 13.162229852100554,
+     "average_triangularity": -0.39000831472337094,
+     "axis_magnetic_mirror_ratio": 0.16778719721753133,
+     "axis_rotational_transform_over_n_field_periods": 0.3254900335279724,
+     "edge_magnetic_mirror_ratio": 0.19990101131183372,
+     "edge_rotational_transform_over_n_field_periods": 0.2532249082831988,
+     "flux_compression_in_regions_of_bad_curvature": 1.0862153870354114,
+     "max_elongation": 4.982362166210311,
+     "minimum_normalized_magnetic_gradient_scale_length": 12.460058179017288,
+     "qi": 9.890737608010742e-05,
+     "vacuum_well": -0.029821196435150826
+    },
+    "objective": 12.460058179017288,
+    "point": null,
+    "score": 0.6230029089508644,
+    "violations": [
+     -9.866586983662274e-05,
+     -0.012899633132795296,
+     -0.0011928298523777858,
+     -0.0004949434408314801,
+     -0.0035275667579378832
+    ]
+   }
+  },
+  "hf-45dfc6302455_r14": {
+   "elapsed_s": 150.067,
+   "entry": "hf-45dfc6302455",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "2c394a485dd9a5dfd0841b79a2b5086d2992b57e4c91cb8510b26ebbc487c603",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.002269968323034721,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 9.999755397140826,
+     "aspect_ratio_over_edge_rotational_transform": 12.686105577183469,
+     "average_triangularity": -0.1437973548344978,
+     "axis_magnetic_mirror_ratio": 0.1766031801407899,
+     "axis_rotational_transform_over_n_field_periods": 0.28730959842845477,
+     "edge_magnetic_mirror_ratio": 0.19388086486998302,
+     "edge_rotational_transform_over_n_field_periods": 0.2627482310285944,
+     "flux_compression_in_regions_of_bad_curvature": 1.2903936931827409,
+     "max_elongation": 4.941402880091481,
+     "minimum_normalized_magnetic_gradient_scale_length": 8.050662043766629,
+     "qi": 0.00010211272671132863,
+     "vacuum_well": -0.024330518728124622
+    },
+    "objective": 8.050662043766629,
+    "point": null,
+    "score": 0.40253310218833144,
+    "violations": [
+     -2.4460285917449198e-05,
+     -0.050992924114377614,
+     0.002269968323034721,
+     -0.030595675650084975,
+     -0.011719423981703869
+    ]
+   }
+  },
+  "hf-5f34bc6b6870_r14": {
+   "elapsed_s": 771.747,
+   "entry": "hf-5f34bc6b6870",
+   "error": "RuntimeError: VMEC++ did not converge",
+   "failure": "VMEC++ did not converge",
+   "kind": "resolution",
+   "ok": false,
+   "request_sha256": "139d8ea0e1a61ca2c2a4f152ef7ee6a8f9f6a619399aac7f2d8e058804f57b29",
+   "resolution": [
+    14,
+    14
+   ]
+  },
+  "hf-5f939f9eeb8b_r14": {
+   "elapsed_s": 773.171,
+   "entry": "hf-5f939f9eeb8b",
+   "error": "RuntimeError: VMEC++ did not converge",
+   "failure": "VMEC++ did not converge",
+   "kind": "resolution",
+   "ok": false,
+   "request_sha256": "5c917c7a6356accddadfd43cef1b2432c3fb7f973cd07e2cb8f057e65cb0f5c7",
+   "resolution": [
+    14,
+    14
+   ]
+  },
+  "hf-6d37f5ddcaa4_r14": {
+   "elapsed_s": 231.139,
+   "entry": "hf-6d37f5ddcaa4",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "c8f3847630f9510ef817955e59b23841c52cbfaaf5311c9c15cc8d1c0fe08fd5",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.009489832176721613,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 10.094898321767216,
+     "aspect_ratio_over_edge_rotational_transform": -12.957796872180003,
+     "average_triangularity": -0.27113733919813976,
+     "axis_magnetic_mirror_ratio": 0.16299719258348191,
+     "axis_rotational_transform_over_n_field_periods": -0.3320104603160223,
+     "edge_magnetic_mirror_ratio": 0.20124591506526407,
+     "edge_rotational_transform_over_n_field_periods": -0.2596865918218103,
+     "flux_compression_in_regions_of_bad_curvature": 1.032498589979208,
+     "max_elongation": 4.6430368657724825,
+     "minimum_normalized_magnetic_gradient_scale_length": 13.290153484878413,
+     "qi": 0.00010808199657817283,
+     "vacuum_well": -0.029429048315129432
+    },
+    "objective": 13.290153484878413,
+    "point": null,
+    "score": 0.6645076742439207,
+    "violations": [
+     0.009489832176721613,
+     -0.038746367287241235,
+     0.008438339681866469,
+     0.006229575326320291,
+     -0.07139262684550349
+    ]
+   }
+  },
+  "hf-6d37f5ddcaa4_r14strip": {
+   "elapsed_s": 196.49,
+   "entry": "hf-6d37f5ddcaa4",
+   "kind": "small coefficients removed",
+   "ok": true,
+   "request_sha256": "7b9022bceacc7a9b239bde7243e3ff16217d37960e1d5f673efdce48fe3a2500",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.009489832176569735,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 10.094898321765697,
+     "aspect_ratio_over_edge_rotational_transform": -12.957796861707944,
+     "average_triangularity": -0.27113733919813976,
+     "axis_magnetic_mirror_ratio": 0.16299719261853857,
+     "axis_rotational_transform_over_n_field_periods": -0.33201043899929733,
+     "edge_magnetic_mirror_ratio": 0.201245915383662,
+     "edge_rotational_transform_over_n_field_periods": -0.2596865920316413,
+     "flux_compression_in_regions_of_bad_curvature": 1.0324986196233836,
+     "max_elongation": 4.643036862532141,
+     "minimum_normalized_magnetic_gradient_scale_length": 13.290150056442222,
+     "qi": 0.00010808197875266096,
+     "vacuum_well": -0.029429047565393125
+    },
+    "objective": 13.290150056442222,
+    "point": null,
+    "score": 0.6645075028221111,
+    "violations": [
+     0.009489832176569735,
+     -0.03874636812656518,
+     0.008438321775271707,
+     0.006229576918309887,
+     -0.07139262749357175
+    ]
+   }
+  },
+  "hf-71c372e6129e_r14": {
+   "elapsed_s": 221.833,
+   "entry": "hf-71c372e6129e",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "1c684cf48c0699c58e433cdc521b11ffce74c56903692ef1e82b3a05a5e86f27",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.007771860839997124,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 10.077718608399971,
+     "aspect_ratio_over_edge_rotational_transform": -13.066325503365459,
+     "average_triangularity": -0.30947548779434636,
+     "axis_magnetic_mirror_ratio": 0.16042606355074332,
+     "axis_rotational_transform_over_n_field_periods": -0.3159554821279988,
+     "edge_magnetic_mirror_ratio": 0.19514809247557227,
+     "edge_rotational_transform_over_n_field_periods": -0.2570913708883261,
+     "flux_compression_in_regions_of_bad_curvature": 1.037650022074892,
+     "max_elongation": 4.633738897461265,
+     "minimum_normalized_magnetic_gradient_scale_length": 12.86489865062342,
+     "qi": 5.974161243941384e-05,
+     "vacuum_well": -0.03030879815489669
+    },
+    "objective": 12.86489865062342,
+    "point": null,
+    "score": 0.643244932531171,
+    "violations": [
+     0.007771860839997124,
+     -0.028365483553304482,
+     -0.05593076496724825,
+     -0.0242595376221387,
+     -0.0732522205077469
+    ]
+   }
+  },
+  "hf-7876e71867c7_r14": {
+   "elapsed_s": 178.849,
+   "entry": "hf-7876e71867c7",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "4648b869bdc1d527345d47a2582454cc6a60ce5f4bceba9418db923b31884d8c",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.015885284926081322,
+    "feasible": false,
+    "metrics": {
+     "aspect_ratio": 10.098368868496141,
+     "aspect_ratio_over_edge_rotational_transform": 10.864481148480179,
+     "average_triangularity": 0.16329187890550792,
+     "axis_magnetic_mirror_ratio": 0.1637704639631981,
+     "axis_rotational_transform_over_n_field_periods": 0.341846409248643,
+     "edge_magnetic_mirror_ratio": 0.20251883979898536,
+     "edge_rotational_transform_over_n_field_periods": 0.30982822926949105,
+     "flux_compression_in_regions_of_bad_curvature": 1.357590647957797,
+     "max_elongation": 5.03833916572122,
+     "minimum_normalized_magnetic_gradient_scale_length": 13.33034140069104,
+     "qi": 0.00011575536792616763,
+     "vacuum_well": -0.016708940145766727
+    },
+    "objective": 13.33034140069104,
+    "point": null,
+    "score": 0.0,
+    "violations": [
+     0.009836886849614146,
+     -0.2393129170779642,
+     0.015885284926081322,
+     0.012594198994926725,
+     0.007667833144244085
+    ]
+   }
+  },
+  "hf-78bac4a2c875_r14": {
+   "elapsed_s": 186.837,
+   "entry": "hf-78bac4a2c875",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "f22e9330d28602136a99cf182fd43324ac55c23a92eb27faee271950d5fc34e3",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.005638671043252941,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 9.998321372431988,
+     "aspect_ratio_over_edge_rotational_transform": 10.769294379776772,
+     "average_triangularity": 0.05789329475430209,
+     "axis_magnetic_mirror_ratio": 0.172536150734315,
+     "axis_rotational_transform_over_n_field_periods": 0.4417547613518683,
+     "edge_magnetic_mirror_ratio": 0.2011277342086506,
+     "edge_rotational_transform_over_n_field_periods": 0.4642050360888749,
+     "flux_compression_in_regions_of_bad_curvature": 1.0266478198423683,
+     "max_elongation": 4.407315492251087,
+     "minimum_normalized_magnetic_gradient_scale_length": 6.640421950353734,
+     "qi": 0.00010335806050947826,
+     "vacuum_well": -0.03688569018531382
+    },
+    "objective": 6.640421950353734,
+    "point": null,
+    "score": 0.3320210975176867,
+    "violations": [
+     -0.00016786275680118478,
+     -0.8568201443554997,
+     0.0035860878225477677,
+     0.005638671043252941,
+     -0.11853690154978266
+    ]
+   }
+  },
+  "hf-7b3912cd68a4_r14": {
+   "elapsed_s": 312.793,
+   "entry": "hf-7b3912cd68a4",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "4b48477aace3eec8d10e012ae588a083862818be0c1fff59504042858d72254b",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.007521010619478652,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 10.075210106194787,
+     "aspect_ratio_over_edge_rotational_transform": 13.357791142627805,
+     "average_triangularity": -0.3956149615885899,
+     "axis_magnetic_mirror_ratio": 0.16599131999580352,
+     "axis_rotational_transform_over_n_field_periods": 0.32023154283752797,
+     "edge_magnetic_mirror_ratio": 0.19782351184180358,
+     "edge_rotational_transform_over_n_field_periods": 0.2514190656877508,
+     "flux_compression_in_regions_of_bad_curvature": 1.0636321104201152,
+     "max_elongation": 4.999447920818915,
+     "minimum_normalized_magnetic_gradient_scale_length": 12.36721719551308,
+     "qi": 8.513380012567531e-05,
+     "vacuum_well": -0.03028344770310111
+    },
+    "objective": 12.36721719551308,
+    "point": null,
+    "score": 0.618360859775654,
+    "violations": [
+     0.007521010619478652,
+     -0.0056762627510031916,
+     -0.017474495132534296,
+     -0.010882440790982162,
+     -0.00011041583621693719
+    ]
+   }
+  },
+  "hf-801207414c27_r14": {
+   "elapsed_s": 374.951,
+   "entry": "hf-801207414c27",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "5c5996dc7feb3bc555a9716e6d0872715f25d4c1b061f79f8d8bae00a615a48e",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.0,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 9.997743508465819,
+     "aspect_ratio_over_edge_rotational_transform": 13.270076336701253,
+     "average_triangularity": -0.3839430360614461,
+     "axis_magnetic_mirror_ratio": 0.16551550368646228,
+     "axis_rotational_transform_over_n_field_periods": 0.31870109054459306,
+     "edge_magnetic_mirror_ratio": 0.19902169209995596,
+     "edge_rotational_transform_over_n_field_periods": 0.2511350413464944,
+     "flux_compression_in_regions_of_bad_curvature": 1.0706963075381195,
+     "max_elongation": 4.951472428428595,
+     "minimum_normalized_magnetic_gradient_scale_length": 12.279953910183327,
+     "qi": 9.287333639632904e-05,
+     "vacuum_well": -0.03092601992010393
+    },
+    "objective": 12.279953910183327,
+    "point": null,
+    "score": 0.6139976955091664,
+    "violations": [
+     -0.0002256491534181393,
+     -0.004540165385977568,
+     -0.008027238127129355,
+     -0.004891539500220254,
+     -0.009705514314281061
+    ]
+   }
+  },
+  "hf-89ad6e1c000b_r14": {
+   "elapsed_s": 234.238,
+   "entry": "hf-89ad6e1c000b",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "84009e52124c4a8227bbd960e2968ed64b20f8950503189a56d02474e031f223",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.01382753950898108,
+    "feasible": false,
+    "metrics": {
+     "aspect_ratio": 10.09950036564922,
+     "aspect_ratio_over_edge_rotational_transform": 9.891450527759773,
+     "average_triangularity": -0.20306147106663752,
+     "axis_magnetic_mirror_ratio": 0.16722156537988758,
+     "axis_rotational_transform_over_n_field_periods": 0.3087064778182318,
+     "edge_magnetic_mirror_ratio": 0.20234228015842545,
+     "edge_rotational_transform_over_n_field_periods": 0.25525832478526705,
+     "flux_compression_in_regions_of_bad_curvature": 1.2525753691862076,
+     "max_elongation": 5.043216802229472,
+     "minimum_normalized_magnetic_gradient_scale_length": 10.40411671655211,
+     "qi": 0.00011358216904927868,
+     "vacuum_well": -0.02582643934043408
+    },
+    "objective": 10.40411671655211,
+    "point": null,
+    "score": 0.0,
+    "violations": [
+     0.009950036564922016,
+     -0.021033299141068218,
+     0.01382753950898108,
+     0.011711400792127208,
+     0.008643360445894466
+    ]
+   }
+  },
+  "hf-8e1f5e5d4aec_r14": {
+   "elapsed_s": 213.747,
+   "entry": "hf-8e1f5e5d4aec",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "15107f3b1b6b4675936abdf8a9690b590b2a7c0ac9ecb14f0c0dfa6dc3658f24",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.009000000238056138,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 10.090000002380561,
+     "aspect_ratio_over_edge_rotational_transform": -12.977256660506589,
+     "average_triangularity": -0.2758465671073643,
+     "axis_magnetic_mirror_ratio": 0.16178235142034297,
+     "axis_rotational_transform_over_n_field_periods": -0.333700711224535,
+     "edge_magnetic_mirror_ratio": 0.19987357434325057,
+     "edge_rotational_transform_over_n_field_periods": -0.2591713658837014,
+     "flux_compression_in_regions_of_bad_curvature": 1.0394815704073823,
+     "max_elongation": 4.616148322439904,
+     "minimum_normalized_magnetic_gradient_scale_length": 13.109975017977707,
+     "qi": 0.00010264633306272747,
+     "vacuum_well": -0.02915624736249081
+    },
+    "objective": 13.109975017977707,
+    "point": null,
+    "score": 0.6554987508988853,
+    "violations": [
+     0.009000000238056138,
+     -0.03668546353480551,
+     0.0028358598122629752,
+     -0.0006321282837472297,
+     -0.0767703355120192
+    ]
+   }
+  },
+  "hf-98b52a67d2a0_r14": {
+   "elapsed_s": 193.775,
+   "entry": "hf-98b52a67d2a0",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "c5f5df8f6434c86ef4b144fab400b09130218c938b56deaa26f402664e3db0ae",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.0072029601703221145,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 10.072029601703221,
+     "aspect_ratio_over_edge_rotational_transform": 13.226470028191242,
+     "average_triangularity": -0.4011022452923748,
+     "axis_magnetic_mirror_ratio": 0.17571168258622888,
+     "axis_rotational_transform_over_n_field_periods": 0.31278281874031694,
+     "edge_magnetic_mirror_ratio": 0.20040818931217655,
+     "edge_rotational_transform_over_n_field_periods": 0.2538351648937178,
+     "flux_compression_in_regions_of_bad_curvature": 1.1196575763828382,
+     "max_elongation": 4.833485021099719,
+     "minimum_normalized_magnetic_gradient_scale_length": 11.648238530684532,
+     "qi": 9.747807235902545e-05,
+     "vacuum_well": -0.030274599478797667
+    },
+    "objective": 11.648238530684532,
+    "point": null,
+    "score": 0.5824119265342266,
+    "violations": [
+     0.0072029601703221145,
+     -0.015340659574871296,
+     -0.002773266907414529,
+     0.0020409465608826893,
+     -0.03330299578005622
+    ]
+   }
+  },
+  "hf-9d1cb2b95bdd_asis": {
+   "elapsed_s": 92.347,
+   "entry": "hf-9d1cb2b95bdd",
+   "kind": "as submitted",
+   "ok": true,
+   "request_sha256": "e5afb296a40409f212f76b31e6e5369dd427a1bdb1ba3a6edf113f8ee0dec0a8",
+   "resolution": [
+    10,
+    10
+   ],
+   "result": {
+    "feasibility": 0.009500038062518711,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 10.095000380625187,
+     "aspect_ratio_over_edge_rotational_transform": 11.369078739288733,
+     "average_triangularity": -0.11059612405138743,
+     "axis_magnetic_mirror_ratio": 0.16459675286340436,
+     "axis_rotational_transform_over_n_field_periods": 0.35323172322702884,
+     "edge_magnetic_mirror_ratio": 0.20187877138690644,
+     "edge_rotational_transform_over_n_field_periods": 0.295978258576612,
+     "flux_compression_in_regions_of_bad_curvature": 1.2275919912431952,
+     "max_elongation": 5.047494670588795,
+     "minimum_normalized_magnetic_gradient_scale_length": 13.658474215264064,
+     "qi": 0.00010525527094925954,
+     "vacuum_well": -0.02918181034310761
+    },
+    "objective": 13.658474215264064,
+    "point": null,
+    "score": 0.6829237107632032,
+    "violations": [
+     0.009500038062518711,
+     -0.1839130343064479,
+     0.005560963387874818,
+     0.009393856934532124,
+     0.009498934117758928
+    ]
+   }
+  },
+  "hf-9d1cb2b95bdd_r14": {
+   "elapsed_s": 168.718,
+   "entry": "hf-9d1cb2b95bdd",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "42b53f74649ded4ad83cea8ab61dc75924c015f1dbc41d938dc8aefaefcbfef5",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.009500038062516402,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 10.095000380625164,
+     "aspect_ratio_over_edge_rotational_transform": 11.36361385879348,
+     "average_triangularity": -0.11059612405143442,
+     "axis_magnetic_mirror_ratio": 0.1642174915808104,
+     "axis_rotational_transform_over_n_field_periods": 0.3523408224229398,
+     "edge_magnetic_mirror_ratio": 0.2011913243201208,
+     "edge_rotational_transform_over_n_field_periods": 0.29612059760998694,
+     "flux_compression_in_regions_of_bad_curvature": 1.2187195754826683,
+     "max_elongation": 5.037181988939172,
+     "minimum_normalized_magnetic_gradient_scale_length": 13.518058041015802,
+     "qi": 0.00010254325335856035,
+     "vacuum_well": -0.029102886140031883
+    },
+    "objective": 13.518058041015802,
+    "point": null,
+    "score": 0.6759029020507901,
+    "violations": [
+     0.009500038062516402,
+     -0.18448239043994774,
+     0.0027267730129212353,
+     0.005956621600603923,
+     0.007436397787834359
+    ]
+   }
+  },
+  "hf-a109ffc52b37_r14": {
+   "elapsed_s": 153.028,
+   "entry": "hf-a109ffc52b37",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "a7360e1ca7e61803e2eaee11dc660317f977d8a923d59194639c99876e849b1a",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.008067490823163825,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 9.352211800508394,
+     "aspect_ratio_over_edge_rotational_transform": 10.691594984249429,
+     "average_triangularity": 0.19931193787788754,
+     "axis_magnetic_mirror_ratio": 0.19184948950830863,
+     "axis_rotational_transform_over_n_field_periods": 0.3227301576838712,
+     "edge_magnetic_mirror_ratio": 0.1999857840542447,
+     "edge_rotational_transform_over_n_field_periods": 0.2915751988450062,
+     "flux_compression_in_regions_of_bad_curvature": 1.1239875880576573,
+     "max_elongation": 4.964475751558661,
+     "minimum_normalized_magnetic_gradient_scale_length": 7.616334239924035,
+     "qi": 0.00010771345669066101,
+     "vacuum_well": -0.012773670030883831
+    },
+    "objective": 7.616334239924035,
+    "point": null,
+    "score": 0.3808167119962017,
+    "violations": [
+     -0.06477881994916057,
+     -0.16630079538002485,
+     0.008067490823163825,
+     -7.10797287765963e-05,
+     -0.007104849688267833
+    ]
+   }
+  },
+  "hf-a20f219c2752_r14": {
+   "elapsed_s": 848.797,
+   "entry": "hf-a20f219c2752",
+   "error": "RuntimeError: VMEC++ did not converge",
+   "failure": "VMEC++ did not converge",
+   "kind": "resolution",
+   "ok": false,
+   "request_sha256": "480d18bc233d56f42e07e678d5e157bf3864db5fa5153c2995864ffe1eac9087",
+   "resolution": [
+    14,
+    14
+   ]
+  },
+  "hf-a7d79fe04b30_r14": {
+   "elapsed_s": 845.304,
+   "entry": "hf-a7d79fe04b30",
+   "error": "RuntimeError: VMEC++ did not converge",
+   "failure": "VMEC++ did not converge",
+   "kind": "resolution",
+   "ok": false,
+   "request_sha256": "414cab15c85887166573e9a933bcba3c7a81724f185a39f599b0a3e66d931b6a",
+   "resolution": [
+    14,
+    14
+   ]
+  },
+  "hf-aaee959f38f6_r14": {
+   "elapsed_s": 264.304,
+   "entry": "hf-aaee959f38f6",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "cbda24c4d11dbb535aa317d65cb93a4de37a82e6809cdba511f78a6d263b2d7c",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.008918177861158404,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 10.089181778611584,
+     "aspect_ratio_over_edge_rotational_transform": -12.970877300773127,
+     "average_triangularity": -0.2777655681005879,
+     "axis_magnetic_mirror_ratio": 0.16293854711166064,
+     "axis_rotational_transform_over_n_field_periods": -0.33374863931691584,
+     "edge_magnetic_mirror_ratio": 0.20147323399857944,
+     "edge_rotational_transform_over_n_field_periods": -0.2592778047996856,
+     "flux_compression_in_regions_of_bad_curvature": 1.0367298645108882,
+     "max_elongation": 4.62662142121342,
+     "minimum_normalized_magnetic_gradient_scale_length": 13.142654121200692,
+     "qi": 0.00010414865877996751,
+     "vacuum_well": -0.02919494256714726
+    },
+    "objective": 13.142654121200692,
+    "point": null,
+    "score": 0.6571327060600346,
+    "violations": [
+     0.008918177861158404,
+     -0.037111219198742385,
+     0.004413420375526611,
+     0.007366169992897159,
+     -0.07467571575731605
+    ]
+   }
+  },
+  "hf-ab621c680601_r14": {
+   "elapsed_s": 333.167,
+   "entry": "hf-ab621c680601",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "5e8fac43bb83be146b8aa01778c27397287500b694faa42944ea8f11299a7777",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.0,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 9.542566134468725,
+     "aspect_ratio_over_edge_rotational_transform": 12.523324169168735,
+     "average_triangularity": -0.4449284847670153,
+     "axis_magnetic_mirror_ratio": 0.1513672304509604,
+     "axis_rotational_transform_over_n_field_periods": 0.3199397718511768,
+     "edge_magnetic_mirror_ratio": 0.17964988863989356,
+     "edge_rotational_transform_over_n_field_periods": 0.2539944934099217,
+     "flux_compression_in_regions_of_bad_curvature": 1.108722768000809,
+     "max_elongation": 4.934760344680499,
+     "minimum_normalized_magnetic_gradient_scale_length": 9.986409095930469,
+     "qi": 6.205427912872792e-05,
+     "vacuum_well": -0.03630710250617349
+    },
+    "objective": 9.986409095930469,
+    "point": null,
+    "score": 0.4993204547965234,
+    "violations": [
+     -0.045743386553127506,
+     -0.015977973639686782,
+     -0.051807066281374325,
+     -0.10175055680053224,
+     -0.013047931063900186
+    ]
+   }
+  },
+  "hf-b5bb92b4cbfe_r14": {
+   "elapsed_s": 232.663,
+   "entry": "hf-b5bb92b4cbfe",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "e47d500d9b9057e733705539d7bec0fc83b331f762fc106dea299f7f35226328",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.007910031537934015,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 9.705994702346585,
+     "aspect_ratio_over_edge_rotational_transform": 12.532687852025004,
+     "average_triangularity": -0.44265055812624426,
+     "axis_magnetic_mirror_ratio": 0.13410455119716597,
+     "axis_rotational_transform_over_n_field_periods": 0.32541236021335085,
+     "edge_magnetic_mirror_ratio": 0.16256505544784017,
+     "edge_rotational_transform_over_n_field_periods": 0.2581514520786619,
+     "flux_compression_in_regions_of_bad_curvature": 1.1405739310881355,
+     "max_elongation": 5.036287568755662,
+     "minimum_normalized_magnetic_gradient_scale_length": 10.219833605586203,
+     "qi": 0.00010755735807971368,
+     "vacuum_well": -0.03412623547201445
+    },
+    "objective": 10.219833605586203,
+    "point": null,
+    "score": 0.5109916802793102,
+    "violations": [
+     -0.02940052976534151,
+     -0.032605808314647655,
+     0.007910031537934015,
+     -0.18717472276079922,
+     0.007257513751132372
+    ]
+   }
+  },
+  "hf-bb238dda811a_r14": {
+   "elapsed_s": 32.004,
+   "entry": "hf-bb238dda811a",
+   "error": "RuntimeError: FATAL ERROR in SolveEquilibrium.\nVmec status code: JACOBIAN_75_TIMES_BAD",
+   "failure": "VMEC++ stopped with the error JACOBIAN_75_TIMES_BAD",
+   "kind": "resolution",
+   "ok": false,
+   "request_sha256": "6955d4cefe3a9ecd3c07582ab303f56afb57cb2347934838f9acd7121110b61e",
+   "resolution": [
+    14,
+    14
+   ]
+  },
+  "hf-bc9ea61414ac_r14": {
+   "elapsed_s": 263.109,
+   "entry": "hf-bc9ea61414ac",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "a99989e8af41ecf728e1239f9b940a784a0c7d201107426a5f24d42dd1e77a7b",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.008341269160857312,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 10.054187662679693,
+     "aspect_ratio_over_edge_rotational_transform": 13.159498476336188,
+     "average_triangularity": -0.0653571313121174,
+     "axis_magnetic_mirror_ratio": 0.18122915048510446,
+     "axis_rotational_transform_over_n_field_periods": 0.26270797293567877,
+     "edge_magnetic_mirror_ratio": 0.2010957933797672,
+     "edge_rotational_transform_over_n_field_periods": 0.25467504658984386,
+     "flux_compression_in_regions_of_bad_curvature": 1.1629652304532108,
+     "max_elongation": 4.5765723299803875,
+     "minimum_normalized_magnetic_gradient_scale_length": 8.670548480021898,
+     "qi": 0.00010798540877847491,
+     "vacuum_well": -0.024931423413884927
+    },
+    "objective": 8.670548480021898,
+    "point": null,
+    "score": 0.4335274240010949,
+    "violations": [
+     0.00541876626796931,
+     -0.018700186359375426,
+     0.008341269160857312,
+     0.005478966898836007,
+     -0.0846855340039225
+    ]
+   }
+  },
+  "hf-c7ed8c8ff72d_r14": {
+   "elapsed_s": 247.701,
+   "entry": "hf-c7ed8c8ff72d",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "687e2b1d692bd2705157108abaa9a1e58495667a794f4d3ef5a4f49d2ff00ab8",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.00918893792232825,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 10.033995361266536,
+     "aspect_ratio_over_edge_rotational_transform": 13.176797304900996,
+     "average_triangularity": -0.38957588103841073,
+     "axis_magnetic_mirror_ratio": 0.17010862677762506,
+     "axis_rotational_transform_over_n_field_periods": 0.32657629201757055,
+     "edge_magnetic_mirror_ratio": 0.20183778758446566,
+     "edge_rotational_transform_over_n_field_periods": 0.25382989834549247,
+     "flux_compression_in_regions_of_bad_curvature": 1.097360684432133,
+     "max_elongation": 5.017251865017383,
+     "minimum_normalized_magnetic_gradient_scale_length": 12.413702759835784,
+     "qi": 9.706949788923428e-05,
+     "vacuum_well": -0.02949529303847569
+    },
+    "objective": 12.413702759835784,
+    "point": null,
+    "score": 0.6206851379917893,
+    "violations": [
+     0.0033995361266535794,
+     -0.015319593381969865,
+     -0.003229304210583317,
+     0.00918893792232825,
+     0.0034503730034765923
+    ]
+   }
+  },
+  "hf-cc5b37fc472f_r14": {
+   "elapsed_s": 273.445,
+   "entry": "hf-cc5b37fc472f",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "0bd5f344628d5160860b99ddda793cc066f1602e0f517e0d73cfc990b79656c2",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.0,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 9.857111304839684,
+     "aspect_ratio_over_edge_rotational_transform": -12.580804690021305,
+     "average_triangularity": -0.21728560011242043,
+     "axis_magnetic_mirror_ratio": 0.15973814857569654,
+     "axis_rotational_transform_over_n_field_periods": -0.3387874403774895,
+     "edge_magnetic_mirror_ratio": 0.1983946909298791,
+     "edge_rotational_transform_over_n_field_periods": -0.2611680134328777,
+     "flux_compression_in_regions_of_bad_curvature": 0.9959266265348997,
+     "max_elongation": 4.394933912813875,
+     "minimum_normalized_magnetic_gradient_scale_length": 12.447634972880607,
+     "qi": 8.370966451087175e-05,
+     "vacuum_well": -0.03173103844679926
+    },
+    "objective": 12.447634972880607,
+    "point": null,
+    "score": 0.6223817486440304,
+    "violations": [
+     -0.01428886951603161,
+     -0.04467205373151084,
+     -0.01930609965508734,
+     -0.008026545350604541,
+     -0.12101321743722497
+    ]
+   }
+  },
+  "hf-ce3dcfd9032e_asis": {
+   "elapsed_s": 168.703,
+   "entry": "hf-ce3dcfd9032e",
+   "kind": "as submitted",
+   "ok": true,
+   "request_sha256": "c07c7a2372f92477f8ec7229f7658e83a3682f8c7bf4fb28255fface28692cba",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.008000009402904773,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 10.080000094029048,
+     "aspect_ratio_over_edge_rotational_transform": 11.25898939297971,
+     "average_triangularity": -0.09742665161679852,
+     "axis_magnetic_mirror_ratio": 0.16370759623974493,
+     "axis_rotational_transform_over_n_field_periods": 0.3516816532734403,
+     "edge_magnetic_mirror_ratio": 0.20101122781176456,
+     "edge_rotational_transform_over_n_field_periods": 0.2984282082580225,
+     "flux_compression_in_regions_of_bad_curvature": 1.2070912956078221,
+     "max_elongation": 5.033488462988183,
+     "minimum_normalized_magnetic_gradient_scale_length": 13.911580421857668,
+     "qi": 0.00010003871070934442,
+     "vacuum_well": -0.029102713456666367
+    },
+    "objective": 13.911580421857668,
+    "point": null,
+    "score": 0.6955790210928834,
+    "violations": [
+     0.008000009402904773,
+     -0.19371283303209008,
+     4.202148576415432e-05,
+     0.0050561390588227395,
+     0.006697692597636617
+    ]
+   }
+  },
+  "hf-ce3dcfd9032e_m10n14": {
+   "elapsed_s": 133.52,
+   "entry": "hf-ce3dcfd9032e",
+   "kind": "direction",
+   "ok": true,
+   "request_sha256": "7e723250ce9549dcc90013bda987fee8ac5ae4a0d58ae4cef079b3d85567ebe9",
+   "resolution": [
+    10,
+    14
+   ],
+   "result": {
+    "feasibility": 0.008622565543332428,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 10.08000009402912,
+     "aspect_ratio_over_edge_rotational_transform": 11.263517542820969,
+     "average_triangularity": -0.09742665161673754,
+     "axis_magnetic_mirror_ratio": 0.16376642693208004,
+     "axis_rotational_transform_over_n_field_periods": 0.35127641883642396,
+     "edge_magnetic_mirror_ratio": 0.20164225879193062,
+     "edge_rotational_transform_over_n_field_periods": 0.2983082344009491,
+     "flux_compression_in_regions_of_bad_curvature": 1.2071800711530938,
+     "max_elongation": 5.043112827716662,
+     "minimum_normalized_magnetic_gradient_scale_length": 13.56283592033279,
+     "qi": 0.00010598241661583671,
+     "vacuum_well": -0.02909968857766099
+    },
+    "objective": 13.56283592033279,
+    "point": null,
+    "score": 0.6781417960166395,
+    "violations": [
+     0.008000009402912057,
+     -0.19323293760379645,
+     0.006308454523387463,
+     0.00821129395965306,
+     0.008622565543332428
+    ]
+   }
+  },
+  "hf-ce3dcfd9032e_m14n10": {
+   "elapsed_s": 136.62,
+   "entry": "hf-ce3dcfd9032e",
+   "kind": "direction",
+   "ok": true,
+   "request_sha256": "5f398a2a7951600693d09eed88b87f55d4c626b060770d46acb686fffcb4ab5d",
+   "resolution": [
+    14,
+    10
+   ],
+   "result": {
+    "feasibility": 0.00800000940290566,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 10.080000094029057,
+     "aspect_ratio_over_edge_rotational_transform": 11.264326071437894,
+     "average_triangularity": -0.09742665161679852,
+     "axis_magnetic_mirror_ratio": 0.16388106810197567,
+     "axis_rotational_transform_over_n_field_periods": 0.3527394873712988,
+     "edge_magnetic_mirror_ratio": 0.20089262148871995,
+     "edge_rotational_transform_over_n_field_periods": 0.2982868224902259,
+     "flux_compression_in_regions_of_bad_curvature": 1.2157875708617851,
+     "max_elongation": 5.0330801859140575,
+     "minimum_normalized_magnetic_gradient_scale_length": 13.048863637256712,
+     "qi": 0.0001010103396418468,
+     "vacuum_well": -0.029185789985482498
+    },
+    "objective": 13.048863637256712,
+    "point": null,
+    "score": 0.6524431818628356,
+    "violations": [
+     0.00800000940290566,
+     -0.1931472899609037,
+     0.0010914578505243355,
+     0.004463107443599679,
+     0.006616037182811496
+    ]
+   }
+  },
+  "hf-ce3dcfd9032e_r10": {
+   "elapsed_s": 82.791,
+   "entry": "hf-ce3dcfd9032e",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "cc769e0eb9827817877cf35b22f8058ad742616b5af04b928f294b3a5420b98b",
+   "resolution": [
+    10,
+    10
+   ],
+   "result": {
+    "feasibility": 0.008515474094670595,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 10.080000094029112,
+     "aspect_ratio_over_edge_rotational_transform": 11.266091077326474,
+     "average_triangularity": -0.0974266516167374,
+     "axis_magnetic_mirror_ratio": 0.16399515556392358,
+     "axis_rotational_transform_over_n_field_periods": 0.3527538547977831,
+     "edge_magnetic_mirror_ratio": 0.20123509466474013,
+     "edge_rotational_transform_over_n_field_periods": 0.29824009128642603,
+     "flux_compression_in_regions_of_bad_curvature": 1.215430706397246,
+     "max_elongation": 5.042577370473353,
+     "minimum_normalized_magnetic_gradient_scale_length": 13.093747839629533,
+     "qi": 0.0001037444853159916,
+     "vacuum_well": -0.02919398399192892
+    },
+    "objective": 13.093747839629533,
+    "point": null,
+    "score": 0.6546873919814766,
+    "violations": [
+     0.008000009402911169,
+     -0.19296036514570414,
+     0.003991255115941339,
+     0.006175473323700581,
+     0.008515474094670595
+    ]
+   }
+  },
+  "hf-ce3dcfd9032e_r11": {
+   "elapsed_s": 100.423,
+   "entry": "hf-ce3dcfd9032e",
+   "kind": "sweep",
+   "ok": true,
+   "request_sha256": "b69d87dd7a5a016d722d0c687f37a98e3479707d7c53060ec154e3e890246928",
+   "resolution": [
+    11,
+    11
+   ],
+   "result": {
+    "feasibility": 0.008000009402913299,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 10.080000094029133,
+     "aspect_ratio_over_edge_rotational_transform": 11.261002140376272,
+     "average_triangularity": -0.0974266516168499,
+     "axis_magnetic_mirror_ratio": 0.1636911394569026,
+     "axis_rotational_transform_over_n_field_periods": 0.3517411884223303,
+     "edge_magnetic_mirror_ratio": 0.20067099769905986,
+     "edge_rotational_transform_over_n_field_periods": 0.2983748683694659,
+     "flux_compression_in_regions_of_bad_curvature": 1.2067511766371823,
+     "max_elongation": 5.039635590357558,
+     "minimum_normalized_magnetic_gradient_scale_length": 13.26183942538703,
+     "qi": 9.891328892409105e-05,
+     "vacuum_well": -0.029118193398248667
+    },
+    "objective": 13.26183942538703,
+    "point": null,
+    "score": 0.6630919712693515,
+    "violations": [
+     0.008000009402913299,
+     -0.19349947347786367,
+     -0.0011863393385702636,
+     0.0033549884952992215,
+     0.007927118071511608
+    ]
+   }
+  },
+  "hf-ce3dcfd9032e_r12": {
+   "elapsed_s": 122.336,
+   "entry": "hf-ce3dcfd9032e",
+   "kind": "sweep",
+   "ok": true,
+   "request_sha256": "aca6119b8f6b70eed0204cadd7716b9d5645a34874675115568cddf39eb6a68d",
+   "resolution": [
+    12,
+    12
+   ],
+   "result": {
+    "feasibility": 0.00800000940291561,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 10.080000094029156,
+     "aspect_ratio_over_edge_rotational_transform": 11.259711380054794,
+     "average_triangularity": -0.09742665161669019,
+     "axis_magnetic_mirror_ratio": 0.16378745841263614,
+     "axis_rotational_transform_over_n_field_periods": 0.35128829336415346,
+     "edge_magnetic_mirror_ratio": 0.20089409362274582,
+     "edge_rotational_transform_over_n_field_periods": 0.2984090726601467,
+     "flux_compression_in_regions_of_bad_curvature": 1.2075949897805076,
+     "max_elongation": 5.0370363286502515,
+     "minimum_normalized_magnetic_gradient_scale_length": 13.607016613912787,
+     "qi": 0.00010082645282110009,
+     "vacuum_well": -0.029080140590155523
+    },
+    "objective": 13.607016613912787,
+    "point": null,
+    "score": 0.6803508306956394,
+    "violations": [
+     0.00800000940291561,
+     -0.19363629064058685,
+     0.0008936221322032312,
+     0.004470468113729059,
+     0.0074072657300503055
+    ]
+   }
+  },
+  "hf-ce3dcfd9032e_r13": {
+   "elapsed_s": 151.292,
+   "entry": "hf-ce3dcfd9032e",
+   "kind": "sweep",
+   "ok": true,
+   "request_sha256": "e1ecc4d32aad97e0322211e0a326fdac70a483e9b66bb07121176b5cb1d80abe",
+   "resolution": [
+    13,
+    13
+   ],
+   "result": {
+    "feasibility": 0.008000009402912234,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 10.080000094029122,
+     "aspect_ratio_over_edge_rotational_transform": 11.258941272316504,
+     "average_triangularity": -0.09742665161661246,
+     "axis_magnetic_mirror_ratio": 0.16386789073115698,
+     "axis_rotational_transform_over_n_field_periods": 0.3516520283706346,
+     "edge_magnetic_mirror_ratio": 0.20045626845873138,
+     "edge_rotational_transform_over_n_field_periods": 0.2984294837388141,
+     "flux_compression_in_regions_of_bad_curvature": 1.2070814610412166,
+     "max_elongation": 5.035049037686719,
+     "minimum_normalized_magnetic_gradient_scale_length": 13.7250392367791,
+     "qi": 9.713381327452168e-05,
+     "vacuum_well": -0.029097592796503476
+    },
+    "objective": 13.7250392367791,
+    "point": null,
+    "score": 0.686251961838955,
+    "violations": [
+     0.008000009402912234,
+     -0.19371793495525647,
+     -0.003157390354466383,
+     0.0022813422936568406,
+     0.007009807537343882
+    ]
+   }
+  },
+  "hf-ce3dcfd9032e_r14pin13": {
+   "elapsed_s": 200.349,
+   "entry": "hf-ce3dcfd9032e",
+   "kind": "pin size",
+   "ok": true,
+   "request_sha256": "f5f0ef4dbd5a2be038a9379b762815010fa39df25d0b49d16ed38f09b9189620",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.008000009402904773,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 10.080000094029048,
+     "aspect_ratio_over_edge_rotational_transform": 11.258989390952724,
+     "average_triangularity": -0.09742665161734376,
+     "axis_magnetic_mirror_ratio": 0.1637075961968733,
+     "axis_rotational_transform_over_n_field_periods": 0.35168165737178075,
+     "edge_magnetic_mirror_ratio": 0.20101122778819538,
+     "edge_rotational_transform_over_n_field_periods": 0.2984282083117494,
+     "flux_compression_in_regions_of_bad_curvature": 1.2070912792661193,
+     "max_elongation": 5.033488463145543,
+     "minimum_normalized_magnetic_gradient_scale_length": 13.911580449064214,
+     "qi": 0.00010003871019981551,
+     "vacuum_well": -0.02910271349989871
+    },
+    "objective": 13.911580449064214,
+    "point": null,
+    "score": 0.6955790224532107,
+    "violations": [
+     0.008000009402904773,
+     -0.1937128332469975,
+     4.202093276417518e-05,
+     0.0050561389409768676,
+     0.006697692629108687
+    ]
+   }
+  },
+  "hf-ce3dcfd9032e_r15": {
+   "elapsed_s": 242.116,
+   "entry": "hf-ce3dcfd9032e",
+   "kind": "sweep",
+   "ok": true,
+   "request_sha256": "83caf4b3636a32db12ae092351a3475108448756ed45c095692ce687567b0637",
+   "resolution": [
+    15,
+    15
+   ],
+   "result": {
+    "feasibility": 0.00800000940291099,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 10.08000009402911,
+     "aspect_ratio_over_edge_rotational_transform": 11.258786369108384,
+     "average_triangularity": -0.09742665161684172,
+     "axis_magnetic_mirror_ratio": 0.16375748702915388,
+     "axis_rotational_transform_over_n_field_periods": 0.35170429883127513,
+     "edge_magnetic_mirror_ratio": 0.20072631863111443,
+     "edge_rotational_transform_over_n_field_periods": 0.2984335896595509,
+     "flux_compression_in_regions_of_bad_curvature": 1.2061025848707583,
+     "max_elongation": 5.0321427043445315,
+     "minimum_normalized_magnetic_gradient_scale_length": 13.745651404197762,
+     "qi": 9.724276319644682e-05,
+     "vacuum_well": -0.0291108140036325
+    },
+    "objective": 13.745651404197762,
+    "point": null,
+    "score": 0.6872825702098881,
+    "violations": [
+     0.00800000940291099,
+     -0.19373435863820365,
+     -0.003035677245535995,
+     0.0036315931555720715,
+     0.006428540868906296
+    ]
+   }
+  },
+  "hf-ce7eabe143a5_r14": {
+   "elapsed_s": 206.631,
+   "entry": "hf-ce7eabe143a5",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "2de4be29e87c48313f3abd578179f706f2891aa53df193358989c939d342090d",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.008898185754452292,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 10.088981857544523,
+     "aspect_ratio_over_edge_rotational_transform": -12.897731368116323,
+     "average_triangularity": -0.31784062095222093,
+     "axis_magnetic_mirror_ratio": 0.15982284175736328,
+     "axis_rotational_transform_over_n_field_periods": -0.33418763950999475,
+     "edge_magnetic_mirror_ratio": 0.1953765412963704,
+     "edge_rotational_transform_over_n_field_periods": -0.26074306066168257,
+     "flux_compression_in_regions_of_bad_curvature": 1.0769296457475104,
+     "max_elongation": 4.726656704274454,
+     "minimum_normalized_magnetic_gradient_scale_length": 12.91484792149567,
+     "qi": 5.7519659683804046e-05,
+     "vacuum_well": -0.02952108667086057
+    },
+    "objective": 12.91484792149567,
+    "point": null,
+    "score": 0.6457423960747836,
+    "violations": [
+     0.008898185754452292,
+     -0.042972242646730274,
+     -0.06004592303235068,
+     -0.02311729351814812,
+     -0.05466865914510919
+    ]
+   }
+  },
+  "hf-e438df440e60_r14": {
+   "elapsed_s": 127.642,
+   "entry": "hf-e438df440e60",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "776c4dda297e83709a048f959d64d3ac0e1a279b2f3e5dc118be1b659b6d014c",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.6920003902730216,
+    "feasible": false,
+    "metrics": {
+     "aspect_ratio": 6.687385752240135,
+     "aspect_ratio_over_edge_rotational_transform": 8.629566094235862,
+     "average_triangularity": 0.08278342589162885,
+     "axis_magnetic_mirror_ratio": 0.14132983068450697,
+     "axis_rotational_transform_over_n_field_periods": 0.303008367944008,
+     "edge_magnetic_mirror_ratio": 0.25669092966310036,
+     "edge_rotational_transform_over_n_field_periods": 0.38746940919236883,
+     "flux_compression_in_regions_of_bad_curvature": 1.075754544032933,
+     "max_elongation": 3.9558998193420463,
+     "minimum_normalized_magnetic_gradient_scale_length": 4.041550357142876,
+     "qi": 0.05861402714192119,
+     "vacuum_well": -0.10312669507674427
+    },
+    "objective": 4.041550357142876,
+    "point": null,
+    "score": 0.0,
+    "violations": [
+     -0.3312614247759865,
+     -0.5498776367694753,
+     0.6920003902730216,
+     0.28345464831550177,
+     -0.20882003613159075
+    ]
+   }
+  },
+  "hf-e60bb8a36d9c_r14": {
+   "elapsed_s": 256.051,
+   "entry": "hf-e60bb8a36d9c",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "d802690033a7809b1d252535809cdb8a8fedb79dc348cdba53d0e5c9790ac801",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.008479971412133913,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 10.050345714274451,
+     "aspect_ratio_over_edge_rotational_transform": 13.179424450085392,
+     "average_triangularity": -0.3897058635484598,
+     "axis_magnetic_mirror_ratio": 0.1699992814828129,
+     "axis_rotational_transform_over_n_field_periods": 0.3272477865312719,
+     "edge_magnetic_mirror_ratio": 0.2016959942824268,
+     "edge_rotational_transform_over_n_field_periods": 0.2541928329859486,
+     "flux_compression_in_regions_of_bad_curvature": 1.0978922684651111,
+     "max_elongation": 5.030394125397877,
+     "minimum_normalized_magnetic_gradient_scale_length": 12.426665308440482,
+     "qi": 9.092618038195912e-05,
+     "vacuum_well": -0.029317147293783558
+    },
+    "objective": 12.426665308440482,
+    "point": null,
+    "score": 0.621333265422024,
+    "violations": [
+     0.0050345714274451225,
+     -0.01677133194379432,
+     -0.010327763082351948,
+     0.008479971412133913,
+     0.006078825079575445
+    ]
+   }
+  },
+  "hf-f3556bb0d0c9_r14": {
+   "elapsed_s": 237.41,
+   "entry": "hf-f3556bb0d0c9",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "13b9ce7454128b80f3da2ec0d8b534fc000ab771ae58bcf42260e8147cbd99eb",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.009000066973204745,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 10.090000669732047,
+     "aspect_ratio_over_edge_rotational_transform": 10.090027436407357,
+     "average_triangularity": -0.06691939747367266,
+     "axis_magnetic_mirror_ratio": 0.16956726684847367,
+     "axis_rotational_transform_over_n_field_periods": 0.27729257264481816,
+     "edge_magnetic_mirror_ratio": 0.2002484391882851,
+     "edge_rotational_transform_over_n_field_periods": 0.2499993368037035,
+     "flux_compression_in_regions_of_bad_curvature": 1.0695137921204925,
+     "max_elongation": 4.993064995309064,
+     "minimum_normalized_magnetic_gradient_scale_length": 9.728270823436505,
+     "qi": 0.00010360922989099459,
+     "vacuum_well": -0.0418471567767386
+    },
+    "objective": 9.728270823436505,
+    "point": null,
+    "score": 0.4864135411718252,
+    "violations": [
+     0.009000066973204745,
+     2.6527851859636797e-06,
+     0.003849611420297494,
+     0.0012421959414254946,
+     -0.0013870009381871996
+    ]
+   }
+  },
+  "hf-fd0ab41a4045_r14": {
+   "elapsed_s": 277.904,
+   "entry": "hf-fd0ab41a4045",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "5d85174669e4341f2bdea7d057e3af2c3838cdee90b5c46049b959154f19fba5",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.000753030246069919,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 10.0075303024607,
+     "aspect_ratio_over_edge_rotational_transform": -12.776476698165148,
+     "average_triangularity": -0.21728560011242926,
+     "axis_magnetic_mirror_ratio": 0.1599695382977082,
+     "axis_rotational_transform_over_n_field_periods": -0.33929754229494763,
+     "edge_magnetic_mirror_ratio": 0.19798105195986498,
+     "edge_rotational_transform_over_n_field_periods": -0.26109259328376755,
+     "flux_compression_in_regions_of_bad_curvature": 0.9928355324937784,
+     "max_elongation": 4.389900111567757,
+     "minimum_normalized_magnetic_gradient_scale_length": 12.658994790319603,
+     "qi": 8.405466722154782e-05,
+     "vacuum_well": -0.030465922599028798
+    },
+    "objective": 12.658994790319603,
+    "point": null,
+    "score": 0.6329497395159802,
+    "violations": [
+     0.000753030246069919,
+     -0.044370373135070196,
+     -0.018859541727189955,
+     -0.010094740200675134,
+     -0.12201997768644865
+    ]
+   }
+  },
+  "hf-fd8fda240377_r14": {
+   "elapsed_s": 785.876,
+   "entry": "hf-fd8fda240377",
+   "kind": "resolution",
+   "ok": true,
+   "request_sha256": "7f139e27d15b24c88026d8fa9186c872a983b2285a6bd04fa26da0ac8713207f",
+   "resolution": [
+    14,
+    14
+   ],
+   "result": {
+    "feasibility": 0.00019474762759585929,
+    "feasible": true,
+    "metrics": {
+     "aspect_ratio": 10.001947476275959,
+     "aspect_ratio_over_edge_rotational_transform": -12.763155935423786,
+     "average_triangularity": -0.39064781808713284,
+     "axis_magnetic_mirror_ratio": 0.17775506347080944,
+     "axis_rotational_transform_over_n_field_periods": -0.29363952432436896,
+     "edge_magnetic_mirror_ratio": 0.1983492862876818,
+     "edge_rotational_transform_over_n_field_periods": -0.26121928690368895,
+     "flux_compression_in_regions_of_bad_curvature": 1.3225315549296004,
+     "max_elongation": 4.9842208747112995,
+     "minimum_normalized_magnetic_gradient_scale_length": 7.590453605913509,
+     "qi": 4.814243264331892e-05,
+     "vacuum_well": -0.030196104532206055
+    },
+    "objective": 7.590453605913509,
+    "point": null,
+    "score": 0.37952268029567543,
+    "violations": [
+     0.00019474762759585929,
+     -0.04487714761475581,
+     -0.07936799213761292,
+     -0.008253568561591013,
+     -0.0031558250577401028
+    ]
+   }
+  }
+ },
+ "verifier": {
+  "constellaration": "0.2.6",
+  "entry_point": "arena.eval_worker",
+  "threads": 1,
+  "vmecpp": "0.4.11"
+ }
+}
