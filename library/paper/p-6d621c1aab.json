@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Stellarator island divertor shape optimization for reduced peak heat fluxes",
+  "authors": "A. Veksler; A. Bader; H. Frerichs; E. Paul",
+  "published": "2026-02-27",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2602.24049",
+  "arxiv": "2602.24049",
+  "summary": "An automated way to build island divertors from two points on the island separatrix, with heat loads from field-line diffusion in the FLARE code. A parameter scan and Bayesian optimisation find plates that meet the heat-load limit while capturing most of the power, across several cross-field diffusivities. Islands of low elongation are the easiest.",
+  "tags": "divertor stellarator",
+  "doi": "10.1088/1361-6587/aeb1f8",
+  "added": 1795951595.0,
+  "added_by": "ignition",
+  "summary_by": "Claude Fable 5.2 (problem review, 29 November 2026)",
+  "id": "p-6d621c1aab",
+  "status": "listed",
+  "format": "library-item.v1"
+}

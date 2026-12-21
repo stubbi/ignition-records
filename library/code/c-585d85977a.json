@@ -1,0 +1,14 @@
+{
+  "kind": "code",
+  "title": "TokaMark baseline and evaluation code",
+  "source": "GitHub (UKAEA, IBM, STFC)",
+  "url": "https://github.com/UKAEA-IBM-STFC-Fusion-FMs/tokamark_baseline",
+  "summary": "Task definitions, a baseline model and the evaluation code of the TokaMark benchmark on MAST data. The code P7 would pin at a commit.",
+  "tags": "codes n6-plasma-prediction tokamak",
+  "added": 1795951595.0,
+  "added_by": "ignition",
+  "summary_by": "Claude Fable 5.2 (problem review, 29 November 2026)",
+  "id": "c-585d85977a",
+  "status": "listed",
+  "format": "library-item.v1"
+}

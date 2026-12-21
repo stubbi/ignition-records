@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Exact Nonsymmetric Vacuum Magnetic Fields with Nested Toroidal Surfaces",
+  "authors": "W. Sengupta; A. Bhattacharjee; T. J. Klotz; A. O. Brown; et al.",
+  "published": "2026-10-20",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2610.28466",
+  "arxiv": "2610.28466",
+  "summary": "A constructive method for exact vacuum fields, in closed form, whose field lines fill nested toroidal surfaces without any continuous symmetry. Free parameters set the rotational transform and the shear, including a constant irrational transform. The authors offer the fields as stringent tests for stellarator codes. They bear on part (a) of P12: exact non-symmetric vacuum fields with nested surfaces exist. The paper does not claim quasisymmetry.",
+  "tags": "equilibrium lean-quasisymmetry theory",
+  "added": 1795951595.0,
+  "added_by": "ignition",
+  "summary_by": "Claude Fable 5.2 (problem review, 29 November 2026)",
+  "id": "p-1b4bb59add",
+  "status": "listed",
+  "format": "library-item.v1"
+}
