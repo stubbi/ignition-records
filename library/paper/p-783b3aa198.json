@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Analytic three-dimensional toroidal MHD equilibria with non-parallel flow",
+  "authors": "D. A. Kaltsas; A. Evangelias; A. Kuiroukidis; G. N. Throumoulopoulos",
+  "published": "2026-12-18",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.30621",
+  "arxiv": "2612.30621",
+  "summary": "We construct exact, non-axisymmetric, three-dimensional (3D) magnetohydrodynamic equilibria with isotropic pressure, nested toroidal magnetic surfaces and incompressible flows non-parallel to the magnetic field.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv equilibrium stellarator",
+  "status": "indexed",
+  "id": "p-783b3aa198",
+  "added": 1797835089.2378643,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

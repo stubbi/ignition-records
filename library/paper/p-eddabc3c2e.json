@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Experimentally constrained modeling of the energy spectrum and impact angle distribution of wall impacting neutrals and their role in main-chamber erosion",
+  "authors": "S.R. Haskey; Q. Pratt; H. Schamis; L. Cappelli; G. Wilkie; F. Effenberg; A. Bortolon; L. Horvath; C. Chrystal; M. Groth",
+  "published": "2026-12-17",
+  "source": "Nuclear Materials and Energy",
+  "url": "https://doi.org/10.1016/j.nme.2026.102294",
+  "doi": "10.1016/j.nme.2026.102294",
+  "ext_id": "https://openalex.org/W7252621485",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY NC ND",
+  "id": "p-eddabc3c2e",
+  "added": 1797835091.335423,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

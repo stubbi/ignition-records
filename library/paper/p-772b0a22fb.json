@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Inhomogeneous Doppler Shift Facilitates the Collapse of Turbulent Transport in H-mode Pedestals",
+  "authors": "Baptiste J. Frei; Roberto Bilato; Wladimir Zholobenko; Emiliano Fable; Philipp Ulbl; Frank Jenko; the ASDEX Upgrade Team",
+  "published": "2026-12-18",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.31019",
+  "arxiv": "2612.31019",
+  "summary": "Full-f gyrokinetic simulations of the ASDEX Upgrade H-mode show that the edge ion heat flux collapses through the cross phase, not the amplitude, while eddy decorrelation stays weak despite the strong ExB shear.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv turbulence",
+  "status": "indexed",
+  "id": "p-772b0a22fb",
+  "added": 1797835089.1597703,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

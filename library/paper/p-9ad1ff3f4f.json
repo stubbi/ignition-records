@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Impact of profile effects on yield ratios from shock driven DT$^{3}$He-gas-filled inertial confinement fusion implosions",
+  "authors": "Maria Gatu Johnson; Brian Appelbe; Chad Forrest; Neel Kabadi; Charles Yeamans; Alex Zylstra; Johan Frenje",
+  "published": "2026-12-18",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.30965",
+  "arxiv": "2612.30965",
+  "summary": "Hydrodynamic profile effects represent the impact of spatially and temporally varying implosion ion temperature (T$_{ion}$) and density on nuclear reaction yields from an inertial confinement fusion (ICF) implosion.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv",
+  "status": "indexed",
+  "id": "p-9ad1ff3f4f",
+  "added": 1797835089.2269824,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}
