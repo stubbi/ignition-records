@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Particle confinement in magnetic cusp plasmas",
+  "authors": "Jan Scheffel",
+  "published": "2026-12-19",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.32637",
+  "arxiv": "2612.32637",
+  "summary": "An analytical model for the particle confinement time of plasma cusps, including the Novatron configuration, is presented.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv",
+  "status": "indexed",
+  "id": "p-959820081a",
+  "added": 1797921032.1678421,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

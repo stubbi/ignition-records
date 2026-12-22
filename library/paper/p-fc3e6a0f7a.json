@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Development of Synthetic Tokamak Diagnostic for Spherical Tokamak Configuration: X-Ray Module",
+  "authors": "Riddhiman Mondal; Shishir Purohit; M. K. Gupta; Mayank Goswami",
+  "published": "2026-12-12",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.31773",
+  "arxiv": "2612.31773",
+  "summary": "Imaging diagnostics are among the most important tools for monitoring tokamak plasma, but they provide line-integrated information along the line of sight.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv equilibrium tokamak",
+  "status": "indexed",
+  "id": "p-fc3e6a0f7a",
+  "added": 1797921032.1865072,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

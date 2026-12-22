@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Orbit-invariant gyrokinetic eigenvalue solutions in stellarator flux tubes with many magnetic wells",
+  "authors": "Jingyi Yu; Huasheng Xie",
+  "published": "2026-12-20",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.33395",
+  "arxiv": "2612.33395",
+  "summary": "We extend the orbit-invariant gyrokinetic eigenvalue code MGK to three-dimensional stellarator flux tubes containing many magnetic wells, resolving competing electrostatic and electromagnetic microinstabilities.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv equilibrium stellarator turbulence",
+  "status": "indexed",
+  "id": "p-056102e02a",
+  "added": 1797921032.1466522,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

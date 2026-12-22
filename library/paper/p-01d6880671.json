@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Automated self-consistent multiphysics simulation of a 170 GHz, 2 MW coaxial-cavity gyrotron using G-AMP",
+  "authors": "Ruggero Guido Bertazzoni; Lukas Feuerstein; Stefan Illy; Moritz Misko; Debasish Mondal; Sebastian Ruck; André Schmidt; Sebastian Stanculovic; Manfred Thumm; Chuanren Wu; John Jelonnek",
+  "published": "2026-12-20",
+  "source": "Fusion Engineering and Design",
+  "url": "https://doi.org/10.1016/j.fusengdes.2026.116195",
+  "doi": "10.1016/j.fusengdes.2026.116195",
+  "ext_id": "https://openalex.org/W7222684110",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "id": "p-01d6880671",
+  "added": 1797921034.0958083,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

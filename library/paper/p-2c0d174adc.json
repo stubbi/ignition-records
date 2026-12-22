@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "FreeGSNKE-JAX: A differentiable framework for free-boundary plasma equilibrium calculations on CPUs and GPUs",
+  "authors": "Ubaid Ali Qadri; Nicola Amorisco; George K. Holt; Kamran Pentland; Adriano Agnello",
+  "published": "2026-12-17",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.31791",
+  "arxiv": "2612.31791",
+  "summary": "Free-boundary Grad--Shafranov equilibrium calculations underpin many aspects of tokamak design, equilibrium reconstruction, plasma control, and scenario development.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv equilibrium tokamak",
+  "status": "indexed",
+  "id": "p-2c0d174adc",
+  "added": 1797921032.1771715,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}
