@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Sparse-grid sensitivity analysis and reduced modeling of the GEMX/CST gyrokinetic model for power handling",
+  "authors": "Calder Haubrich; Ionuţ-Gabriel Farcaş; Zhichen Feng; James Myra; Yang Chen; Scott Parker",
+  "published": "2026-12-21",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.35742",
+  "arxiv": "2612.35742",
+  "summary": "Predicting the divertor heat-flux falloff length, $λ_q$, is central to assessing power handling in tokamaks.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv equilibrium tokamak turbulence",
+  "status": "indexed",
+  "id": "p-05ab1938dc",
+  "added": 1798120706.9645543,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

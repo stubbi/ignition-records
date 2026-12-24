@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Machine learning for classification, dimension reduction, clustering, and feature importance analysis of QH-mode plasma regimes",
+  "authors": "Matthew Waller; Zeyu Li; Rachel Myers; Craig Michoski; Brian Sammuli; David Orozco; Tapan Ganatma Nakkina; Xi Chen; Tomáš Odstrčil; A.O. Nelson; Erik Olofsson; Mitchell Clark; et al.",
+  "published": "2026-12-21",
+  "source": "Nuclear Fusion",
+  "url": "https://doi.org/10.1088/1741-4326/aec307",
+  "doi": "10.1088/1741-4326/aec307",
+  "ext_id": "https://openalex.org/W7235772186",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-c934832025",
+  "added": 1798120707.9010196,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

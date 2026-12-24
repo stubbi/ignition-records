@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "GTC GeFi two fluid and fully kinetic ion simulation for ICRF fast wave propagation",
+  "authors": "Beining Chen; Ziyu Wang; Jian Bao; Kseniia Kubareva; Yangyang Yu; Haotian Chen; Meng Chit Ho; Junzhe Liu; Luoxi Zeng; Andong Xu; Wei Zhang; Xinjun Zhang; Tieshuan Fan; Baonian Wan; Zhihong Lin; Chang Liu",
+  "published": "2026-12-21",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.34603",
+  "arxiv": "2612.34603",
+  "summary": "Ion cyclotron resonance heating (ICRH) is one of the most important auxiliary heating schemes for magnetically confined fusion devices.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv",
+  "status": "indexed",
+  "id": "p-cb4399eaf9",
+  "added": 1798120706.9850092,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

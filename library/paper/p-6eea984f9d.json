@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Three-dimensional steady Euler flows with irrational invariant tori: non-flat walls and water waves",
+  "authors": "Dag Nilsson; Erik Wahlén; Jörg Weber",
+  "published": "2026-12-23",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.39691",
+  "arxiv": "2612.39691",
+  "summary": "We construct steady solutions of the three-dimensional incompressible Euler equations in a doubly periodic slab near a monotone shear flow whose direction is Diophantine with respect to the periods.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv equilibrium",
+  "status": "indexed",
+  "id": "p-6eea984f9d",
+  "added": 1798120706.9230082,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

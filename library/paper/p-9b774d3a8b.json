@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Gyrokinetic modelling of thermal ions and energetic particles for Alfvén eigenmode simulations in tokamak plasmas using KAEC code",
+  "authors": "Zhengjie Ma; Limin Yu; Xianmei Zhang; Rui Zheng; Debing Zhang; Shiyang Liu; Guoyong Fu",
+  "published": "2026-12-22",
+  "source": "Plasma Physics and Controlled Fusion",
+  "url": "https://doi.org/10.1088/1361-6587/aed24d",
+  "doi": "10.1088/1361-6587/aed24d",
+  "ext_id": "https://openalex.org/W7253975452",
+  "cited_by": 0,
+  "tags": "journal n2-alpha-confinement tokamak turbulence",
+  "status": "indexed",
+  "id": "p-9b774d3a8b",
+  "added": 1798120708.5573466,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

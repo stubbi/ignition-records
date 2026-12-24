@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Radial transport of electric current by electromagnetic microturbulence in tokamaks",
+  "authors": "Haomin Sun; Toby Adkins; Justin Ball; Yann Camenen",
+  "published": "2026-12-22",
+  "source": "Nuclear Fusion",
+  "url": "https://doi.org/10.1088/1741-4326/aebbd0",
+  "doi": "10.1088/1741-4326/aebbd0",
+  "ext_id": "https://openalex.org/W7172495637",
+  "cited_by": 0,
+  "tags": "journal tokamak",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-d2b9a0c9c8",
+  "added": 1798120707.878155,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}
