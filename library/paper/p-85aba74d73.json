@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Sub-Grid Integration of Narrow Edge Current Profiles for Free-Boundary Tokamak Equilibrium Calculations",
+  "authors": "Cosmas Heiß; Francesco Carpanese; Antoine Merle",
+  "published": "2026-12-23",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.39968",
+  "arxiv": "2612.39968",
+  "summary": "Narrow current profile features in the plasma edge associated with H-mode pedestals pose a challenge for free-boundary tokamak equilibrium solvers operating on Cartesian grids.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv equilibrium tokamak",
+  "status": "indexed",
+  "id": "p-85aba74d73",
+  "added": 1798206862.6345048,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

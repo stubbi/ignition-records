@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Multiscale Erosion Simulation: From Molecular Dynamics Sputtering to Large-Scale Plasma–Wall Interaction Modeling",
+  "authors": "Nima Fakhrayi Mofrad; Juri Romazanov; Andrea E Sand",
+  "published": "2026-12-24",
+  "source": "Nuclear Fusion",
+  "url": "https://doi.org/10.1088/1741-4326/aed311",
+  "doi": "10.1088/1741-4326/aed311",
+  "ext_id": "https://openalex.org/W7254254790",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-35af5032b5",
+  "added": 1798206863.3286796,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

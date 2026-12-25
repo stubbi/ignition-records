@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "High performance ELM-free, partially detached inductive scenario sustained at high-current in JET DTE3",
+  "authors": "C. Giroud; D.B. King; I.S. Carvalho; D.L. Keeling; L. Frassinetti; R.A. Pitts; G. Pucella; S. Wiesen; A. Kappatou; N. Vianello; M. Wischmeier; F. Rimini; et al.",
+  "published": "2026-12-24",
+  "source": "Nuclear Fusion",
+  "url": "https://doi.org/10.1088/1741-4326/aec4ee",
+  "doi": "10.1088/1741-4326/aec4ee",
+  "ext_id": "https://openalex.org/W7254355064",
+  "cited_by": 1,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY",
+  "id": "p-e041088efe",
+  "added": 1798206863.2840364,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}
