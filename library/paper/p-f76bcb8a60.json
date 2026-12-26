@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Low-dimensional geometry learning for turbulence prediction in optimised stellarators",
+  "authors": "Xishuo Wei; Handi Huang; Haotian Chen; Hongxuan Zhu; Zhe Bai; Samuel Williams; Zhihong Lin",
+  "published": "2026-12-18",
+  "source": "Journal of Plasma Physics",
+  "url": "https://doi.org/10.1017/s0022377826102736",
+  "doi": "10.1017/s0022377826102736",
+  "ext_id": "https://openalex.org/W7138861831",
+  "cited_by": 4,
+  "tags": "journal stellarator",
+  "status": "indexed",
+  "license": "CC BY NC",
+  "id": "p-f76bcb8a60",
+  "added": 1798290823.0987132,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}
