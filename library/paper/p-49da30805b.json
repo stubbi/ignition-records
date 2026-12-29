@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Detailed Design of a Runaway Electron Flux Probe for Measuring Runaway-Electron Parameters in Tokamaks",
+  "authors": "Soumitra Banerjee; Santosh P. Pandya; Bhargav Soni; Harshita Raj; H. L. Swami; Subhadip Das; Saurav Kumar; Rakesh L. Tanna; Joydeep Ghosh",
+  "published": "2026-12-28",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.44387",
+  "arxiv": "2612.44387",
+  "summary": "Direct detection of Runaway Electrons in tokamaks remains challenging due to their extremely high energies and the associated intense heat loads.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv n6-plasma-prediction tokamak",
+  "status": "indexed",
+  "id": "p-49da30805b",
+  "added": 1798556761.5305562,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

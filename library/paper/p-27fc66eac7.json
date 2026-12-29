@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Interpretation and practical resolution of numerical problem in MHD linear response analyses of tokamak plasmas using RESTOK code",
+  "authors": "M. Furukawa; N. Aiba",
+  "published": "2026-12-28",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.44345",
+  "arxiv": "2612.44345",
+  "summary": "A numerical code RESTOK (RESponse and STability of TOKamak plasmas) has been developed for computing ideal and resistive magnetohydrodynamics (MHD) linear stability and linear response of tokamak plasmas.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv tokamak",
+  "status": "indexed",
+  "id": "p-27fc66eac7",
+  "added": 1798556761.7243125,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}
