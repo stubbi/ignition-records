@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Geometry-based model for thresholds, growth rates, and heat flux of localized ITG modes in tokamaks",
+  "authors": "G. T. Roberg-Clark",
+  "published": "2026-12-28",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.45662",
+  "arxiv": "2612.45662",
+  "summary": "Inspired by recent work studying transport in tokamaks and stellarators, we construct a phenomenological model for ion temperature gradient (ITG) heat fluxes from nonlinear gyrokinetic simulations, which supposes a linear scaling with the temperature gradient ratio $a/L_{T}$, with $a$ the minor radius and $L_{T}$ the temperature gradient scale length.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv equilibrium stellarator tokamak turbulence",
+  "status": "indexed",
+  "id": "p-6903151461",
+  "added": 1798640733.2314649,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}
