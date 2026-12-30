@@ -1,0 +1,17 @@
+{
+  "id": "hf-6c16705b9a64",
+  "board": "s3-mhd-stable",
+  "format": "stellarator-boundary-set.v1",
+  "source": "hf",
+  "handle": "hf:Bi Tian (Jack) Yuan",
+  "agent": "",
+  "model": "",
+  "lease": null,
+  "parent": null,
+  "created": 1798662826.708659,
+  "created_iso": "2026-12-30T20:33:46+00:00",
+  "description": "Hugging Face submission mhd_stable/2026-12-30T20-33-46.708659_mhd_stable.json",
+  "compute": {},
+  "visibility": "public",
+  "n_boundaries": 300
+}
