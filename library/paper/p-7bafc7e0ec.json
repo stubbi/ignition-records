@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "MIST: a unified 3D variational formulation for ideal and tearing modes with perfectly conducting and resistive walls",
+  "authors": "Arunav Kumar",
+  "published": "2026-12-30",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.48090",
+  "arxiv": "2612.48090",
+  "summary": "The stability of a three-dimensional plasma equilibrium to perturbations which preserve magnetic topology, as well as to those which permit magnetic reconnection, is investigated within the framework of multi-region relaxed magnetohydrodynamics (MRxMHD).",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv equilibrium stellarator",
+  "status": "indexed",
+  "id": "p-7bafc7e0ec",
+  "added": 1798727872.2766647,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

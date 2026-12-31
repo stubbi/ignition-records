@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Disruption-induced sideways forces in tokamaks with multiple resistive walls",
+  "authors": "Denis V. Mironov",
+  "published": "2026-12-30",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.49069",
+  "arxiv": "2612.49069",
+  "summary": "The paper is devoted to the analytical calculation of the net lateral (sideways) force acting on conducting structures along a fixed horizontal direction in tokamaks.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv n6-plasma-prediction tokamak",
+  "status": "indexed",
+  "id": "p-13965e17ae",
+  "added": 1798727871.4834657,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

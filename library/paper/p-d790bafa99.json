@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Validation of source definitions for neutronics simulation using the JENDL-5 deuteron sublibrary for 5- and 9-MeV beams in the linear IFMIF prototype accelerator (LIPAc)",
+  "authors": "Kohki Kumagai; Saerom Kwon; Keitaro Kondo; Kai Masuda",
+  "published": "2026-12-31",
+  "source": "Fusion Engineering and Design",
+  "url": "https://doi.org/10.1016/j.fusengdes.2026.116246",
+  "doi": "10.1016/j.fusengdes.2026.116246",
+  "ext_id": "https://openalex.org/W7255201762",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "id": "p-d790bafa99",
+  "added": 1798727873.874293,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}
