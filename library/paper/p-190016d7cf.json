@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Collisional-radiative rate coefficients of molecular hydrogen and its isotopologues for edge-plasma modelling",
+  "authors": "Seiki Saito",
+  "published": "2026-12-31",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.50495",
+  "arxiv": "2612.50495",
+  "summary": "For models of the edge plasma of magnetic-confinement fusion reactors, we provide collisional-radiative rate coefficients for the destruction of H$_2$ in its vibrational and rotational levels $(v,J)$ and of HD, D$_2$, HT, DT and T$_2$ in their vibrational levels ($J=0$), split into fourteen channels by the final atoms, and the code that computes them.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv",
+  "status": "indexed",
+  "id": "p-190016d7cf",
+  "added": 1798815660.9191325,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

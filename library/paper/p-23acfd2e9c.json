@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Tracer Diffusion in Strongly Coupled Plasmas",
+  "authors": "Matt E Caplan; Nevin T Smith",
+  "published": "2026-12-31",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.49658",
+  "arxiv": "2612.49658",
+  "summary": "Diffusion coefficients of trace ions in dense plasmas are used for modeling transport in astrophysics and fusion, but no general theory exists at strong coupling.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv",
+  "status": "indexed",
+  "id": "p-23acfd2e9c",
+  "added": 1798815660.9450068,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

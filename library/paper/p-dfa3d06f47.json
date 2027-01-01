@@ -1,0 +1,18 @@
+{
+  "kind": "paper",
+  "title": "Final design of SPARC neutron flux monitors for fusion power diagnostics",
+  "authors": "P. Raj; R. Gocht; X. Wang; R.A. Tinguely; I. Holmes; R. Cardona; A. Grieve; M. Haken; M. Litchfield; A.A. Saltos; S. Taylor; R. Woltjer; et al.",
+  "published": "2026-12-31",
+  "source": "Fusion Engineering and Design",
+  "url": "https://doi.org/10.1016/j.fusengdes.2026.116218",
+  "doi": "10.1016/j.fusengdes.2026.116218",
+  "ext_id": "https://openalex.org/W7255406853",
+  "cited_by": 0,
+  "tags": "journal",
+  "status": "indexed",
+  "license": "CC BY NC ND",
+  "id": "p-dfa3d06f47",
+  "added": 1798815662.5011764,
+  "added_by": "journal-ingester",
+  "format": "library-item.v1"
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Axis-following equilibria in DESC: toroidal helices and a rotational-transform surrogate",
+  "authors": "Nadav Snir; Ori Saporta-Katz; Nimrod Tripto; Doron Weinfeld; Ilan Be'ery; Yoav Shoshani",
+  "published": "2026-12-31",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.51011",
+  "arxiv": "2612.51011",
+  "summary": "Toroidal-helix stellarators, in which a compact plasma winds around a helical magnetic axis, obtain a large rotational transform from axis torsion.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv equilibrium s1-geometrical stellarator",
+  "status": "indexed",
+  "id": "p-a83a9de2bd",
+  "added": 1798815660.9095147,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

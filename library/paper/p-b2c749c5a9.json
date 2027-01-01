@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "A ridge basis for inverse MHD equilibrium calculations with sharp plasma boundaries",
+  "authors": "Siena Hurwitz; Matt Landreman",
+  "published": "2026-12-31",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.51088",
+  "arxiv": "2612.51088",
+  "summary": "The separatrix of a toroidal fusion plasma bounds the region that ideal MHD equilibria describe and plays a key role in divertor behavior.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv equilibrium s1-geometrical",
+  "status": "indexed",
+  "id": "p-b2c749c5a9",
+  "added": 1798815660.30437,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}

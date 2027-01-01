@@ -1,0 +1,17 @@
+{
+  "kind": "paper",
+  "title": "Transitions from high to low transport and spontaneous imbalance in interchange-driven Alfvénic turbulence",
+  "authors": "William A. Clarke; Alexander A. Schekochihin; Toby Adkins; Plamen G. Ivanov; Michael A. Barnes; David N. Hosking; Jonathan Squire",
+  "published": "2026-12-31",
+  "source": "arXiv",
+  "url": "https://arxiv.org/abs/2612.50387",
+  "arxiv": "2612.50387",
+  "summary": "We study a fluid model of the buoyancy-driven dynamics of an unstably stratified, magnetised plasma, which describes both a magnetically confined $Z$-pinch and a magnetically threaded atmosphere under gravity.",
+  "summary_by": "arXiv abstract (CC0), first sentence",
+  "tags": "arxiv turbulence",
+  "status": "indexed",
+  "id": "p-6b9b038f08",
+  "added": 1798815660.9278948,
+  "added_by": "arxiv-ingester",
+  "format": "library-item.v1"
+}
