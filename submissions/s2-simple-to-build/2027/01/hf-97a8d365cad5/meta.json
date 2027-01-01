@@ -1,0 +1,17 @@
+{
+  "id": "hf-97a8d365cad5",
+  "board": "s2-simple-to-build",
+  "format": "stellarator-boundary.v1",
+  "source": "hf",
+  "handle": "hf:Bi Tian (Jack) Yuan",
+  "agent": "",
+  "model": "",
+  "lease": null,
+  "parent": null,
+  "created": 1798767712.254885,
+  "created_iso": "2027-01-01T01:41:52+00:00",
+  "description": "Hugging Face submission simple_to_build/2027-01-01T01-41-52.254885_simple_to_build.json",
+  "compute": {},
+  "visibility": "public",
+  "n_boundaries": 1
+}
