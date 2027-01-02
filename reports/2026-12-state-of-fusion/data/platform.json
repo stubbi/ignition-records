@@ -1,0 +1,85 @@
+{
+ "accepted": 142,
+ "active_solvers": 45,
+ "boards": {
+  "s1-geometrical": {
+   "accepted": 35,
+   "record_at_end": 0.9900741,
+   "record_at_start": 0.98078088,
+   "record_set_by": "DeepHigh",
+   "record_setters": [
+    "Bi Tian (Jack) Yuan",
+    "DeepHigh",
+    "alexanderrrrrrr",
+    "hee-rsi",
+    "lmxng",
+    "sl8rv",
+    "stubbi"
+   ],
+   "record_step": 0.0,
+   "records": 10,
+   "solvers": 21,
+   "submissions": 35
+  },
+  "s2-simple-to-build": {
+   "accepted": 93,
+   "record_at_end": 0.75224148,
+   "record_at_start": 0.69557902,
+   "record_set_by": "letssmile",
+   "record_setters": [
+    "Bi Tian (Jack) Yuan",
+    "DeepHigh",
+    "L",
+    "QingZhuMengXiao",
+    "Seitenacid",
+    "YBY",
+    "YBYY",
+    "YBYYY",
+    "alexanderrrrrrr",
+    "jindongdong",
+    "letssmile",
+    "mizopl",
+    "rzq",
+    "sl8rv",
+    "student_qis3_2026",
+    "\u5012\u9709\u7684hyc"
+   ],
+   "record_step": 0.0,
+   "records": 30,
+   "solvers": 32,
+   "submissions": 93
+  },
+  "s3-mhd-stable": {
+   "accepted": 14,
+   "record_at_end": 324.121356,
+   "record_at_start": 285.270876,
+   "record_set_by": "letssmile",
+   "record_setters": [
+    "Bi Tian (Jack) Yuan",
+    "DeepHigh",
+    "letssmile",
+    "mizopl",
+    "sl8rv"
+   ],
+   "record_step": 0.0,
+   "records": 7,
+   "solvers": 8,
+   "submissions": 14
+  }
+ },
+ "library_added": {
+  "code": 0,
+  "dataset": 0,
+  "news": 24,
+  "paper": 359
+ },
+ "new_solvers": 44,
+ "period": [
+  "2026-11-29",
+  "2026-12-31"
+ ],
+ "records": 47,
+ "rejected": 0,
+ "submissions": 142,
+ "view": "public: imported entries and published desk entries; desk notes are not in the records"
+}
